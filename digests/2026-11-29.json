@@ -1,0 +1,140 @@
+{
+  "date": "2026-11-29",
+  "fetchedAt": 1795958700000,
+  "stakeUnits": 2.75,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-11-29-1",
+      "tier": "top",
+      "sport": "NFL",
+      "market": "Spread",
+      "matchup": "Baltimore Ravens at Houston Texans",
+      "when": "1:00 PM ET",
+      "selection": "Texans -6.5",
+      "book": "FanDuel",
+      "odds": -110,
+      "units": 0.75,
+      "confidence": 3,
+      "estEv": 0.11,
+      "reasoning": "Lamar Jackson is out (right thumb), so Jacoby Brissett starts for Baltimore (X injury reports). The line has moved from HOU -1.5 at the open to -6.5. No-vig consensus moneyline makes Houston 72.0% and ESPN FPI 83.4%. The 70/30 blend projects about a 9.3-point margin, so the cover chance at -6.5 is about 58%. FanDuel and BetMGM are at -110 (bet365 -111, BetRivers/Bally -113, Caesars -115, DK -117). Splits are balanced (51% of tickets, 53% of money on HOU). This agrees with Steve Makinen's VSiN best bet (HOU -7)."
+    },
+    {
+      "id": "digest-2026-11-29-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Loyola Chicago at UMass",
+      "when": "1:00 PM ET",
+      "selection": "UMass +1.5",
+      "book": "DraftKings",
+      "odds": -104,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.073,
+      "reasoning": "The no-vig market makes Loyola Chicago (4-3) a 52.8% road favorite. ESPN BPI has UMass (3-2) at 54.1% at home. The blend is a pick'em, so the cover chance at +1.5 is about 54.7%. The line is unchanged from the open (+1.5). DraftKings has the best price at -104 (bet365 -109, BetMGM/Caesars -110, FanDuel -112). You're back in Virginia, so UMass can be bet at the books today."
+    },
+    {
+      "id": "digest-2026-11-29-3",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "South Dakota State at Fresno State",
+      "when": "6:00 PM ET",
+      "selection": "South Dakota State +2.5",
+      "book": "Bally Bet",
+      "odds": -113,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.077,
+      "reasoning": "The market makes Fresno State (5-2) a 55.3% home favorite, but ESPN BPI has South Dakota State (5-3) as the 56.1% side. The blend makes it about a 0.5-point game, so the cover chance at +2.5 is about 57%. The line hasn't moved from -2.5. Bally Bet is at -113 (BetRivers -114; DK, FanDuel, BetMGM, bet365 -115; Caesars has only +2 -110). SDSU ML at +123 (BetRivers) is about +7% EV too; the points are the safer route."
+    },
+    {
+      "id": "digest-2026-11-29-4",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Grambling at Southern Miss",
+      "when": "4:00 PM ET",
+      "selection": "Grambling +8.5",
+      "book": "DraftKings",
+      "odds": -107,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.073,
+      "reasoning": "The no-vig market has Southern Miss (5-3) at 74.7%, and ESPN BPI has them a little lower at 71.4%. The blend projects about a 7-point margin, so the cover chance at +8.5 is about 55.5%. The moneyline has drifted toward Grambling (USM -400 to -350), and the spread juice moved from -116 on USM to -110. DraftKings has +8.5 at -107 (bet365, BetMGM, Caesars -110). Avoid FanDuel at +7.5."
+    },
+    {
+      "id": "digest-2026-11-29-5",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "William & Mary at James Madison",
+      "when": "4:00 PM ET",
+      "selection": "JMU -6.5 (Polymarket only)",
+      "book": "Polymarket",
+      "odds": -104,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.04,
+      "reasoning": "Polymarket only (Virginia school today). The JMU -6.5 spread market's ask is 0.51, or 51% implied (-104), with a 0.49 bid and about $17.5k liquidity. That's decent depth for college hoops, but use a limit order at 0.51 or better. The market makes JMU (5-2) 70.4% to win; ESPN BPI has them at 86.4%. The blend projects about 7.5 points, so the cover chance is about 53.6%. That's about +4% EV after an assumed 1% fee. For reference, books have -6.5 -110 (no edge at that price). The JMU moneyline on Polymarket is about 0.72 (72%, -257), around +4%. The spread is the cleaner play."
+    },
+    {
+      "id": "digest-2026-11-29-6",
+      "tier": "value",
+      "sport": "PARLAY",
+      "market": "Parlay",
+      "matchup": "Texans -6.5 + UMass +1.5",
+      "when": "1:00 PM ET",
+      "selection": "Texans -6.5 + UMass +1.5",
+      "book": "FanDuel",
+      "odds": 261,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.15,
+      "reasoning": "Two independent 1 PM spread edges priced at FanDuel (HOU -6.5 -110, UMass +1.5 -112), about +261. The joint fair probability is about 31.8% (0.581 x 0.547), so EV is about +15%. Parlays are 1-3 this season, so the stake stays at 0.25u.",
+      "legs": [
+        {
+          "selection": "Texans -6.5",
+          "book": "FanDuel",
+          "odds": -110
+        },
+        {
+          "selection": "UMass +1.5",
+          "book": "FanDuel",
+          "odds": -112
+        }
+      ]
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "units": -3.5,
+      "usd": -35.0
+    },
+    "season": {
+      "w": 18,
+      "l": 17,
+      "p": 0,
+      "units": 2.3310000000000004,
+      "usd": 23.31,
+      "hitRate": 0.5143
+    }
+  },
+  "passed": [
+    "Falcons at Vikings (MIN -7 -104 FanDuel, about +10% raw): Makinen likes MIN -7, but per X line-move chatter 96% of spread money is on Atlanta against 80% of tickets on Minnesota, and the line has ticked to -6.5. Sharp money is against it. Pass.",
+    "Saints at Bengals (CIN -9.5, about +10% raw): the line moved 3 points with 88% of tickets on CIN, and Tuley has the Saints +10. Mixed signals. Pass.",
+    "Patriots at Chargers (LAC ML +150 raw +10%): the Patriots start Tommy DeVito (X), and the total dropped 10 points. ESPN FPI is stale. Pass.",
+    "Heat at Cavaliers (CLE +1.5 raw +10%): Evan Mobley is out (ESPN). The line flipped 3 points, and BPI probably doesn't fully price his absence. Pass.",
+    "Merrimack at Colgate (Colgate +1.5 raw +17%): the line moved 5 points against Colgate since the open. We were 0-for on fading moves like this yesterday. Pass.",
+    "Hampton at American (Polymarket only): American -8.5 ask 0.52 is about +3% after fees; Hampton is 0.23. Too thin an edge. Pass.",
+    "UMass Lowell at Radford, MD-Eastern Shore at Longwood, Norfolk State at Washington (Polymarket only): no edge, or the spreads are 14-24 points where the normal model isn't trusted. Pass.",
+    "Big college hoops spreads (Queens/Houston, Incarnate Word/GCU, West Florida/FSU, Lipscomb/Ohio State, and others) and long-shot MLs: the model overstates dogs at the tails. Not trusted.",
+    "Favorite teams: Celtics at Spurs (BOS +4.5, about -2% EV) and Canucks at Bruins (no NHL side model). No pick for or against either. No Notre Dame or Aston Villa game qualified.",
+    "NHL and soccer sides: no verified side model, so totals tracking leans only. No CFB games today."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
+}
