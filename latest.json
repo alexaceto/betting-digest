@@ -1,93 +1,93 @@
 {
-  "date": "2026-11-30",
-  "fetchedAt": 1796044200000,
-  "stakeUnits": 2.25,
+  "date": "2026-12-01",
+  "fetchedAt": 1796131500000,
+  "stakeUnits": 2.0,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-11-30-1",
-      "tier": "top",
-      "sport": "NFL",
-      "market": "Spread",
-      "matchup": "Carolina Panthers at Tampa Bay Buccaneers",
-      "when": "8:15 PM ET",
-      "selection": "Buccaneers -3.5",
-      "book": "Caesars",
-      "odds": -103,
-      "units": 0.75,
-      "confidence": 3,
-      "estEv": 0.066,
-      "reasoning": "No-vig consensus moneyline (TB -189 / CAR +156) makes Tampa Bay 62.6%, and ESPN FPI has them at 67.7%. The 70/30 blend projects about a 4.9-point margin, so the cover chance at -3.5 is about 54%. Caesars has the best price at -103 (bet365/BetRivers/Bally -104, DK/BetMGM -105; FanDuel has -3 at -120). The line opened -3.5 and the total dropped 44.5 to 43.5. X splits show 53% of bets and 59% of money on TB -3.5. Tampa won the October meeting 43-13. Weather: 70F with a 47% chance of rain (ESPN/AccuWeather); Antoine Winfield Jr. (S) is out for TB."
-    },
-    {
-      "id": "digest-2026-11-30-2",
-      "tier": "top",
-      "sport": "NBA",
-      "market": "Spread",
-      "matchup": "Los Angeles Lakers at Houston Rockets",
-      "when": "7:30 PM ET",
-      "selection": "Lakers +7.5",
-      "book": "FanDuel",
-      "odds": -110,
-      "units": 0.5,
-      "confidence": 2,
-      "estEv": 0.084,
-      "reasoning": "The no-vig market makes Houston 68.0% and ESPN BPI 63.3%. The blend projects about a 5.4-point Rockets margin, so the Lakers' cover chance at +7.5 is about 57%. The market has already moved toward LA: the Lakers ML went from +246 at the open to +200, and BetRivers, Bally Bet and Caesars are down to +6.5/+7. FanDuel still has +7.5 at -110 (bet365 -113, DK/BetMGM -115). The Lakers (16-4) are on the second night of a back-to-back after Memphis, which is the main risk; Houston is missing only Steven Adams (official report via X/ESPN). Splits: 31% of tickets on HOU -7.5."
-    },
-    {
-      "id": "digest-2026-11-30-3",
+      "id": "digest-2026-12-01-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "Lindenwood at Missouri State",
-      "when": "8:00 PM ET",
-      "selection": "Lindenwood +7.5",
-      "book": "FanDuel",
+      "matchup": "Iowa at Purdue",
+      "when": "7:00 PM ET",
+      "selection": "Iowa +1.5",
+      "book": "BetMGM",
       "odds": -105,
-      "units": 0.5,
-      "confidence": 2,
-      "estEv": 0.089,
-      "reasoning": "The market makes Missouri State (5-1) 74.5% at home, but ESPN BPI has them at only 61.3% against Lindenwood (2-6). The blend projects about a 5.9-point margin, so the cover chance at +7.5 is about 55.8%. The line has moved from MSU -8.5 at the open to -7.5 even though 59% of tickets and 60% of money are on Missouri State, which is reverse line movement toward Lindenwood. FanDuel has +7.5 at -105 (DK/Bally -108 to -112, BetMGM/bet365/Caesars -110)."
+      "units": 0.75,
+      "confidence": 3,
+      "estEv": 0.071,
+      "reasoning": "The no-vig consensus moneyline (Purdue -125 / Iowa +105) makes Purdue 53.2%, while ESPN BPI has Iowa as the favorite (Purdue 44.4%). Our 70/30 blend makes this about a pick'em (Purdue by 0.2), so Iowa's cover chance at +1.5 is about 54.8%. BetMGM has the best price at -105 (FanDuel -106; DK/bet365/Bally -108; Caesars -110). The line has held at Purdue -1.5 since the open, and the Iowa ML has moved from -100 to +105. Iowa is 5-2 and Purdue 4-4. ESPN lists no injuries for either team; an Iowa beat notebook mentions Andrew McKeever's status, so check it before tip."
     },
     {
-      "id": "digest-2026-11-30-4",
+      "id": "digest-2026-12-01-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Denver at Air Force",
+      "when": "9:00 PM ET",
+      "selection": "Denver +2.5",
+      "book": "FanDuel",
+      "odds": -102,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.115,
+      "reasoning": "The market makes Air Force 57.2% (consensus -148/+124), but ESPN BPI has Denver as the favorite (Air Force 42.3%). The blend projects Air Force by about 0.8, so Denver's cover chance at +2.5 is about 56.3%. FanDuel has +2.5 at -102 (BetMGM -105, bet365 -109, Caesars -110, DK -114). Risks: the line moved a point against Denver (from -1.5 to -2.5), Denver is only 1-6, and Air Force is unbeaten at home. That's why this is a half stake despite the higher EV."
+    },
+    {
+      "id": "digest-2026-12-01-3",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "UNC Greensboro at VMI",
+      "when": "6:00 PM ET",
+      "selection": "UNCG +1.5 (Polymarket only)",
+      "book": "Polymarket",
+      "odds": 113,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.083,
+      "reasoning": "VMI is a Virginia school, so this is Polymarket only. Buy UNCG on Polymarket's 'Spread: VMI Keydets (-1.5)' market at the 0.47 ask: 47.0% implied, about +113 American. Our blend has VMI by about 1.1 (market VMI 56.3%, ESPN BPI 48.8%), so UNCG +1.5 covers about 51.4%, which is about +8% EV after an assumed 1% fee. At the books the line moved from VMI -3.5 to -2.5, and DraftKings has UNCG +2.5 -107, listed only for reference. The market is thin: about $8.5k liquidity and almost no volume, so use a limit order at 0.47 or better."
+    },
+    {
+      "id": "digest-2026-12-01-4",
       "tier": "value",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Lindenwood at Missouri State",
-      "when": "8:00 PM ET",
-      "selection": "Lindenwood ML",
-      "book": "DraftKings",
-      "odds": 280,
+      "matchup": "Wake Forest at LSU",
+      "when": "9:00 PM ET",
+      "selection": "Wake Forest ML",
+      "book": "bet365",
+      "odds": 475,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.12,
-      "reasoning": "This is the higher-payout version of the Lindenwood pick. The blend gives Lindenwood about a 29.5% chance to win outright, and +280 at DraftKings, bet365 or BetRivers implies 26.3%, so EV is about +12%. FanDuel has only +265. This adds to the spread exposure on the same game, so keep it small."
+      "estEv": 0.163,
+      "reasoning": "LSU is 8-0 and the market makes them 82.6%, but ESPN BPI has them at only 73.2%. The blend gives Wake Forest (6-2) about a 20.2% chance to win outright. bet365 +475 implies 17.4%, so EV is about +16%; DraftKings is +470, and FanDuel's +450 is still about +11%. The line moved from LSU -11.5 to -10.5 toward Wake. This is a long shot, so the stake is small."
     },
     {
-      "id": "digest-2026-11-30-5",
+      "id": "digest-2026-12-01-5",
       "tier": "value",
       "sport": "PARLAY",
       "market": "Parlay",
-      "matchup": "Buccaneers -3.5 + Lakers +7.5",
-      "when": "7:30 PM ET",
-      "selection": "Buccaneers -3.5 + Lakers +7.5",
-      "book": "DraftKings",
-      "odds": 265,
+      "matchup": "Iowa +1.5 + Denver +2.5",
+      "when": "7:00 PM ET",
+      "selection": "Iowa +1.5 + Denver +2.5",
+      "book": "FanDuel",
+      "odds": 285,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.12,
-      "reasoning": "Two independent edges on different sports, priced at DraftKings (TB -3.5 -105, LAL +7.5 -115) for about +265. The joint fair probability is about 30.7% (0.541 x 0.568), so EV is about +12%. Parlays are 1-4 this season, so the stake stays at 0.25u.",
+      "estEv": 0.187,
+      "reasoning": "Two independent college basketball edges priced at FanDuel (Iowa +1.5 -106, Denver +2.5 -102), which pays about +285. The joint fair probability is about 30.9% (0.548 x 0.563), so EV is about +19%. Parlays are 1-5 this season, so the stake stays at 0.25u.",
       "legs": [
         {
-          "selection": "Buccaneers -3.5",
-          "book": "DraftKings",
-          "odds": -105
+          "selection": "Iowa +1.5",
+          "book": "FanDuel",
+          "odds": -106
         },
         {
-          "selection": "Lakers +7.5",
-          "book": "DraftKings",
-          "odds": -115
+          "selection": "Denver +2.5",
+          "book": "FanDuel",
+          "odds": -102
         }
       ]
     }
@@ -95,27 +95,29 @@
   "record": {
     "yesterday": {
       "w": 3,
-      "l": 3,
+      "l": 2,
       "p": 0,
-      "units": 0.14,
-      "usd": 1.4
+      "units": 0.631,
+      "usd": 6.31
     },
     "season": {
-      "w": 21,
-      "l": 20,
+      "w": 24,
+      "l": 22,
       "p": 0,
-      "units": 2.4710000000000005,
-      "usd": 24.71,
-      "hitRate": 0.5122
+      "units": 3.1020000000000003,
+      "usd": 31.02,
+      "hitRate": 0.5217
     }
   },
   "passed": [
-    "Big college hoops spreads (Rider/UConn -45.5, Montana/Arizona State -23.5, FAMU/Kennesaw State -26.5, SEMO/Wichita State -19.5, Western Illinois/Houston Christian -13.5): the model shows edges on the dogs, but it isn't trusted on spreads over 12. Western Illinois +13.5 does have reverse line movement (14.5 to 13.5 against 77% of money). Pass.",
-    "Washington State at Murray State (Burke's WSU +10.5): about -0.5% EV in our blend. Pass.",
-    "Montana State at South Dakota (MSU ML -200, about +3%) and Chicago State +8.5 at Evansville (about +2%): too thin. Pass.",
-    "Wizards +3.5 at Hornets and Kings +2.5 vs Pelicans (about +3%): both teams in each game are missing several rotation players (ESPN), so the ratings are shaky. Pass.",
-    "Favorite team: Celtics at Mavericks (BOS -3.5 / ML -148). Our blend gives Boston about 59%, so the ML is about -1% EV and there's no edge on Dallas either. No pick for or against. Bruins, Notre Dame and Aston Villa don't play today.",
-    "NHL and soccer sides: no verified side model, so totals tracking leans only. No CFB or MLB games today."
+    "Duke +3.5 at Florida (about +4.9%): thin, the value has already moved (5.5 to 3.5 on Duke money), and Burke is on Florida. Pass.",
+    "Ole Miss +1.5 at Virginia Tech (Polymarket only): the blend shows about +7% at Polymarket's 0.53 ask, but the line moved 3 points toward VT (from VT +1.5 to VT -1.5), with 54% of the money on VT from only 22% of tickets. That's sharp money against Ole Miss. Pass.",
+    "Florida State/Tennessee (TEN -5.5 about +5.7%) and Arkansas/UNC (UNC +1 about +5%): both lines moved against our side (reverse line movement), so we pass.",
+    "Texas +4.5 at Louisville (about +4.4%) and Wisconsin/Northwestern NW ML +235 (about +6.7%): too thin or one-source. Pass.",
+    "NBA sides (Hawks +1.5, Jazz +4.5, Wolves +3.5, about +5% to +9%): every game has long injury lists (ATL without McCollum and four others with Giannis day-to-day for MIA; Curry/Porzingis/Markkanen/JJJ out; Edwards and Lillard out), so the ratings aren't trustworthy. Pass.",
+    "Big college hoops spreads (Michigan -41.5, Iowa State -42.5, Arizona -36.5 and others): the model isn't used on spreads over 12. Pass.",
+    "Favorite teams: Bruins vs Avalanche (8 PM ET). There's no verified NHL side model, so no pick for or against Boston; the game's Over 6 shows up only as a 0u totals lean. Notre Dame, Celtics, Red Sox and Aston Villa don't play today.",
+    "No CFB, NFL or MLB today. Soccer: Ipswich/Coventry only shows up in totals tracking."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
 }

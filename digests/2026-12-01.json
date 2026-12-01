@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "fetchedAt": 1796131500000,
+  "stakeUnits": 2.0,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-01-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Iowa at Purdue",
+      "when": "7:00 PM ET",
+      "selection": "Iowa +1.5",
+      "book": "BetMGM",
+      "odds": -105,
+      "units": 0.75,
+      "confidence": 3,
+      "estEv": 0.071,
+      "reasoning": "The no-vig consensus moneyline (Purdue -125 / Iowa +105) makes Purdue 53.2%, while ESPN BPI has Iowa as the favorite (Purdue 44.4%). Our 70/30 blend makes this about a pick'em (Purdue by 0.2), so Iowa's cover chance at +1.5 is about 54.8%. BetMGM has the best price at -105 (FanDuel -106; DK/bet365/Bally -108; Caesars -110). The line has held at Purdue -1.5 since the open, and the Iowa ML has moved from -100 to +105. Iowa is 5-2 and Purdue 4-4. ESPN lists no injuries for either team; an Iowa beat notebook mentions Andrew McKeever's status, so check it before tip."
+    },
+    {
+      "id": "digest-2026-12-01-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Denver at Air Force",
+      "when": "9:00 PM ET",
+      "selection": "Denver +2.5",
+      "book": "FanDuel",
+      "odds": -102,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.115,
+      "reasoning": "The market makes Air Force 57.2% (consensus -148/+124), but ESPN BPI has Denver as the favorite (Air Force 42.3%). The blend projects Air Force by about 0.8, so Denver's cover chance at +2.5 is about 56.3%. FanDuel has +2.5 at -102 (BetMGM -105, bet365 -109, Caesars -110, DK -114). Risks: the line moved a point against Denver (from -1.5 to -2.5), Denver is only 1-6, and Air Force is unbeaten at home. That's why this is a half stake despite the higher EV."
+    },
+    {
+      "id": "digest-2026-12-01-3",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "UNC Greensboro at VMI",
+      "when": "6:00 PM ET",
+      "selection": "UNCG +1.5 (Polymarket only)",
+      "book": "Polymarket",
+      "odds": 113,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.083,
+      "reasoning": "VMI is a Virginia school, so this is Polymarket only. Buy UNCG on Polymarket's 'Spread: VMI Keydets (-1.5)' market at the 0.47 ask: 47.0% implied, about +113 American. Our blend has VMI by about 1.1 (market VMI 56.3%, ESPN BPI 48.8%), so UNCG +1.5 covers about 51.4%, which is about +8% EV after an assumed 1% fee. At the books the line moved from VMI -3.5 to -2.5, and DraftKings has UNCG +2.5 -107, listed only for reference. The market is thin: about $8.5k liquidity and almost no volume, so use a limit order at 0.47 or better."
+    },
+    {
+      "id": "digest-2026-12-01-4",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Wake Forest at LSU",
+      "when": "9:00 PM ET",
+      "selection": "Wake Forest ML",
+      "book": "bet365",
+      "odds": 475,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.163,
+      "reasoning": "LSU is 8-0 and the market makes them 82.6%, but ESPN BPI has them at only 73.2%. The blend gives Wake Forest (6-2) about a 20.2% chance to win outright. bet365 +475 implies 17.4%, so EV is about +16%; DraftKings is +470, and FanDuel's +450 is still about +11%. The line moved from LSU -11.5 to -10.5 toward Wake. This is a long shot, so the stake is small."
+    },
+    {
+      "id": "digest-2026-12-01-5",
+      "tier": "value",
+      "sport": "PARLAY",
+      "market": "Parlay",
+      "matchup": "Iowa +1.5 + Denver +2.5",
+      "when": "7:00 PM ET",
+      "selection": "Iowa +1.5 + Denver +2.5",
+      "book": "FanDuel",
+      "odds": 285,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.187,
+      "reasoning": "Two independent college basketball edges priced at FanDuel (Iowa +1.5 -106, Denver +2.5 -102), which pays about +285. The joint fair probability is about 30.9% (0.548 x 0.563), so EV is about +19%. Parlays are 1-5 this season, so the stake stays at 0.25u.",
+      "legs": [
+        {
+          "selection": "Iowa +1.5",
+          "book": "FanDuel",
+          "odds": -106
+        },
+        {
+          "selection": "Denver +2.5",
+          "book": "FanDuel",
+          "odds": -102
+        }
+      ]
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "units": 0.631,
+      "usd": 6.31
+    },
+    "season": {
+      "w": 24,
+      "l": 22,
+      "p": 0,
+      "units": 3.1020000000000003,
+      "usd": 31.02,
+      "hitRate": 0.5217
+    }
+  },
+  "passed": [
+    "Duke +3.5 at Florida (about +4.9%): thin, the value has already moved (5.5 to 3.5 on Duke money), and Burke is on Florida. Pass.",
+    "Ole Miss +1.5 at Virginia Tech (Polymarket only): the blend shows about +7% at Polymarket's 0.53 ask, but the line moved 3 points toward VT (from VT +1.5 to VT -1.5), with 54% of the money on VT from only 22% of tickets. That's sharp money against Ole Miss. Pass.",
+    "Florida State/Tennessee (TEN -5.5 about +5.7%) and Arkansas/UNC (UNC +1 about +5%): both lines moved against our side (reverse line movement), so we pass.",
+    "Texas +4.5 at Louisville (about +4.4%) and Wisconsin/Northwestern NW ML +235 (about +6.7%): too thin or one-source. Pass.",
+    "NBA sides (Hawks +1.5, Jazz +4.5, Wolves +3.5, about +5% to +9%): every game has long injury lists (ATL without McCollum and four others with Giannis day-to-day for MIA; Curry/Porzingis/Markkanen/JJJ out; Edwards and Lillard out), so the ratings aren't trustworthy. Pass.",
+    "Big college hoops spreads (Michigan -41.5, Iowa State -42.5, Arizona -36.5 and others): the model isn't used on spreads over 12. Pass.",
+    "Favorite teams: Bruins vs Avalanche (8 PM ET). There's no verified NHL side model, so no pick for or against Boston; the game's Over 6 shows up only as a 0u totals lean. Notre Dame, Celtics, Red Sox and Aston Villa don't play today.",
+    "No CFB, NFL or MLB today. Soccer: Ipswich/Coventry only shows up in totals tracking."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
+}
