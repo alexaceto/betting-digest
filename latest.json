@@ -1,69 +1,52 @@
 {
-  "date": "2026-12-02",
-  "fetchedAt": 1796218200000,
-  "stakeUnits": 1.0,
+  "date": "2026-12-03",
+  "fetchedAt": 1796304900000,
+  "stakeUnits": 0.5,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-02-1",
+      "id": "digest-2026-12-03-1",
       "tier": "top",
       "sport": "NCAAB",
-      "market": "Spread",
-      "matchup": "Robert Morris at IU Indy",
-      "when": "6:30 PM ET",
-      "selection": "Robert Morris +3.5",
-      "book": "DraftKings",
-      "odds": -110,
-      "units": 0.75,
-      "confidence": 3,
-      "estEv": 0.096,
-      "reasoning": "The no-vig consensus moneyline (IU Indy -160 / RMU +135) makes IU Indy 59.1%, but ESPN BPI has Robert Morris as the slight favorite (IU Indy 46.2%). Our 70/30 blend has IU Indy by about 1.5, so RMU covers +3.5 about 57.4% of the time, which is about +9.6% EV at -110. Dimers' model independently lists RMU +3.5 as its best value (58.4% cover). +3.5 -110 is posted at DraftKings, BetMGM, bet365 and Caesars (FanDuel only has +2.5 -102). IU Indy has lost 4 of its last 5, and a Pittsburgh beat preview on X expects RMU's frontcourt to control the glass. No injuries are listed for either team. Risk: RMU is 2-6, and ScoreProb has IU Indy by 6."
-    },
-    {
-      "id": "digest-2026-12-02-2",
-      "tier": "value",
-      "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Bowling Green at Kent State",
-      "when": "7:00 PM ET",
-      "selection": "Kent State ML",
-      "book": "FanDuel",
-      "odds": -150,
-      "units": 0.25,
+      "matchup": "Idaho State at Southern Utah",
+      "when": "8:30 PM ET",
+      "selection": "Southern Utah ML",
+      "book": "DraftKings",
+      "odds": -142,
+      "units": 0.5,
       "confidence": 2,
-      "estEv": 0.04,
-      "reasoning": "The market makes Kent State 59.1% (consensus -160/+135), and ESPN BPI has them at 73.6%. Our blend is 63.5%, which works out to +5.8% at FanDuel's -150, the best price (BetMGM/Caesars -160 to -165, DraftKings -162). Three outside models (Dimers 59.5%, The Breakdown 66%, College Hoops Lab 62%) average about 62%, so we shade the EV to about +4% and keep the stake small. The line moved from Kent -2.5 to -3.5 since the open, toward our side. The Breakdown lists Kent State's Quinn Woidke and BG's Christ Essandoko as expected out."
+      "estEv": 0.048,
+      "reasoning": "The no-vig consensus moneyline (SUU -145 / Idaho State +120) makes Southern Utah 56.6%, and ESPN BPI has them at 73.0%. Our 70/30 blend is 61.5%, which is about +4.8% EV at DraftKings' -142, the best price (FanDuel -146, BetMGM/Caesars -145, BetRivers -150). Four outside models also favor SUU: ATS.io 62%, College Hoops Lab 63%, Bandwagon 58% and Mid-Major Hoops 73.8%, which average about 64%. SUU is the home team in its first Big Sky game since 2022, and per an X post it has won eight straight against Idaho State. Risk: SUU has lost six straight, and the spread drifted from -3.5 at the open to -2.5. That 1-point move is under our 2-point pass rule. No injuries are listed on ESPN for either team."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 3,
-      "l": 2,
+      "w": 2,
+      "l": 0,
       "p": 0,
-      "units": 1.4169999999999998,
-      "usd": 14.17
+      "units": 0.8490000000000001,
+      "usd": 8.49
     },
     "season": {
-      "w": 27,
+      "w": 29,
       "l": 24,
       "p": 0,
-      "units": 4.519,
-      "usd": 45.19,
-      "hitRate": 0.5294
+      "units": 5.368,
+      "usd": 53.68,
+      "hitRate": 0.5472
     }
   },
   "passed": [
-    "New Hampshire +4.5 vs Harvard (blend about +10% at BetMGM -115): the edge comes entirely from ESPN BPI (UNH 51.7%), while the market (38.8%), Kalshi (Harvard 66%), Dimers (UNH +4.5 covers 49.7%) and Covers (Harvard by 4.9) all side with Harvard. When the outside models are averaged in, the edge is close to zero. Pass.",
-    "UNC Wilmington at Marshall (Marshall ML +155), UNLV +1.5 at San Francisco and Cal +1.5 at Utah: each shows +5% to +13%, but the line moved 2 to 3 points against our side. Pass.",
-    "Army ML vs UMBC (-138, about +5.6%): Army went from -4 to -2.5, and Army has 62% of the tickets but only 13% of the money, so the sharp money is on UMBC. Pass.",
-    "Morehead State +2.5 vs Bellarmine (FanDuel -120, blend about +6.8%): Dimers has the cover at 50.8%, so the model edge doesn't hold up. Pass.",
-    "Campbell at Longwood (Polymarket only): Polymarket has Longwood ML at a 0.50 ask (50.0%, +100) on about $3 of volume, and Longwood +1.5 at a 0.55 ask (55.0%, -122). The blend shows about +4% to +5% after a 1% fee, but Dimers, The Breakdown and ProbableStats all favor Campbell. Thin market and split models. Pass.",
-    "George Mason at High Point (Polymarket only) and Kentucky at Virginia (Polymarket only; books Virginia -13.5): there's no edge on Mason/High Point, and the model isn't used on spreads over 12. Pass.",
-    "NBA sides (Nuggets/76ers, Grizzlies/Pistons and others): injury lists are long (PHI without Jaylen Brown; DET without Cunningham and Duren; MEM without Edey and four others), and the Nuggets line jumped 4.5 to 6.5. The ratings aren't trustworthy, so we pass. Celtics -12 vs Hornets (favorite team): the blend is about -1% EV, so there's no pick for or against Boston.",
-    "Everton at Aston Villa (favorite team, 3:15 PM ET), plus the other EPL games and Atlético at Barcelona / Real Madrid at Real Sociedad: there's no verified soccer side model, so we make no side pick.",
-    "Vanderbilt at Notre Dame (favorite team): ND +6.5 is about -1% EV after the move from +7.5. There's no pick for or against Notre Dame.",
-    "NHL (3 games): no verified side model. No CFB, NFL or MLB today.",
-    "No parlay today: there's only one other edge to pair with, and parlays are 2-5 this season."
+    "Eastern Washington +7.5 at Portland State (Bally Bet -108, blend about +11%): Bally's +7.5 and BetRivers' +6.5 sit off the +5.5 consensus and look stale. Outside models (ATS.io, Sportsgambler, Hardwood Bricks) favor Portland State by 9 to 12. Pass.",
+    "Northern Colorado +1.5 vs Idaho (blend about +10%): the line flipped from UNC -1.5 to Idaho -1.5, a 3-point move against us. Pass.",
+    "Grambling +9.5 at Howard (BetMGM -105, about +6%): outside models are split. ProbableStats has Howard by 7.5, but BetMGM's model (9.6), Bandwagon (11) and Agatha (14) all have Howard covering, and the line moved 8.5 to 9.5 against Grambling. Pass.",
+    "Nicholls +1.5 vs UTRGV (about +5%): ATS.io (57%), Overline (57%), SidelineWire and PicksMammoth all lean UTRGV. Pass.",
+    "Utah Tech -4.5 vs Weber State (bet365 -114, about +4%): ProbableStats has Utah Tech by 4.4, and ATS.io (71%) matches the market. Once those are averaged in, the edge is about 0. Pass.",
+    "Montana +2.5 at Northern Arizona, Long Beach State ML +220 vs Utah Valley, and UC Riverside ML +490 at UC Irvine: the first two are contradicted by outside models (NAU 54-58%, Utah Valley 70-75%), and we found no reliable outside model for UCR. Pass.",
+    "James Madison at Elon (Polymarket only): Polymarket has JMU ML at a 0.58 ask (58.0%, -138; about $25K liquidity, under $100 volume), and our blend makes JMU 58.6%, which is about 0% EV after a 1% fee. JMU -2.5 at a 0.51 ask (51%, -104) is also about breakeven. Pass. Coppin State at VCU (Polymarket only; books VCU -31.5): spreads over 12 are skipped. Virginia Lynchburg at Radford: non-D1 opponent, no line. Pass.",
+    "Chiefs at Rams (NFL): there's a big line move from the open (see VSiN). NBA (Wizards/Heat, Cavaliers/Bulls, Jazz/Blazers): the best is the Wizards ML +370 at about +4% from a ratings-only edge on a 10.5-point spread. Pass. NHL (12 games): no verified side model. No CFB, MLB or top-league soccer sides today. No favorite teams (Notre Dame, Aston Villa, Red Sox, Celtics, Bruins) play today.",
+    "No parlay: there's only one pick, and parlays are 2-5 this season."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
 }
