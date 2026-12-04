@@ -1,52 +1,121 @@
 {
-  "date": "2026-12-03",
-  "fetchedAt": 1796304900000,
-  "stakeUnits": 0.5,
+  "date": "2026-12-04",
+  "fetchedAt": 1796389200000,
+  "stakeUnits": 2.25,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-03-1",
+      "id": "digest-2026-12-04-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Lafayette at Fairleigh Dickinson",
+      "when": "7:00 PM ET",
+      "selection": "Fairleigh Dickinson +1.5",
+      "book": "BetRivers",
+      "odds": -114,
+      "units": 0.75,
+      "confidence": 3,
+      "estEv": 0.08,
+      "reasoning": "The no-vig market makes FDU 48.9% to win, and ESPN BPI has them at 59.7%. Our 70/30 blend is 52.1% (FDU by about 0.6), which gives about a 57.6% chance to cover +1.5 and about +8% EV at BetRivers -114 (FanDuel and DraftKings -120 are still about +5.6%). Outside models agree: NCAAB.co has FDU at 56%, and iHeart and Pick Dawgz both pick FDU +1.5. FDU has won four straight and is 4-0 at home, and Lafayette is 0-4 on the road. The FDU moneyline has moved from +110 at the open to -105. ESPN lists no injuries."
+    },
+    {
+      "id": "digest-2026-12-04-2",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Idaho State at Southern Utah",
-      "when": "8:30 PM ET",
-      "selection": "Southern Utah ML",
-      "book": "DraftKings",
-      "odds": -142,
+      "matchup": "Hawai'i at Loyola Marymount",
+      "when": "10:00 PM ET",
+      "selection": "Loyola Marymount ML",
+      "book": "FanDuel",
+      "odds": -160,
       "units": 0.5,
       "confidence": 2,
-      "estEv": 0.048,
-      "reasoning": "The no-vig consensus moneyline (SUU -145 / Idaho State +120) makes Southern Utah 56.6%, and ESPN BPI has them at 73.0%. Our 70/30 blend is 61.5%, which is about +4.8% EV at DraftKings' -142, the best price (FanDuel -146, BetMGM/Caesars -145, BetRivers -150). Four outside models also favor SUU: ATS.io 62%, College Hoops Lab 63%, Bandwagon 58% and Mid-Major Hoops 73.8%, which average about 64%. SUU is the home team in its first Big Sky game since 2022, and per an X post it has won eight straight against Idaho State. Risk: SUU has lost six straight, and the spread drifted from -3.5 at the open to -2.5. That 1-point move is under our 2-point pass rule. No injuries are listed on ESPN for either team."
+      "estEv": 0.038,
+      "reasoning": "The no-vig market makes LMU 60.2%, and ESPN BPI has them at 72.7%. The blend is 63.9%, which is about +3.8% EV at FanDuel -160, the best price (Caesars/BetMGM -170, DK -175). Outside models line up: The Breakdown 68%, ATS.io 67% and The Lab Analytics 70%. Hawai'i shoots 28.1% from three (No. 322), has played five of seven games at home, and is winless away from home. Both teams have one player listed out (LMU: AJ Thomas; Hawai'i: Houran Dan). The spread has come down from -4.5 to -3.5, so we take the moneyline rather than laying points."
+    },
+    {
+      "id": "digest-2026-12-04-3",
+      "tier": "top",
+      "sport": "NCAAF",
+      "market": "Spread",
+      "matchup": "Louisiana Tech at Georgia Southern (Sun Belt Championship)",
+      "when": "7:00 PM ET",
+      "selection": "Georgia Southern -3.5",
+      "book": "FanDuel",
+      "odds": 100,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.036,
+      "reasoning": "The no-vig market makes Georgia Southern 59.1%, and ESPN FPI has them at 65.3%. The blend projects GaSo by about 4.2, which is a 51.9% cover at -3.5 and about +3.6% EV at FanDuel even money (Caesars -3 -110 is the next-best number). VSiN's game preview picks Georgia Southern -3, and Gridcast projects GaSo by 5 (63%). GaSo won the regular-season meeting 41-3 last week with a school-record 12 sacks. Makinen notes Louisiana Tech averaged 9.8 yards per pass attempt in that game and expects it to be closer (his best bet is the Under 52.5). The forecast for Statesboro is 66F with a 25% chance of rain."
+    },
+    {
+      "id": "digest-2026-12-04-4",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Grambling vs Tennessee State (Chris Paul HBCU Classic, Washington DC)",
+      "when": "6:00 PM ET",
+      "selection": "Grambling +7.5",
+      "book": "DraftKings",
+      "odds": -105,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.03,
+      "reasoning": "The market makes Tennessee State 71%, but ESPN BPI has them at only 59.2% on a neutral floor. Our raw blend shows about +15% EV on +7.5, but outside models are split: ATS.io gives Grambling 56% to cover, and WagerTalk takes Grambling +7.5 (TSU 78-72), while Dimers has TSU -6.5 covering 59.5% of the time. Grambling also played at Howard last night, so it's on no rest. We shrink the edge to about +3% and keep the stake at 0.25u. DraftKings is the only book still at +7.5 -105; Caesars and BetMGM are +7.5 -110, and the rest are at +6.5."
+    },
+    {
+      "id": "digest-2026-12-04-5",
+      "tier": "value",
+      "sport": "PARLAY",
+      "market": "Parlay",
+      "matchup": "Fairleigh Dickinson +1.5 + Georgia Southern -3.5",
+      "when": "7:00 PM ET",
+      "selection": "FDU +1.5 (FanDuel -120) + Georgia Southern -3.5 (FanDuel +100)",
+      "book": "FanDuel",
+      "odds": 267,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.096,
+      "reasoning": "These are two independent top-pick edges priced at FanDuel (FDU +1.5 -120, GaSo -3.5 +100), which pays about +267. The joint fair probability is about 29.9% (0.576 x 0.519), so EV is about +9.6%. Parlays are 2-5 this season, so the stake stays at 0.25u.",
+      "legs": [
+        {
+          "selection": "FDU +1.5",
+          "book": "FanDuel",
+          "odds": -120
+        },
+        {
+          "selection": "Georgia Southern -3.5",
+          "book": "FanDuel",
+          "odds": 100
+        }
+      ]
     }
   ],
   "record": {
     "yesterday": {
-      "w": 2,
-      "l": 0,
+      "w": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.8490000000000001,
-      "usd": 8.49
+      "units": -0.5,
+      "usd": -5.0
     },
     "season": {
       "w": 29,
-      "l": 24,
+      "l": 25,
       "p": 0,
-      "units": 5.368,
-      "usd": 53.68,
-      "hitRate": 0.5472
+      "units": 4.868,
+      "usd": 48.68,
+      "hitRate": 0.537
     }
   },
   "passed": [
-    "Eastern Washington +7.5 at Portland State (Bally Bet -108, blend about +11%): Bally's +7.5 and BetRivers' +6.5 sit off the +5.5 consensus and look stale. Outside models (ATS.io, Sportsgambler, Hardwood Bricks) favor Portland State by 9 to 12. Pass.",
-    "Northern Colorado +1.5 vs Idaho (blend about +10%): the line flipped from UNC -1.5 to Idaho -1.5, a 3-point move against us. Pass.",
-    "Grambling +9.5 at Howard (BetMGM -105, about +6%): outside models are split. ProbableStats has Howard by 7.5, but BetMGM's model (9.6), Bandwagon (11) and Agatha (14) all have Howard covering, and the line moved 8.5 to 9.5 against Grambling. Pass.",
-    "Nicholls +1.5 vs UTRGV (about +5%): ATS.io (57%), Overline (57%), SidelineWire and PicksMammoth all lean UTRGV. Pass.",
-    "Utah Tech -4.5 vs Weber State (bet365 -114, about +4%): ProbableStats has Utah Tech by 4.4, and ATS.io (71%) matches the market. Once those are averaged in, the edge is about 0. Pass.",
-    "Montana +2.5 at Northern Arizona, Long Beach State ML +220 vs Utah Valley, and UC Riverside ML +490 at UC Irvine: the first two are contradicted by outside models (NAU 54-58%, Utah Valley 70-75%), and we found no reliable outside model for UCR. Pass.",
-    "James Madison at Elon (Polymarket only): Polymarket has JMU ML at a 0.58 ask (58.0%, -138; about $25K liquidity, under $100 volume), and our blend makes JMU 58.6%, which is about 0% EV after a 1% fee. JMU -2.5 at a 0.51 ask (51%, -104) is also about breakeven. Pass. Coppin State at VCU (Polymarket only; books VCU -31.5): spreads over 12 are skipped. Virginia Lynchburg at Radford: non-D1 opponent, no line. Pass.",
-    "Chiefs at Rams (NFL): there's a big line move from the open (see VSiN). NBA (Wizards/Heat, Cavaliers/Bulls, Jazz/Blazers): the best is the Wizards ML +370 at about +4% from a ratings-only edge on a 10.5-point spread. Pass. NHL (12 games): no verified side model. No CFB, MLB or top-league soccer sides today. No favorite teams (Notre Dame, Aston Villa, Red Sox, Celtics, Bruins) play today.",
-    "No parlay: there's only one pick, and parlays are 2-5 this season."
+    "Sam Houston at Rice: Rice +1.5 (Caesars -110) is about +4.7% in our blend, but outside models favor Sam Houston (CBB Composite 66%, JThom 58%, ATS.io 55%). Pass on the side. The Over is a tracking-only totals lean.",
+    "Merrimack +4.5 at Siena (about +3.7%) and Brown +2.5 at Bryant (about +3.4%): small edges, and we couldn't find outside confirmation. Pass.",
+    "Florida A&M at Norfolk State (Polymarket only): Polymarket has Norfolk State ML at a 0.72 ask (72%, -257; about $10K liquidity, $5 volume), and our blend makes Norfolk State 70.2%, which is negative EV. FAMU +5.5 at about a 0.51 ask (51%, -104, thin) has about a 48.9% cover chance, which is also negative. Pass. Books have Norfolk State -6.5 for reference only.",
+    "Harvard at Duke (-32.5) and Wagner at High Point (-27.5): spreads over 12 are skipped.",
+    "CFB: Texas Tech +2 (+3%) goes against VSiN's Utah picks, New Mexico -9.5 (+2.6%) comes after a 2.5-point move, Jax State ML +440 is about +2.6%, and Boise State -17.5 is negative. All below the bar. Pass.",
+    "NBA (76ers/Hawks, Spurs/Mavericks): the best is Hawks +1.5 at about +1.9%. Pass. NHL (4 games): no verified side model. Top-league soccer (Alaves-Espanyol, Bologna-Roma, Bayern-Paderborn, Toulouse-PSG): no verified model edge. No MLB or NFL games today. No favorite teams (Notre Dame, Aston Villa, Red Sox, Celtics, Bruins) are on today's lined slate."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
 }
