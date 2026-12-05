@@ -1,121 +1,108 @@
 {
-  "date": "2026-12-04",
-  "fetchedAt": 1796389200000,
-  "stakeUnits": 2.25,
+  "date": "2026-12-05",
+  "fetchedAt": 1796475600000,
+  "stakeUnits": 1.75,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-04-1",
+      "id": "digest-2026-12-05-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "Lafayette at Fairleigh Dickinson",
-      "when": "7:00 PM ET",
-      "selection": "Fairleigh Dickinson +1.5",
-      "book": "BetRivers",
+      "matchup": "La Salle at Drexel (Big 5 Classic, Xfinity Mobile Arena)",
+      "when": "2:00 PM ET",
+      "selection": "Drexel +1.5",
+      "book": "FanDuel",
       "odds": -114,
       "units": 0.75,
       "confidence": 3,
-      "estEv": 0.08,
-      "reasoning": "The no-vig market makes FDU 48.9% to win, and ESPN BPI has them at 59.7%. Our 70/30 blend is 52.1% (FDU by about 0.6), which gives about a 57.6% chance to cover +1.5 and about +8% EV at BetRivers -114 (FanDuel and DraftKings -120 are still about +5.6%). Outside models agree: NCAAB.co has FDU at 56%, and iHeart and Pick Dawgz both pick FDU +1.5. FDU has won four straight and is 4-0 at home, and Lafayette is 0-4 on the road. The FDU moneyline has moved from +110 at the open to -105. ESPN lists no injuries."
+      "estEv": 0.07,
+      "reasoning": "The no-vig market makes Drexel 48.9% to win, and ESPN BPI has them at 66.5%. Our 70/30 blend is 54.2% (Drexel by about 1.2), which is about a 59.5% chance to cover +1.5. We shrink that to about 57% because Dimers has Drexel +1.5 covering only 54.8%, which leaves about +7% EV at FanDuel -114, the best price (bet365 -119, BetMGM -120, DK -128). Other outside models lean the same way: Olympus Bets has Drexel 55% to win, AccuScore 58%, and Bleacher Nation's model picks Drexel +1.5 (75-74). 80% of moneyline money is on Drexel, but the ML has drifted from -120 at the open to -105. ESPN lists no injuries."
     },
     {
-      "id": "digest-2026-12-04-2",
+      "id": "digest-2026-12-05-2",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Hawai'i at Loyola Marymount",
-      "when": "10:00 PM ET",
-      "selection": "Loyola Marymount ML",
+      "matchup": "USC Upstate at North Carolina Central",
+      "when": "2:00 PM ET",
+      "selection": "North Carolina Central ML",
       "book": "FanDuel",
-      "odds": -160,
+      "odds": -122,
       "units": 0.5,
-      "confidence": 2,
-      "estEv": 0.038,
-      "reasoning": "The no-vig market makes LMU 60.2%, and ESPN BPI has them at 72.7%. The blend is 63.9%, which is about +3.8% EV at FanDuel -160, the best price (Caesars/BetMGM -170, DK -175). Outside models line up: The Breakdown 68%, ATS.io 67% and The Lab Analytics 70%. Hawai'i shoots 28.1% from three (No. 322), has played five of seven games at home, and is winless away from home. Both teams have one player listed out (LMU: AJ Thomas; Hawai'i: Houran Dan). The spread has come down from -4.5 to -3.5, so we take the moneyline rather than laying points."
+      "confidence": 3,
+      "estEv": 0.083,
+      "reasoning": "The no-vig market makes NCCU 54.3%, and ESPN BPI has them at 75.3%. The blend is 60.6%. Outside models range from Dimers at 57.3% to The Lab Analytics at 73%, so we use about 59.5%, which is about +8% EV at FanDuel -122, the best ML (bet365 -125, DK/Caesars -130, BetMGM -135). NCCU is 3-0 at home and has won five straight there. USC Upstate is 0-5 on the road and has lost 11 straight road games. The spread has come in from -2.5 to -1.5, so we take the moneyline instead of laying points. ESPN lists no injuries."
     },
     {
-      "id": "digest-2026-12-04-3",
-      "tier": "top",
-      "sport": "NCAAF",
-      "market": "Spread",
-      "matchup": "Louisiana Tech at Georgia Southern (Sun Belt Championship)",
-      "when": "7:00 PM ET",
-      "selection": "Georgia Southern -3.5",
-      "book": "FanDuel",
-      "odds": 100,
-      "units": 0.5,
-      "confidence": 2,
-      "estEv": 0.036,
-      "reasoning": "The no-vig market makes Georgia Southern 59.1%, and ESPN FPI has them at 65.3%. The blend projects GaSo by about 4.2, which is a 51.9% cover at -3.5 and about +3.6% EV at FanDuel even money (Caesars -3 -110 is the next-best number). VSiN's game preview picks Georgia Southern -3, and Gridcast projects GaSo by 5 (63%). GaSo won the regular-season meeting 41-3 last week with a school-record 12 sacks. Makinen notes Louisiana Tech averaged 9.8 yards per pass attempt in that game and expects it to be closer (his best bet is the Under 52.5). The forecast for Statesboro is 66F with a 25% chance of rain."
-    },
-    {
-      "id": "digest-2026-12-04-4",
+      "id": "digest-2026-12-05-3",
       "tier": "value",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "Grambling vs Tennessee State (Chris Paul HBCU Classic, Washington DC)",
-      "when": "6:00 PM ET",
-      "selection": "Grambling +7.5",
-      "book": "DraftKings",
-      "odds": -105,
+      "matchup": "Radford at East Carolina",
+      "when": "2:00 PM ET",
+      "selection": "Radford +2.5 (Polymarket only)",
+      "book": "Polymarket",
+      "odds": -100,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.03,
-      "reasoning": "The market makes Tennessee State 71%, but ESPN BPI has them at only 59.2% on a neutral floor. Our raw blend shows about +15% EV on +7.5, but outside models are split: ATS.io gives Grambling 56% to cover, and WagerTalk takes Grambling +7.5 (TSU 78-72), while Dimers has TSU -6.5 covering 59.5% of the time. Grambling also played at Howard last night, so it's on no rest. We shrink the edge to about +3% and keep the stake at 0.25u. DraftKings is the only book still at +7.5 -105; Caesars and BetMGM are +7.5 -110, and the rest are at +6.5."
+      "estEv": 0.069,
+      "reasoning": "Polymarket only (Radford is a Virginia school). On Polymarket, Radford +2.5 is about a 0.50 ask (50% implied, about -100 before the fee). The market is thin: about $10K of liquidity and $190 traded. Our blend makes ECU 54.9% to win (Radford +1.3 underdog), which is about a 54.2% chance for Radford to cover +2.5. Dimers has Radford covering 57.7% and The Breakdown has Radford 51% to win outright, while Olympus Bets has ECU 59%. Using about 54% against a 0.505 effective cost (the ask plus an assumed 1% fee) gives about +7% EV. The Breakdown lists Radford's Zion Walker as out. 93% of spread tickets are on ECU. Sportsbook reference only: Radford +2.5 -102 at FanDuel."
     },
     {
-      "id": "digest-2026-12-04-5",
+      "id": "digest-2026-12-05-4",
       "tier": "value",
       "sport": "PARLAY",
       "market": "Parlay",
-      "matchup": "Fairleigh Dickinson +1.5 + Georgia Southern -3.5",
-      "when": "7:00 PM ET",
-      "selection": "FDU +1.5 (FanDuel -120) + Georgia Southern -3.5 (FanDuel +100)",
+      "matchup": "Drexel +1.5 + North Carolina Central ML",
+      "when": "2:00 PM ET",
+      "selection": "Drexel +1.5 (FanDuel -114) + NCCU ML (FanDuel -122)",
       "book": "FanDuel",
-      "odds": 267,
+      "odds": 242,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.096,
-      "reasoning": "These are two independent top-pick edges priced at FanDuel (FDU +1.5 -120, GaSo -3.5 +100), which pays about +267. The joint fair probability is about 29.9% (0.576 x 0.519), so EV is about +9.6%. Parlays are 2-5 this season, so the stake stays at 0.25u.",
+      "estEv": 0.149,
+      "reasoning": "These are the two top-pick edges, both priced at FanDuel (Drexel +1.5 -114, NCCU ML -122), which pays about +242. The joint fair probability is about 33.6% (0.57 x 0.595), so EV is about +15%. Parlays are 3-5 this season, so the stake stays at 0.25u.",
       "legs": [
         {
-          "selection": "FDU +1.5",
+          "selection": "Drexel +1.5",
           "book": "FanDuel",
-          "odds": -120
+          "odds": -114
         },
         {
-          "selection": "Georgia Southern -3.5",
+          "selection": "NCCU ML",
           "book": "FanDuel",
-          "odds": 100
+          "odds": -122
         }
       ]
     }
   ],
   "record": {
     "yesterday": {
-      "w": 0,
-      "l": 1,
+      "w": 3,
+      "l": 2,
       "p": 0,
-      "units": -0.5,
-      "usd": -5.0
+      "units": 1.076,
+      "usd": 10.76
     },
     "season": {
-      "w": 29,
-      "l": 25,
+      "w": 32,
+      "l": 27,
       "p": 0,
-      "units": 4.868,
-      "usd": 48.68,
-      "hitRate": 0.537
+      "units": 5.944000000000001,
+      "usd": 59.44,
+      "hitRate": 0.5424
     }
   },
   "passed": [
-    "Sam Houston at Rice: Rice +1.5 (Caesars -110) is about +4.7% in our blend, but outside models favor Sam Houston (CBB Composite 66%, JThom 58%, ATS.io 55%). Pass on the side. The Over is a tracking-only totals lean.",
-    "Merrimack +4.5 at Siena (about +3.7%) and Brown +2.5 at Bryant (about +3.4%): small edges, and we couldn't find outside confirmation. Pass.",
-    "Florida A&M at Norfolk State (Polymarket only): Polymarket has Norfolk State ML at a 0.72 ask (72%, -257; about $10K liquidity, $5 volume), and our blend makes Norfolk State 70.2%, which is negative EV. FAMU +5.5 at about a 0.51 ask (51%, -104, thin) has about a 48.9% cover chance, which is also negative. Pass. Books have Norfolk State -6.5 for reference only.",
-    "Harvard at Duke (-32.5) and Wagner at High Point (-27.5): spreads over 12 are skipped.",
-    "CFB: Texas Tech +2 (+3%) goes against VSiN's Utah picks, New Mexico -9.5 (+2.6%) comes after a 2.5-point move, Jax State ML +440 is about +2.6%, and Boise State -17.5 is negative. All below the bar. Pass.",
-    "NBA (76ers/Hawks, Spurs/Mavericks): the best is Hawks +1.5 at about +1.9%. Pass. NHL (4 games): no verified side model. Top-league soccer (Alaves-Espanyol, Bologna-Roma, Bayern-Paderborn, Toulouse-PSG): no verified model edge. No MLB or NFL games today. No favorite teams (Notre Dame, Aston Villa, Red Sox, Celtics, Bruins) are on today's lined slate."
+    "Omaha at Lindenwood: our blend makes Lindenwood ML about +12% (Dimers 55.5%, Odds Board and BangTheBook also pick Lindenwood), but 98% of ML money is on Omaha on 25% of tickets, and the Lindenwood ML has moved from -135 to -118. Sharp money is against the edge, so we pass.",
+    "North Texas at UTSA (American title game): our blend makes UNT ML +175 (bet365/BetRivers) about +12%, and Circa money is heavy on UNT (line -7.5 to -4.5). But QB Tayven Jackson hasn't been cleared and is a game-time decision (Pete Thamel), and ESPN FPI likely assumes he plays. Pass. The Over 57.5 is a tracking-only totals lean.",
+    "Richmond at Old Dominion (Polymarket only): Polymarket has Richmond ML at a 0.49 ask (49%, +104; about $34K liquidity) against our 50.5%, about +2% after the fee. Richmond +2.5 at a 0.58 ask is about +1%. Both are below the bar. Books have ODU -1.5 for reference only.",
+    "Other Virginia games (Polymarket only): ETSU at VMI, Norfolk State +11.5 at Campbell, Virginia Tech at West Virginia (-7.5) and Hampton at Howard all show about 0% or negative EV even at book prices, so we didn't place them. Christendom at Liberty has no line.",
+    "Ball State +2.5 vs Eastern Michigan (+9.5% raw): the line moved from +3.5 against Ball State, 72% of the money is on EMU, and Pick Dawgz and BangTheBook both take EMU. Pass. Kennesaw State +1.5 at Austin Peay (+8% raw): Dimers likes KSU, but The Low Post and Kalshi have Austin Peay at 52-53%. Pass.",
+    "TCU at Notre Dame (CBB, favorite team): TCU +1.5 is about +4% at -122, below the bar, so there's no pick against Notre Dame. The line has flipped from Notre Dame +1.5 to -1.5.",
+    "Big spreads (Stetson, Hofstra, Montana, Drake, Texas State, Tarleton State, etc.) and the long-shot ML outliers they produce in the model: spreads over 12 are skipped. Colorado State at Colorado ML (+41% raw) is a data artifact: the consensus ML disagrees with the -4.5 spread. Pass.",
+    "NBA: Grizzlies ML +180 (BetMGM) is an outlier price, since the +4.5 spread is negative EV. Pass. NHL (12 games), top-league soccer and NFL (Sunday): no verified side model today. No MLB. Bruins (vs Detroit) and Celtics have no side pick."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
 }
