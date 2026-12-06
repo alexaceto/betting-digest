@@ -1,108 +1,106 @@
 {
-  "date": "2026-12-05",
-  "fetchedAt": 1796475600000,
-  "stakeUnits": 1.75,
+  "date": "2026-12-06",
+  "fetchedAt": 1796562000000,
+  "stakeUnits": 1.5,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-05-1",
+      "id": "digest-2026-12-06-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "La Salle at Drexel (Big 5 Classic, Xfinity Mobile Arena)",
+      "matchup": "Siena at Quinnipiac (MAAC, Hamden CT)",
       "when": "2:00 PM ET",
-      "selection": "Drexel +1.5",
+      "selection": "Quinnipiac +3.5",
       "book": "FanDuel",
-      "odds": -114,
-      "units": 0.75,
-      "confidence": 3,
-      "estEv": 0.07,
-      "reasoning": "The no-vig market makes Drexel 48.9% to win, and ESPN BPI has them at 66.5%. Our 70/30 blend is 54.2% (Drexel by about 1.2), which is about a 59.5% chance to cover +1.5. We shrink that to about 57% because Dimers has Drexel +1.5 covering only 54.8%, which leaves about +7% EV at FanDuel -114, the best price (bet365 -119, BetMGM -120, DK -128). Other outside models lean the same way: Olympus Bets has Drexel 55% to win, AccuScore 58%, and Bleacher Nation's model picks Drexel +1.5 (75-74). 80% of moneyline money is on Drexel, but the ML has drifted from -120 at the open to -105. ESPN lists no injuries."
-    },
-    {
-      "id": "digest-2026-12-05-2",
-      "tier": "top",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "USC Upstate at North Carolina Central",
-      "when": "2:00 PM ET",
-      "selection": "North Carolina Central ML",
-      "book": "FanDuel",
-      "odds": -122,
+      "odds": -106,
       "units": 0.5,
       "confidence": 3,
-      "estEv": 0.083,
-      "reasoning": "The no-vig market makes NCCU 54.3%, and ESPN BPI has them at 75.3%. The blend is 60.6%. Outside models range from Dimers at 57.3% to The Lab Analytics at 73%, so we use about 59.5%, which is about +8% EV at FanDuel -122, the best ML (bet365 -125, DK/Caesars -130, BetMGM -135). NCCU is 3-0 at home and has won five straight there. USC Upstate is 0-5 on the road and has lost 11 straight road games. The spread has come in from -2.5 to -1.5, so we take the moneyline instead of laying points. ESPN lists no injuries."
+      "estEv": 0.08,
+      "reasoning": "No-vig market has Quinnipiac 39.8% to win; ESPN BPI has them 53% at home. Our 70/30 blend makes it about Siena by 1.7, a 56.4% chance to cover +3.5; Dimers independently has Quinnipiac +3.5 covering 55.8%, so we use about 56%, roughly +8% EV at FanDuel -106 (bet365 -107, Caesars -110). Quinnipiac has won 4 of the last 5 meetings; the line has held at 3.5 since the open. ESPN lists no injuries. Kalshi/Polymarket (about 60% Siena) and ATS.io (Siena 64%) lean the other way, so the stake stays at 0.5u."
     },
     {
-      "id": "digest-2026-12-05-3",
-      "tier": "value",
+      "id": "digest-2026-12-06-2",
+      "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "Radford at East Carolina",
+      "matchup": "Navy at Air Force (Clune Arena)",
       "when": "2:00 PM ET",
-      "selection": "Radford +2.5 (Polymarket only)",
-      "book": "Polymarket",
-      "odds": -100,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.069,
-      "reasoning": "Polymarket only (Radford is a Virginia school). On Polymarket, Radford +2.5 is about a 0.50 ask (50% implied, about -100 before the fee). The market is thin: about $10K of liquidity and $190 traded. Our blend makes ECU 54.9% to win (Radford +1.3 underdog), which is about a 54.2% chance for Radford to cover +2.5. Dimers has Radford covering 57.7% and The Breakdown has Radford 51% to win outright, while Olympus Bets has ECU 59%. Using about 54% against a 0.505 effective cost (the ask plus an assumed 1% fee) gives about +7% EV. The Breakdown lists Radford's Zion Walker as out. 93% of spread tickets are on ECU. Sportsbook reference only: Radford +2.5 -102 at FanDuel."
+      "selection": "Navy +6.5",
+      "book": "FanDuel",
+      "odds": -110,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.06,
+      "reasoning": "No-vig market makes Air Force 69.6%; ESPN BPI 59.1%. The blend projects Air Force by about 4.7, so Navy +6.5 covers about 56.6%. Outside checks: Dimers likes Navy +5.5 (55.2% cover), The Breakdown projects Air Force by only 3.9 with Riley Dering not with the team; AccuScore has AF 64.5%, Pick Dawgz takes AF. Shrunk to about 55.5%, which is about +6% EV at FanDuel +6.5 -110 (most books are +5.5/+6). The line has drifted from AF -6.5 toward -6. Navy is 0-5 on the road, which is the main risk."
     },
     {
-      "id": "digest-2026-12-05-4",
+      "id": "digest-2026-12-06-3",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Navy at Air Force",
+      "when": "2:00 PM ET",
+      "selection": "Navy ML",
+      "book": "bet365",
+      "odds": 220,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.08,
+      "reasoning": "Higher-payout version of the Navy edge. Blend has Navy 34.6% to win; AccuScore 35.5%, The Breakdown 36%, Dimers 31.7%. Using about 34% at +220 (bet365; FanDuel +215) is about +8% EV. Correlated with the Navy +6.5 top pick, so it's a small 0.25u."
+    },
+    {
+      "id": "digest-2026-12-06-4",
       "tier": "value",
       "sport": "PARLAY",
       "market": "Parlay",
-      "matchup": "Drexel +1.5 + North Carolina Central ML",
+      "matchup": "Quinnipiac +3.5 + Navy +6.5",
       "when": "2:00 PM ET",
-      "selection": "Drexel +1.5 (FanDuel -114) + NCCU ML (FanDuel -122)",
+      "selection": "Quinnipiac +3.5 (FanDuel -106) + Navy +6.5 (FanDuel -110)",
       "book": "FanDuel",
-      "odds": 242,
+      "odds": 271,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.149,
-      "reasoning": "These are the two top-pick edges, both priced at FanDuel (Drexel +1.5 -114, NCCU ML -122), which pays about +242. The joint fair probability is about 33.6% (0.57 x 0.595), so EV is about +15%. Parlays are 3-5 this season, so the stake stays at 0.25u.",
+      "estEv": 0.15,
+      "reasoning": "The two top-pick edges, both at FanDuel, pay about +271. Joint fair probability about 31.1% (0.56 x 0.555), so EV is about +15%. Parlays are 3-6 this season, so the stake stays at 0.25u.",
       "legs": [
         {
-          "selection": "Drexel +1.5",
+          "selection": "Quinnipiac +3.5",
           "book": "FanDuel",
-          "odds": -114
+          "odds": -106
         },
         {
-          "selection": "NCCU ML",
+          "selection": "Navy +6.5",
           "book": "FanDuel",
-          "odds": -122
+          "odds": -110
         }
       ]
     }
   ],
   "record": {
     "yesterday": {
-      "w": 3,
-      "l": 2,
+      "w": 0,
+      "l": 4,
       "p": 0,
-      "units": 1.076,
-      "usd": 10.76
+      "units": -1.75,
+      "usd": -17.5
     },
     "season": {
       "w": 32,
-      "l": 27,
+      "l": 31,
       "p": 0,
-      "units": 5.944000000000001,
-      "usd": 59.44,
-      "hitRate": 0.5424
+      "units": 4.194000000000001,
+      "usd": 41.94,
+      "hitRate": 0.5079
     }
   },
   "passed": [
-    "Omaha at Lindenwood: our blend makes Lindenwood ML about +12% (Dimers 55.5%, Odds Board and BangTheBook also pick Lindenwood), but 98% of ML money is on Omaha on 25% of tickets, and the Lindenwood ML has moved from -135 to -118. Sharp money is against the edge, so we pass.",
-    "North Texas at UTSA (American title game): our blend makes UNT ML +175 (bet365/BetRivers) about +12%, and Circa money is heavy on UNT (line -7.5 to -4.5). But QB Tayven Jackson hasn't been cleared and is a game-time decision (Pete Thamel), and ESPN FPI likely assumes he plays. Pass. The Over 57.5 is a tracking-only totals lean.",
-    "Richmond at Old Dominion (Polymarket only): Polymarket has Richmond ML at a 0.49 ask (49%, +104; about $34K liquidity) against our 50.5%, about +2% after the fee. Richmond +2.5 at a 0.58 ask is about +1%. Both are below the bar. Books have ODU -1.5 for reference only.",
-    "Other Virginia games (Polymarket only): ETSU at VMI, Norfolk State +11.5 at Campbell, Virginia Tech at West Virginia (-7.5) and Hampton at Howard all show about 0% or negative EV even at book prices, so we didn't place them. Christendom at Liberty has no line.",
-    "Ball State +2.5 vs Eastern Michigan (+9.5% raw): the line moved from +3.5 against Ball State, 72% of the money is on EMU, and Pick Dawgz and BangTheBook both take EMU. Pass. Kennesaw State +1.5 at Austin Peay (+8% raw): Dimers likes KSU, but The Low Post and Kalshi have Austin Peay at 52-53%. Pass.",
-    "TCU at Notre Dame (CBB, favorite team): TCU +1.5 is about +4% at -122, below the bar, so there's no pick against Notre Dame. The line has flipped from Notre Dame +1.5 to -1.5.",
-    "Big spreads (Stetson, Hofstra, Montana, Drake, Texas State, Tarleton State, etc.) and the long-shot ML outliers they produce in the model: spreads over 12 are skipped. Colorado State at Colorado ML (+41% raw) is a data artifact: the consensus ML disagrees with the -4.5 spread. Pass.",
-    "NBA: Grizzlies ML +180 (BetMGM) is an outlier price, since the +4.5 spread is negative EV. Pass. NHL (12 games), top-league soccer and NFL (Sunday): no verified side model today. No MLB. Bruins (vs Detroit) and Celtics have no side pick."
+    "Fairfield +7.5 at Merrimack (+6.6% raw): the line moved from +5.5 to +7.5 against Fairfield and Dimers has the cover at only 50.6%. Pass.",
+    "Davidson at Charleston: Charleston +2 at Caesars (+6.2% raw) is a half-point outlier; Dimers, GordStats, Prophet Ratings and ATS.io all favor Davidson by more than the market. Pass.",
+    "Mount St. Mary's at Canisius (Canisius ML +175, +9.7% raw) and Brown at Central Connecticut: lines moved against the blend side. Pass.",
+    "Big spreads (Florida, Auburn, Clemson, North Texas, Saint Louis, UCF, etc.) and the long-shot ML outliers they produce: spreads over 12 are skipped.",
+    "NBA: Thunder +2 vs Lakers (+7.7% raw) — OKC is a home underdog, which signals injury news ESPN BPI may not reflect; unverified, pass. NHL (6 games) and Premier League (Fulham-Everton, Sunderland-Newcastle, Arsenal-Spurs): no verified side model today. No MLB or NCAAF games of note.",
+    "NFL: model sides pass for the QB/injury reasons above; weather unders are covered in the totals section only if the totals model lists them."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
 }
