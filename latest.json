@@ -1,78 +1,63 @@
 {
-  "date": "2026-12-06",
-  "fetchedAt": 1796562000000,
-  "stakeUnits": 1.5,
+  "date": "2026-12-07",
+  "fetchedAt": 1796649300000,
+  "stakeUnits": 1.0,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-06-1",
+      "id": "digest-2026-12-07-1",
       "tier": "top",
-      "sport": "NCAAB",
-      "market": "Spread",
-      "matchup": "Siena at Quinnipiac (MAAC, Hamden CT)",
-      "when": "2:00 PM ET",
-      "selection": "Quinnipiac +3.5",
-      "book": "FanDuel",
-      "odds": -106,
-      "units": 0.5,
-      "confidence": 3,
-      "estEv": 0.08,
-      "reasoning": "No-vig market has Quinnipiac 39.8% to win; ESPN BPI has them 53% at home. Our 70/30 blend makes it about Siena by 1.7, a 56.4% chance to cover +3.5; Dimers independently has Quinnipiac +3.5 covering 55.8%, so we use about 56%, roughly +8% EV at FanDuel -106 (bet365 -107, Caesars -110). Quinnipiac has won 4 of the last 5 meetings; the line has held at 3.5 since the open. ESPN lists no injuries. Kalshi/Polymarket (about 60% Siena) and ATS.io (Siena 64%) lean the other way, so the stake stays at 0.5u."
-    },
-    {
-      "id": "digest-2026-12-06-2",
-      "tier": "top",
-      "sport": "NCAAB",
-      "market": "Spread",
-      "matchup": "Navy at Air Force (Clune Arena)",
-      "when": "2:00 PM ET",
-      "selection": "Navy +6.5",
-      "book": "FanDuel",
-      "odds": -110,
-      "units": 0.5,
-      "confidence": 3,
-      "estEv": 0.06,
-      "reasoning": "No-vig market makes Air Force 69.6%; ESPN BPI 59.1%. The blend projects Air Force by about 4.7, so Navy +6.5 covers about 56.6%. Outside checks: Dimers likes Navy +5.5 (55.2% cover), The Breakdown projects Air Force by only 3.9 with Riley Dering not with the team; AccuScore has AF 64.5%, Pick Dawgz takes AF. Shrunk to about 55.5%, which is about +6% EV at FanDuel +6.5 -110 (most books are +5.5/+6). The line has drifted from AF -6.5 toward -6. Navy is 0-5 on the road, which is the main risk."
-    },
-    {
-      "id": "digest-2026-12-06-3",
-      "tier": "value",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Navy at Air Force",
-      "when": "2:00 PM ET",
-      "selection": "Navy ML",
-      "book": "bet365",
-      "odds": 220,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.08,
-      "reasoning": "Higher-payout version of the Navy edge. Blend has Navy 34.6% to win; AccuScore 35.5%, The Breakdown 36%, Dimers 31.7%. Using about 34% at +220 (bet365; FanDuel +215) is about +8% EV. Correlated with the Navy +6.5 top pick, so it's a small 0.25u."
+      "matchup": "Texas A&M-Corpus Christi at New Orleans (Southland, Lakefront Arena)",
+      "when": "7:30 PM ET",
+      "selection": "Texas A&M-Corpus Christi ML",
+      "book": "FanDuel",
+      "odds": -160,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.05,
+      "reasoning": "No-vig market has the Islanders about 59.6% to win; ESPN BPI has them 77.8% on the road. Our 70/30 blend makes it 65.1%, and Dimers independently has Texas A&M-CC at 64.1% (projected 76-72) and flags value on the moneyline. Using about 64.5% at -160 is roughly +5% EV. The line has moved our way (open TAMU-CC -2.5, now -3.5) and ESPN lists no injuries. Best ML is -160 at FanDuel and bet365 (BetMGM -170, BetRivers -182)."
     },
     {
-      "id": "digest-2026-12-06-4",
+      "id": "digest-2026-12-07-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Mercyhurst at Coppin State (Baltimore)",
+      "when": "7:00 PM ET",
+      "selection": "Coppin State +1.5",
+      "book": "Bally Bet",
+      "odds": -104,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.04,
+      "reasoning": "The no-vig market has Coppin State 48% at home; ESPN BPI has them 58%. The blend makes it close to a pick'em, about a 56.5% chance to cover +1.5. Outside checks pull it down: The Breakdown projects Mercyhurst by 1.2 (Coppin 45%) with Coppin's Tyler Koenig expected out, and Dimers also leans Mercyhurst. Shrunk to about 53%, that is about +4% EV at Bally Bet -104 (BetRivers -105, FanDuel -108, Caesars -110). The line has already moved from Coppin +4.5 to +1.5, so the best of the number is gone; 0.25u only."
+    },
+    {
+      "id": "digest-2026-12-07-3",
       "tier": "value",
       "sport": "PARLAY",
       "market": "Parlay",
-      "matchup": "Quinnipiac +3.5 + Navy +6.5",
-      "when": "2:00 PM ET",
-      "selection": "Quinnipiac +3.5 (FanDuel -106) + Navy +6.5 (FanDuel -110)",
+      "matchup": "Texas A&M-CC ML + Coppin State +1.5",
+      "when": "7:00/7:30 PM ET",
+      "selection": "Texas A&M-CC ML (FanDuel -160) + Coppin State +1.5 (FanDuel -108)",
       "book": "FanDuel",
-      "odds": 271,
+      "odds": 213,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.15,
-      "reasoning": "The two top-pick edges, both at FanDuel, pay about +271. Joint fair probability about 31.1% (0.56 x 0.555), so EV is about +15%. Parlays are 3-6 this season, so the stake stays at 0.25u.",
+      "estEv": 0.08,
+      "reasoning": "The two side edges, both at FanDuel, pay about +213. Joint fair probability about 34% (0.645 x 0.53), so EV is about +8%. Parlays are 3-7 this season, so it stays at 0.25u.",
       "legs": [
         {
-          "selection": "Quinnipiac +3.5",
+          "selection": "Texas A&M-CC ML",
           "book": "FanDuel",
-          "odds": -106
+          "odds": -160
         },
         {
-          "selection": "Navy +6.5",
+          "selection": "Coppin State +1.5",
           "book": "FanDuel",
-          "odds": -110
+          "odds": -108
         }
       ]
     }
@@ -82,25 +67,24 @@
       "w": 0,
       "l": 4,
       "p": 0,
-      "units": -1.75,
-      "usd": -17.5
+      "units": -1.5,
+      "usd": -15.0
     },
     "season": {
       "w": 32,
-      "l": 31,
+      "l": 35,
       "p": 0,
-      "units": 4.194000000000001,
-      "usd": 41.94,
-      "hitRate": 0.5079
+      "units": 2.694000000000001,
+      "usd": 26.94,
+      "hitRate": 0.4776
     }
   },
   "passed": [
-    "Fairfield +7.5 at Merrimack (+6.6% raw): the line moved from +5.5 to +7.5 against Fairfield and Dimers has the cover at only 50.6%. Pass.",
-    "Davidson at Charleston: Charleston +2 at Caesars (+6.2% raw) is a half-point outlier; Dimers, GordStats, Prophet Ratings and ATS.io all favor Davidson by more than the market. Pass.",
-    "Mount St. Mary's at Canisius (Canisius ML +175, +9.7% raw) and Brown at Central Connecticut: lines moved against the blend side. Pass.",
-    "Big spreads (Florida, Auburn, Clemson, North Texas, Saint Louis, UCF, etc.) and the long-shot ML outliers they produce: spreads over 12 are skipped.",
-    "NBA: Thunder +2 vs Lakers (+7.7% raw) — OKC is a home underdog, which signals injury news ESPN BPI may not reflect; unverified, pass. NHL (6 games) and Premier League (Fulham-Everton, Sunderland-Newcastle, Arsenal-Spurs): no verified side model today. No MLB or NCAAF games of note.",
-    "NFL: model sides pass for the QB/injury reasons above; weather unders are covered in the totals section only if the totals model lists them."
+    "Cowboys ML +260 / Cowboys +6.5 (MNF): blend and VSiN systems lean Dallas, but the line moved 2 points toward Seattle. Pass.",
+    "Indiana at Iowa: Iowa ML -134 (+5.9% raw from ESPN BPI 70.6%) but the line moved from Iowa -3.5 to -2.5 against us. Pass.",
+    "Heat at Pacers (Pacers +0.5, +5.3% raw): Giannis Antetokounmpo is day-to-day for Miami; unverified status, pass. Warriors at Pelicans (+3.5, +4.7% raw): Warriors are missing Curry, Porzingis, Butler and Moody and the market has priced it; pass.",
+    "Big spreads (VCU, Mississippi State, Oklahoma, Seton Hall, McNeese, Ole Miss, Fordham) and the long-shot ML outliers they produce: spreads over 12 are skipped.",
+    "NHL (4 games): no verified side model; one totals lean below. No NCAAF, MLB or top-league soccer sides verified today."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
 }
