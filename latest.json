@@ -1,90 +1,64 @@
 {
-  "date": "2026-12-07",
-  "fetchedAt": 1796649300000,
-  "stakeUnits": 1.0,
+  "date": "2026-12-08",
+  "fetchedAt": 1796735400000,
+  "stakeUnits": 0.5,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-07-1",
-      "tier": "top",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Texas A&M-Corpus Christi at New Orleans (Southland, Lakefront Arena)",
-      "when": "7:30 PM ET",
-      "selection": "Texas A&M-Corpus Christi ML",
-      "book": "FanDuel",
-      "odds": -160,
-      "units": 0.5,
-      "confidence": 3,
-      "estEv": 0.05,
-      "reasoning": "No-vig market has the Islanders about 59.6% to win; ESPN BPI has them 77.8% on the road. Our 70/30 blend makes it 65.1%, and Dimers independently has Texas A&M-CC at 64.1% (projected 76-72) and flags value on the moneyline. Using about 64.5% at -160 is roughly +5% EV. The line has moved our way (open TAMU-CC -2.5, now -3.5) and ESPN lists no injuries. Best ML is -160 at FanDuel and bet365 (BetMGM -170, BetRivers -182)."
-    },
-    {
-      "id": "digest-2026-12-07-2",
+      "id": "digest-2026-12-08-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "Mercyhurst at Coppin State (Baltimore)",
+      "matchup": "UAlbany at Cornell (Newman Arena, Ithaca)",
       "when": "7:00 PM ET",
-      "selection": "Coppin State +1.5",
-      "book": "Bally Bet",
-      "odds": -104,
+      "selection": "Cornell -10.5",
+      "book": "BetRivers",
+      "odds": -118,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.04,
-      "reasoning": "The no-vig market has Coppin State 48% at home; ESPN BPI has them 58%. The blend makes it close to a pick'em, about a 56.5% chance to cover +1.5. Outside checks pull it down: The Breakdown projects Mercyhurst by 1.2 (Coppin 45%) with Coppin's Tyler Koenig expected out, and Dimers also leans Mercyhurst. Shrunk to about 53%, that is about +4% EV at Bally Bet -104 (BetRivers -105, FanDuel -108, Caesars -110). The line has already moved from Coppin +4.5 to +1.5, so the best of the number is gone; 0.25u only."
+      "estEv": 0.02,
+      "reasoning": "The line has moved our way (open Cornell -10.5, now -11.5 at DraftKings, FanDuel, bet365 and Caesars), and BetRivers still hangs -10.5 at -118. No-vig market has Cornell 83.9% to win; ESPN BPI has them 91.3%, and our 70/30 blend projects Cornell by 12.3. Outside models mostly agree: The Low Post projects Cornell by 12.5, AccuScore has Cornell 88%, and Pick Dawgz and Tony's Picks both play Cornell -10.5; Covers' projection is lower (84.3-74.3, Cornell by 10.0). Shrinking toward the outside average puts cover probability about 55% at -10.5, roughly +2% EV at -118, so 0.25u only. Laying -11.5 at -110 is about break-even; don't chase it."
     },
     {
-      "id": "digest-2026-12-07-3",
+      "id": "digest-2026-12-08-2",
       "tier": "value",
-      "sport": "PARLAY",
-      "market": "Parlay",
-      "matchup": "Texas A&M-CC ML + Coppin State +1.5",
-      "when": "7:00/7:30 PM ET",
-      "selection": "Texas A&M-CC ML (FanDuel -160) + Coppin State +1.5 (FanDuel -108)",
-      "book": "FanDuel",
-      "odds": 213,
+      "sport": "NBA",
+      "market": "Spread",
+      "matchup": "Celtics at Hawks, NBA Cup semifinal (bet against a favorite team)",
+      "when": "7:00 PM ET",
+      "selection": "Hawks +5.5",
+      "book": "BetRivers",
+      "odds": -108,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.08,
-      "reasoning": "The two side edges, both at FanDuel, pay about +213. Joint fair probability about 34% (0.645 x 0.53), so EV is about +8%. Parlays are 3-7 this season, so it stays at 0.25u.",
-      "legs": [
-        {
-          "selection": "Texas A&M-CC ML",
-          "book": "FanDuel",
-          "odds": -160
-        },
-        {
-          "selection": "Coppin State +1.5",
-          "book": "FanDuel",
-          "odds": -108
-        }
-      ]
+      "estEv": 0.02,
+      "reasoning": "Bet against a favorite team (Celtics). No-vig market has Atlanta 35.7% to win; ESPN BPI has them 41.9% at home, and VSiN's Zach Cohen's best bet is Hawks +5.5 even with CJ McCollum and Luguentz Dort out (ESPN also lists Asa Newell, Mouhamed Gueye and Henri Veesaar out for Atlanta; Boston has a clean report). The edge comes from the rating gap plus Atlanta's perimeter defense against Boston's jump-shooting (Cohen: Hawks fifth in opponent 3P%, Celtics 26th in rim frequency), and Atlanta won the only meeting 87-86 in Boston. The line already moved from Hawks +3.5 to +5.5 on the injury news, so we discount BPI heavily: about 53% to cover, roughly +2% EV at -108 (BetRivers and Bally Bet; FanDuel and BetMGM -110, Caesars -112, DraftKings -115). 0.25u."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 0,
-      "l": 4,
+      "w": 1,
+      "l": 2,
       "p": 0,
-      "units": -1.5,
-      "usd": -15.0
+      "units": -0.188,
+      "usd": -1.88
     },
     "season": {
-      "w": 32,
-      "l": 35,
+      "w": 33,
+      "l": 37,
       "p": 0,
-      "units": 2.694000000000001,
-      "usd": 26.94,
-      "hitRate": 0.4776
+      "units": 2.5060000000000007,
+      "usd": 25.06,
+      "hitRate": 0.4714
     }
   },
   "passed": [
-    "Cowboys ML +260 / Cowboys +6.5 (MNF): blend and VSiN systems lean Dallas, but the line moved 2 points toward Seattle. Pass.",
-    "Indiana at Iowa: Iowa ML -134 (+5.9% raw from ESPN BPI 70.6%) but the line moved from Iowa -3.5 to -2.5 against us. Pass.",
-    "Heat at Pacers (Pacers +0.5, +5.3% raw): Giannis Antetokounmpo is day-to-day for Miami; unverified status, pass. Warriors at Pelicans (+3.5, +4.7% raw): Warriors are missing Curry, Porzingis, Butler and Moody and the market has priced it; pass.",
-    "Big spreads (VCU, Mississippi State, Oklahoma, Seton Hall, McNeese, Ole Miss, Fordham) and the long-shot ML outliers they produce: spreads over 12 are skipped.",
-    "NHL (4 games): no verified side model; one totals lean below. No NCAAF, MLB or top-league soccer sides verified today."
+    "Houston vs Alabama (Jimmy V, 6:30 PM ET): VSiN likes Houston -10.5, but it's -11.5 now and our blend shows under +2%. Pass.",
+    "Green Bay at Bradley (Bradley ML -115 FanDuel, +8.9% raw on ESPN BPI 66.8%) and Evansville at Ball State (Ball State ML -148, +5.7% raw): no line movement or outside model in support. Pass.",
+    "La Salle at Monmouth, South Dakota at Montana, Hofstra at Columbia: the blend likes the home side, but each line moved 2 points against it. Pass.",
+    "Spurs at Grizzlies: Grizzlies +8.5 is negative EV in our blend; Memphis has four questionable players. Pass.",
+    "Big spreads (Notre Dame vs Long Island, George Mason, Virginia, Wake Forest, Kentucky, Texas, DePaul and others) and the long-shot outliers they produce: spreads over 12 are skipped.",
+    "Bruins at Panthers and the rest of NHL (10 games): no verified side model; any NHL totals leans are listed below. No NCAAF, NFL, MLB or top-league soccer games today."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
 }

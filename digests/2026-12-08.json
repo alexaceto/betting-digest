@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-08",
+  "fetchedAt": 1796735400000,
+  "stakeUnits": 0.5,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-08-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "UAlbany at Cornell (Newman Arena, Ithaca)",
+      "when": "7:00 PM ET",
+      "selection": "Cornell -10.5",
+      "book": "BetRivers",
+      "odds": -118,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.02,
+      "reasoning": "The line has moved our way (open Cornell -10.5, now -11.5 at DraftKings, FanDuel, bet365 and Caesars), and BetRivers still hangs -10.5 at -118. No-vig market has Cornell 83.9% to win; ESPN BPI has them 91.3%, and our 70/30 blend projects Cornell by 12.3. Outside models mostly agree: The Low Post projects Cornell by 12.5, AccuScore has Cornell 88%, and Pick Dawgz and Tony's Picks both play Cornell -10.5; Covers' projection is lower (84.3-74.3, Cornell by 10.0). Shrinking toward the outside average puts cover probability about 55% at -10.5, roughly +2% EV at -118, so 0.25u only. Laying -11.5 at -110 is about break-even; don't chase it."
+    },
+    {
+      "id": "digest-2026-12-08-2",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Spread",
+      "matchup": "Celtics at Hawks, NBA Cup semifinal (bet against a favorite team)",
+      "when": "7:00 PM ET",
+      "selection": "Hawks +5.5",
+      "book": "BetRivers",
+      "odds": -108,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.02,
+      "reasoning": "Bet against a favorite team (Celtics). No-vig market has Atlanta 35.7% to win; ESPN BPI has them 41.9% at home, and VSiN's Zach Cohen's best bet is Hawks +5.5 even with CJ McCollum and Luguentz Dort out (ESPN also lists Asa Newell, Mouhamed Gueye and Henri Veesaar out for Atlanta; Boston has a clean report). The edge comes from the rating gap plus Atlanta's perimeter defense against Boston's jump-shooting (Cohen: Hawks fifth in opponent 3P%, Celtics 26th in rim frequency), and Atlanta won the only meeting 87-86 in Boston. The line already moved from Hawks +3.5 to +5.5 on the injury news, so we discount BPI heavily: about 53% to cover, roughly +2% EV at -108 (BetRivers and Bally Bet; FanDuel and BetMGM -110, Caesars -112, DraftKings -115). 0.25u."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "units": -0.188,
+      "usd": -1.88
+    },
+    "season": {
+      "w": 33,
+      "l": 37,
+      "p": 0,
+      "units": 2.5060000000000007,
+      "usd": 25.06,
+      "hitRate": 0.4714
+    }
+  },
+  "passed": [
+    "Houston vs Alabama (Jimmy V, 6:30 PM ET): VSiN likes Houston -10.5, but it's -11.5 now and our blend shows under +2%. Pass.",
+    "Green Bay at Bradley (Bradley ML -115 FanDuel, +8.9% raw on ESPN BPI 66.8%) and Evansville at Ball State (Ball State ML -148, +5.7% raw): no line movement or outside model in support. Pass.",
+    "La Salle at Monmouth, South Dakota at Montana, Hofstra at Columbia: the blend likes the home side, but each line moved 2 points against it. Pass.",
+    "Spurs at Grizzlies: Grizzlies +8.5 is negative EV in our blend; Memphis has four questionable players. Pass.",
+    "Big spreads (Notre Dame vs Long Island, George Mason, Virginia, Wake Forest, Kentucky, Texas, DePaul and others) and the long-shot outliers they produce: spreads over 12 are skipped.",
+    "Bruins at Panthers and the rest of NHL (10 games): no verified side model; any NHL totals leans are listed below. No NCAAF, NFL, MLB or top-league soccer games today."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
+}
