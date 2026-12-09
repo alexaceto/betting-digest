@@ -1,64 +1,298 @@
 {
-  "date": "2026-12-08",
-  "fetchedAt": 1796735400000,
-  "stakeUnits": 0.5,
+  "date": "2026-12-09",
+  "fetchedAt": 1796822400000,
+  "stakeUnits": 0.75,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-08-1",
+      "id": "digest-2026-12-09-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "UAlbany at Cornell (Newman Arena, Ithaca)",
+      "matchup": "Western Michigan at UMass (Mullins Center, Amherst)",
       "when": "7:00 PM ET",
-      "selection": "Cornell -10.5",
-      "book": "BetRivers",
-      "odds": -118,
+      "selection": "Western Michigan +1.5",
+      "book": "FanDuel",
+      "odds": -102,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.02,
-      "reasoning": "The line has moved our way (open Cornell -10.5, now -11.5 at DraftKings, FanDuel, bet365 and Caesars), and BetRivers still hangs -10.5 at -118. No-vig market has Cornell 83.9% to win; ESPN BPI has them 91.3%, and our 70/30 blend projects Cornell by 12.3. Outside models mostly agree: The Low Post projects Cornell by 12.5, AccuScore has Cornell 88%, and Pick Dawgz and Tony's Picks both play Cornell -10.5; Covers' projection is lower (84.3-74.3, Cornell by 10.0). Shrinking toward the outside average puts cover probability about 55% at -10.5, roughly +2% EV at -118, so 0.25u only. Laying -11.5 at -110 is about break-even; don't chase it."
+      "estEv": 0.04,
+      "reasoning": "The line has moved toward Western Michigan: UMass opened -2.5 and is -1.5 now (Caesars -2). Best price is WMU +1.5 -102 at FanDuel (DraftKings -104, BetMGM -105, bet365 -107; Caesars +2 -110). No-vig market has UMass 54.6% to win; ESPN BPI has UMass 50.6%, and our 70/30 blend projects UMass by only 0.8, so WMU +1.5 covers about 52.5% of the time, about +4% EV at -102. Outside checks mostly agree: Dimers lists WMU +1.5 -102 at 54.8% (4.3% edge) and Sports Chat Place's free pick is WMU +1.5; Doc's Sports (Schonwald) takes UMass. WMU (7-2) leads the MAC in scoring defense (63.2 ppg, 24th nationally) but is coming off an 84-64 road loss at Bowling Green; UMass (4-4) has lost two straight, including 88-59 at Wake Forest. 0.25u."
     },
     {
-      "id": "digest-2026-12-08-2",
+      "id": "digest-2026-12-09-2",
       "tier": "value",
-      "sport": "NBA",
-      "market": "Spread",
-      "matchup": "Celtics at Hawks, NBA Cup semifinal (bet against a favorite team)",
-      "when": "7:00 PM ET",
-      "selection": "Hawks +5.5",
-      "book": "BetRivers",
-      "odds": -108,
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "California Baptist at Utah",
+      "when": "9:00 PM ET",
+      "selection": "Under 135.5",
+      "book": "DraftKings",
+      "odds": -112,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.02,
-      "reasoning": "Bet against a favorite team (Celtics). No-vig market has Atlanta 35.7% to win; ESPN BPI has them 41.9% at home, and VSiN's Zach Cohen's best bet is Hawks +5.5 even with CJ McCollum and Luguentz Dort out (ESPN also lists Asa Newell, Mouhamed Gueye and Henri Veesaar out for Atlanta; Boston has a clean report). The edge comes from the rating gap plus Atlanta's perimeter defense against Boston's jump-shooting (Cohen: Hawks fifth in opponent 3P%, Celtics 26th in rim frequency), and Atlanta won the only meeting 87-86 in Boston. The line already moved from Hawks +3.5 to +5.5 on the injury news, so we discount BPI heavily: about 53% to cover, roughly +2% EV at -108 (BetRivers and Bally Bet; FanDuel and BetMGM -110, Caesars -112, DraftKings -115). 0.25u."
+      "estEv": 0.048,
+      "reasoning": "Totals pick (promoted today). Totals model: market 135.5, model 128.6, blend 133.2; fair 55.4% for the Under, EV +4.8% at DraftKings -112. 135.5 is also posted at BetMGM (Under -115) and bet365 (-113); FanDuel, BetRivers and Bally Bet are at 134.5, so the 135.5 number is confirmed at multiple books. The line opened 134.5 and rose to 135.5, which helps the Under. Dimers also lists Over 135.5 as a model play, so outside views are split."
+    },
+    {
+      "id": "digest-2026-12-09-3",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Washington State at Weber State",
+      "when": "2:00 PM ET",
+      "selection": "Under 159.5",
+      "book": "bet365",
+      "odds": -109,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.043,
+      "reasoning": "Totals pick (promoted today). Totals model: market 159.5, model 153.8, blend 157.6; fair 54.4% for the Under, EV +4.3% at bet365 -109 (DraftKings and Caesars -110). 159.5 is the consensus and is also posted at DraftKings, BetMGM and Caesars; FanDuel, BetRivers and Bally Bet are at 158.5. Early game: 2:00 PM ET."
     }
   ],
   "record": {
     "yesterday": {
       "w": 1,
-      "l": 2,
+      "l": 1,
       "p": 0,
-      "units": -0.188,
-      "usd": -1.88
+      "units": -0.038000000000000006,
+      "usd": -0.38
     },
     "season": {
-      "w": 33,
-      "l": 37,
+      "w": 34,
+      "l": 38,
       "p": 0,
-      "units": 2.5060000000000007,
-      "usd": 25.06,
-      "hitRate": 0.4714
+      "units": 2.468000000000001,
+      "usd": 24.68,
+      "hitRate": 0.4722
     }
   },
   "passed": [
-    "Houston vs Alabama (Jimmy V, 6:30 PM ET): VSiN likes Houston -10.5, but it's -11.5 now and our blend shows under +2%. Pass.",
-    "Green Bay at Bradley (Bradley ML -115 FanDuel, +8.9% raw on ESPN BPI 66.8%) and Evansville at Ball State (Ball State ML -148, +5.7% raw): no line movement or outside model in support. Pass.",
-    "La Salle at Monmouth, South Dakota at Montana, Hofstra at Columbia: the blend likes the home side, but each line moved 2 points against it. Pass.",
-    "Spurs at Grizzlies: Grizzlies +8.5 is negative EV in our blend; Memphis has four questionable players. Pass.",
-    "Big spreads (Notre Dame vs Long Island, George Mason, Virginia, Wake Forest, Kentucky, Texas, DePaul and others) and the long-shot outliers they produce: spreads over 12 are skipped.",
-    "Bruins at Panthers and the rest of NHL (10 games): no verified side model; any NHL totals leans are listed below. No NCAAF, NFL, MLB or top-league soccer games today."
+    "NJIT at New Haven Under 133.5 (totals model, EV +10.5%): FanDuel is the only book at 133.5; consensus is 131.5. Skipped under the promotion rule.",
+    "Michigan at Rutgers, Rutgers +5.5: the blend shows about +11% because ESPN BPI has Rutgers at 46.6% vs 33.1% no-vig market, but Rutgers' leading scorer Christian Gurdak (broken nose) is questionable and the line moved from Michigan -3.5 to -5.5. Outside views are split (Dimers, Action Network model and Lineups like Rutgers +5.5; Action Network's Waddell likes Michigan -4.5). Pass on the big raw edge.",
+    "Utah State +5.5 (blend about +3% at FanDuel -102): VSiN's Burke and Action Network's Waddell both like BYU -5.5, and the line moved from BYU -4.5 to -5.5. Shown only as the marquee fun bet.",
+    "Kent State at Central Michigan (CMU +4.5, about +3%), St. Bonaventure at Siena, Eastern Michigan at Toledo: small edges with no outside support. Pass.",
+    "Big spreads (Rider-Georgetown, Purdue Fort Wayne-Xavier, Queens-Baylor, Arkansas-Pine Bluff-Murray State and others) skipped.",
+    "NHL (3 games on TNT/ESPN+): no verified side model. No NBA, NFL, NCAAF or MLB games today; Champions League has 9 games (marquee: Real Madrid at Arsenal)."
   ],
-  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382"
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-09-1",
+      "sport": "WNCAAB",
+      "market": "Moneyline",
+      "matchup": "No. 6 UConn at No. 9 Notre Dame (women)",
+      "when": "7:00 PM ET",
+      "network": "ESPN",
+      "selection": "Notre Dame ML (backs a favorite team)",
+      "line": "ML",
+      "book": "BetRivers",
+      "odds": 160,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.022,
+      "reasoning": "Backs a favorite team (Notre Dame). Top-10 women's matchup on ESPN. Consensus ML Notre Dame +154 / UConn -188, no-vig Notre Dame 37.6%; BetRivers has Notre Dame +160, EV about -2.2%. Notre Dame +4.5 is -110 at DraftKings and FanDuel, about -4.5%. Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "UConn",
+          "abbr": "CONN",
+          "initials": "CONN",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "41"
+          }
+        },
+        {
+          "name": "Notre Dame",
+          "abbr": "ND",
+          "initials": "ND",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "87"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-09-2",
+      "sport": "SOCCER",
+      "market": "Total",
+      "matchup": "Real Madrid at Arsenal (Champions League)",
+      "when": "3:00 PM ET",
+      "network": "Paramount+",
+      "selection": "Under 2.5",
+      "line": "2.5",
+      "book": "FanDuel",
+      "odds": 124,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.019,
+      "reasoning": "Biggest Champions League game of the day. Consensus total 2.5 (Over -148 / Under +115, no-vig Under about 42%); FanDuel has Under 2.5 +124, EV about -1.9%. Arsenal's last five in all competitions were draws (talkSPORT); Sports Mole predicts 1-1, while Racing Post likes both teams to score and Over 2.5. Arsenal are without Saka and Zubimendi (Sports Mole). Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "Real Madrid",
+          "abbr": "RMA",
+          "initials": "RMA",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "86"
+          }
+        },
+        {
+          "name": "Arsenal",
+          "abbr": "ARS",
+          "initials": "ARS",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "359"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-09-3",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "No. 25 Utah State at No. 19 BYU",
+      "when": "10:00 PM ET",
+      "network": "FS1",
+      "selection": "Utah State +5.5",
+      "line": "+5.5",
+      "book": "FanDuel",
+      "odds": -102,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.016,
+      "reasoning": "Top-25 matchup; both 8-1. Consensus Utah State +5.5 -109 (open BYU -4.5); FanDuel has +5.5 -102, EV about -1.6% vs no-vig consensus. Our side blend (market and ESPN BPI agree, BYU ~67%) projects BYU by 4.9, so +5.5 is about 52% to cover. Disagrees with VSiN: Adam Burke's pick is BYU -5.5 (height edge for BYU), and Action Network's Greg Waddell also likes BYU. Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "Utah State",
+          "abbr": "USU",
+          "initials": "USU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "328"
+          }
+        },
+        {
+          "name": "BYU",
+          "abbr": "BYU",
+          "initials": "BYU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "252"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-09-4",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "No. 4 Michigan State at Maryland",
+      "when": "8:30 PM ET",
+      "network": "BTN",
+      "selection": "Maryland +4.5",
+      "line": "+4.5",
+      "book": "FanDuel",
+      "odds": -104,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.019,
+      "reasoning": "No. 4 Michigan State on the road (open MSU -3.5, now -4.5; 89% of tickets and 96% of money on MSU). Maryland +4.5 -104 at FanDuel is the best price, EV about -1.9% vs no-vig consensus. Dimers' model likes Maryland +4.5 (55.5%); Action Network's Greg Waddell likes Michigan State -3.5. Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "Michigan State",
+          "abbr": "MSU",
+          "initials": "MSU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "127"
+          }
+        },
+        {
+          "name": "Maryland",
+          "abbr": "MD",
+          "initials": "MD",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "120"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-09-5",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "West Virginia at No. 23 Pittsburgh (Backyard Brawl)",
+      "when": "6:00 PM ET",
+      "network": "ESPN2",
+      "selection": "West Virginia -1.5",
+      "line": "-1.5",
+      "book": "Bally Bet",
+      "odds": -121,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.021,
+      "reasoning": "Backyard Brawl on ESPN2; Pitt is 10-0 and ranked 23rd. Consensus WVU -2.5; Bally Bet and BetRivers hang WVU -1.5 (-121/-122), which covers about 53.6% if the fair margin is WVU by 2.5, EV about -2.1%. Action Network's Greg Waddell likes West Virginia ML (play to -2.5). Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "West Virginia",
+          "abbr": "WVU",
+          "initials": "WVU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "277"
+          }
+        },
+        {
+          "name": "Pittsburgh",
+          "abbr": "PITT",
+          "initials": "PITT",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "221"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "units": 0.0,
+      "usd": 0.0
+    },
+    "season": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "units": 0.0,
+      "usd": 0.0,
+      "hitRate": 0.0
+    }
+  }
 }
