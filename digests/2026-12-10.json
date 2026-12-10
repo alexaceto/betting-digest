@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-10",
+  "fetchedAt": 1796908800000,
+  "stakeUnits": 2.25,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-10-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Iowa State at Iowa (Cy-Hawk, Carver-Hawkeye Arena)",
+      "when": "7:00 PM ET",
+      "selection": "Iowa +1.5",
+      "book": "FanDuel",
+      "odds": -106,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.055,
+      "reasoning": "Both teams are 6-3. No-vig consensus has Iowa 47.1% to win, ESPN BPI has Iowa 51.4%, and our blend makes it close to a coin flip, so Iowa +1.5 covers about 54.3% of the time: EV about +5.5% at FanDuel -106 (BetMGM, bet365, Bally Bet -110; Caesars only +1). Agrees with VSiN: Adam Burke's pick is Iowa +1, citing Iowa's better 3-point shooting and ball security. Dimers (54.8% cover) and RotoWire also take Iowa +1.5. Risks: Iowa just allowed 1.517 points per possession in a 91-71 home loss to Indiana, 7-3 C Andrew McKeever (back) hasn't played since Nov. 20, and Trevin Jirak is playing on a bad ankle. Iowa State leads the nation in defensive turnover rate and is 70% of ML tickets."
+    },
+    {
+      "id": "digest-2026-12-10-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Cal State Fullerton at Idaho State",
+      "when": "9:00 PM ET",
+      "selection": "Idaho State +2.5",
+      "book": "FanDuel",
+      "odds": -120,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.074,
+      "reasoning": "Idaho State opened +2.5 and most books are now +1.5, so the move has come toward Idaho State even though 94% of moneyline money is on Fullerton. FanDuel still hangs +2.5 at -120; our blend (no-vig market 46.6% Idaho State win, ESPN BPI 54.1%) makes it close to a pick'em, so +2.5 covers about 58.6%: EV about +7.4%. If you'd rather use Caesars, +1.5 -110 there is about +5%. RotoWire's Thursday card also has Idaho State +1.5. Idaho State is 3-6 but at home; Fullerton is 5-3."
+    },
+    {
+      "id": "digest-2026-12-10-3",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Lamar at Portland",
+      "when": "4:00 PM ET",
+      "selection": "Portland +1.5",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.051,
+      "reasoning": "Small edge, early tip. Our blend makes this a near pick'em (no-vig market Portland 48.3%, ESPN BPI 51.9%), so Portland +1.5 covers about 55%: EV about +5% at Caesars or BetMGM -110 (DraftKings -111). The juice on Portland +1.5 has dropped from -122 at the open to about -111, so money has come in on Portland. No outside pick found. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-10-4",
+      "tier": "value",
+      "sport": "PARLAY",
+      "market": "Parlay",
+      "matchup": "Iowa +1.5 + Idaho State +2.5",
+      "when": "7:00 / 9:00 PM ET",
+      "selection": "Iowa +1.5 + Idaho State +2.5 (2-leg parlay)",
+      "book": "FanDuel",
+      "odds": 256,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.134,
+      "reasoning": "Both top picks at FanDuel: Iowa +1.5 (-106) and Idaho State +2.5 (-120) pay about +256. At our cover estimates (54.3% and 58.6%, separate games) the parlay hits about 31.8%: EV about +13%. Higher-payout play, 0.25u.",
+      "legs": [
+        {
+          "selection": "Iowa +1.5",
+          "book": "FanDuel",
+          "odds": -106
+        },
+        {
+          "selection": "Idaho State +2.5",
+          "book": "FanDuel",
+          "odds": -120
+        }
+      ]
+    },
+    {
+      "id": "digest-2026-12-10-5",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Minnesota Wild at Columbus Blue Jackets",
+      "when": "7:00 PM ET",
+      "selection": "Under 6",
+      "book": "BetMGM",
+      "odds": -120,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.051,
+      "reasoning": "Totals pick (run_totals.py). Market 5.5, model 5.5, blend 5.8; fair 57.9% for Under 6, EV +5.1% at BetMGM -120. The 6 is off the 5.5 consensus, but it's confirmed at a second book: Caesars Under 6 -122. A push at exactly 6 returns the stake. 87% of total tickets are on the Over. Confirm the line is still posted."
+    },
+    {
+      "id": "digest-2026-12-10-6",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Calgary Flames at New York Islanders",
+      "when": "7:00 PM ET",
+      "selection": "Under 6",
+      "book": "BetMGM",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.038,
+      "reasoning": "Totals pick (run_totals.py). Market 5.5, model 5.8, blend 5.9; fair 54.8% for Under 6, EV +3.8% at BetMGM -110. Confirmed at a second book: Caesars Under 6 -110. The rest of the market is 5.5 (Over -135). Confirm the line is still posted."
+    },
+    {
+      "id": "digest-2026-12-10-7",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Total",
+      "matchup": "Toronto Raptors at Milwaukee Bucks",
+      "when": "8:00 PM ET",
+      "selection": "Over 225.5",
+      "book": "BetRivers",
+      "odds": -115,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.043,
+      "reasoning": "Totals pick (run_totals.py). Market 226.5, model 231.5, blend 228.1; fair 55.8% for the Over, EV +4.3% at BetRivers -115 (Bally Bet also 225.5 -115). The total opened 224.5 and is 226.5 at most books. Injuries: Kawhi Leonard, RJ Barrett and Trayce Jackson-Davis out for Toronto; Myles Turner out for Milwaukee (ESPN)."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "units": -0.271,
+      "usd": -2.71
+    },
+    "season": {
+      "w": 35,
+      "l": 40,
+      "p": 0,
+      "units": 2.197000000000001,
+      "usd": 21.97,
+      "hitRate": 0.4667
+    }
+  },
+  "passed": [
+    "Blues at Mammoth Over 6 (totals model, EV +5.1%): only BetMGM posts 6; consensus is 6.5. Skipped under the promotion rule.",
+    "William & Mary at Delaware (Polymarket only): blend likes Delaware +2.5 because ESPN BPI has Delaware 73.8%, but the line moved 4 points toward W&M. Pass.",
+    "Mount St. Mary's at Coppin State, Coppin +1.5 (raw blend about +10%): ESPN BPI 63% for a 2-9 Coppin team vs about 49% in the market. Too far apart to trust. Pass.",
+    "NBA sides (Blazers +1.5 at Dallas, Cavaliers +1.5 at Miami, about +7-8% in the blend): ESPN's numbers don't look like they account for Portland missing Lillard, Holiday and Sharpe or Cleveland missing Mobley. Pass.",
+    "Big spreads (UMES-Virginia Tech, SE Louisiana-Cal, Long Beach State-Illinois State, Bryant-Fordham) skipped.",
+    "Europa League and Conference League (36 games) and the rest of the NHL and NBA cards: no verified edge. No MLB, NCAAF or top-league domestic soccer today."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-10-1",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Minnesota Vikings at New England Patriots (Thursday Night Football)",
+      "when": "8:15 PM ET",
+      "network": "Prime Video",
+      "selection": "Patriots ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": 205,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.006,
+      "reasoning": "Starting QB changed recently (Tommy DeVito for injured Drake Maye), so this uses market consensus, not FPI. Consensus Vikings -235 / Patriots +195, no-vig Patriots 32.6%; FanDuel's +205 is the best price, EV about -0.6%. VSiN: New England went from +5.5 to +4.5 despite most tickets on Minnesota, and Dave Tuley's best bet is Patriots +4.5; the total fell from 43.5 to 39.5 (Makinen's number 38.9; Zach Cohen likes the Over). Minnesota is without sack leader Andrew Van Ginkel; 34 degrees at kickoff. Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "Minnesota Vikings",
+          "abbr": "MIN",
+          "initials": "MIN",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "min"
+          }
+        },
+        {
+          "name": "New England Patriots",
+          "abbr": "NE",
+          "initials": "NE",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "ne"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-10-2",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Iowa State at Iowa (Cy-Hawk)",
+      "when": "7:00 PM ET",
+      "network": "FS1",
+      "selection": "Iowa +1.5",
+      "line": "+1.5",
+      "book": "FanDuel",
+      "odds": -106,
+      "units": 0.5,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 3,
+      "estEv": 0.055,
+      "reasoning": "This is top pick #1 (Iowa +1.5, 0.5u). Model EV +5.5% (vs the no-vig consensus alone, -106 is about -3%). VSiN's Adam Burke has Iowa +1. Not logged again in the marquee record.",
+      "teams": [
+        {
+          "name": "Iowa State",
+          "abbr": "ISU",
+          "initials": "ISU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "66"
+          }
+        },
+        {
+          "name": "Iowa",
+          "abbr": "IOWA",
+          "initials": "IOWA",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2294"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-10-1"
+    },
+    {
+      "id": "marquee-2026-12-10-3",
+      "sport": "NHL",
+      "market": "Moneyline",
+      "matchup": "Boston Bruins at Tampa Bay Lightning",
+      "when": "7:00 PM ET",
+      "network": "ESPN+ / NESN",
+      "selection": "Bruins ML (backs a favorite team)",
+      "line": "ML",
+      "book": "Caesars",
+      "odds": 133,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.016,
+      "reasoning": "Backs a favorite team (Bruins). Consensus Bruins +125 / Lightning -155, no-vig Bruins 42.2%; Caesars and BetRivers have +133, EV about -1.6%. Boston (17-11-1) put David Pastrnak on IR Wednesday and lost 7-3 at Florida Tuesday; Tampa Bay is without Nikita Kucherov and Brandon Hagel (NHL.com). Projected goalies Swayman vs Vasilevskiy (not confirmed). Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "Boston Bruins",
+          "abbr": "BOS",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "bos"
+          }
+        },
+        {
+          "name": "Tampa Bay Lightning",
+          "abbr": "TB",
+          "initials": "TB",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "tb"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-10-4",
+      "sport": "NHL",
+      "market": "Moneyline",
+      "matchup": "Pittsburgh Penguins at Florida Panthers",
+      "when": "7:00 PM ET",
+      "network": "ESPN",
+      "selection": "Penguins ML",
+      "line": "ML",
+      "book": "BetRivers",
+      "odds": 160,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.003,
+      "reasoning": "National ESPN game. Consensus Penguins +150 / Panthers -180, no-vig Penguins 38.4%; BetRivers +160 is the best price, EV about -0.3% (Caesars +149 is about -4.5%). The price has moved toward Florida (open Penguins +175) with 96% of moneyline money on the Panthers, so we're on the side the money left. Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "Pittsburgh Penguins",
+          "abbr": "PIT",
+          "initials": "PIT",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "pit"
+          }
+        },
+        {
+          "name": "Florida Panthers",
+          "abbr": "FLA",
+          "initials": "FLA",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "fla"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "units": 0.141,
+      "usd": 1.41
+    },
+    "season": {
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "units": 0.141,
+      "usd": 1.41,
+      "hitRate": 0.6
+    }
+  }
+}
