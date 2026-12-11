@@ -1,311 +1,269 @@
 {
-  "date": "2026-12-10",
-  "fetchedAt": 1796908800000,
-  "stakeUnits": 2.25,
+  "date": "2026-12-11",
+  "fetchedAt": 1796995200000,
+  "stakeUnits": 2.0,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-10-1",
+      "id": "digest-2026-12-11-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "Iowa State at Iowa (Cy-Hawk, Carver-Hawkeye Arena)",
-      "when": "7:00 PM ET",
-      "selection": "Iowa +1.5",
-      "book": "FanDuel",
-      "odds": -106,
-      "units": 0.5,
-      "confidence": 3,
-      "estEv": 0.055,
-      "reasoning": "Both teams are 6-3. No-vig consensus has Iowa 47.1% to win, ESPN BPI has Iowa 51.4%, and our blend makes it close to a coin flip, so Iowa +1.5 covers about 54.3% of the time: EV about +5.5% at FanDuel -106 (BetMGM, bet365, Bally Bet -110; Caesars only +1). Agrees with VSiN: Adam Burke's pick is Iowa +1, citing Iowa's better 3-point shooting and ball security. Dimers (54.8% cover) and RotoWire also take Iowa +1.5. Risks: Iowa just allowed 1.517 points per possession in a 91-71 home loss to Indiana, 7-3 C Andrew McKeever (back) hasn't played since Nov. 20, and Trevin Jirak is playing on a bad ankle. Iowa State leads the nation in defensive turnover rate and is 70% of ML tickets."
-    },
-    {
-      "id": "digest-2026-12-10-2",
-      "tier": "top",
-      "sport": "NCAAB",
-      "market": "Spread",
-      "matchup": "Cal State Fullerton at Idaho State",
-      "when": "9:00 PM ET",
-      "selection": "Idaho State +2.5",
-      "book": "FanDuel",
-      "odds": -120,
-      "units": 0.5,
-      "confidence": 2,
-      "estEv": 0.074,
-      "reasoning": "Idaho State opened +2.5 and most books are now +1.5, so the move has come toward Idaho State even though 94% of moneyline money is on Fullerton. FanDuel still hangs +2.5 at -120; our blend (no-vig market 46.6% Idaho State win, ESPN BPI 54.1%) makes it close to a pick'em, so +2.5 covers about 58.6%: EV about +7.4%. If you'd rather use Caesars, +1.5 -110 there is about +5%. RotoWire's Thursday card also has Idaho State +1.5. Idaho State is 3-6 but at home; Fullerton is 5-3."
-    },
-    {
-      "id": "digest-2026-12-10-3",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Spread",
-      "matchup": "Lamar at Portland",
-      "when": "4:00 PM ET",
-      "selection": "Portland +1.5",
+      "matchup": "Denver at UTSA",
+      "when": "12:00 PM ET",
+      "selection": "Denver +2",
       "book": "Caesars",
       "odds": -110,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.051,
-      "reasoning": "Small edge, early tip. Our blend makes this a near pick'em (no-vig market Portland 48.3%, ESPN BPI 51.9%), so Portland +1.5 covers about 55%: EV about +5% at Caesars or BetMGM -110 (DraftKings -111). The juice on Portland +1.5 has dropped from -122 at the open to about -111, so money has come in on Portland. No outside pick found. 0.25u."
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.085,
+      "reasoning": "Our blend (no-vig market UTSA 53.2%, ESPN BPI UTSA 45.6%) makes this a pick'em (fair margin UTSA +0.1), so Denver +2 covers about 56.9%: EV about +8.5% at Caesars -110 (+1.5 -105 at DraftKings/BetMGM is about +7.5%). The line has moved from UTSA -2.5 to -1.5 with 80% of spread money on Denver. UTSA (4-6) has lost four straight, all by 10+ (Action Network). Agrees with Dimers (Denver +1.5, 52.6% cover) and Tony's Picks (Denver +2.5); Action Network's writer has UTSA -2.5."
     },
     {
-      "id": "digest-2026-12-10-4",
+      "id": "digest-2026-12-11-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Wyoming at Colorado State (Moby Arena)",
+      "when": "8:00 PM ET",
+      "selection": "Colorado State +1.5",
+      "book": "BetMGM",
+      "odds": -120,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.062,
+      "reasoning": "ESPN BPI has Colorado State (6-1 at home) winning 56.5%; the market is 50/50, so our blend makes the Rams about a 0.7-point favorite and +1.5 covers about 57.9%: EV about +6.2% at BetMGM -120 (bet365 -122 about +5.4%). Caution: the line flipped from CSU -1.5 at the open to +1.5, and 58% of moneyline money is on Wyoming (8-2, allows 63.1 per game). Split outside view: Sports Gambling Podcast's Matt Dewoskin has Colorado State +1.5 (CSU has won the last five in the series); Tony's Picks, Pick Dawgz and BangTheBook take Wyoming. Small stake."
+    },
+    {
+      "id": "digest-2026-12-11-3",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Army at Columbia",
+      "when": "7:00 PM ET",
+      "selection": "Columbia -9.5",
+      "book": "DraftKings",
+      "odds": -116,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.052,
+      "reasoning": "Blend (no-vig market Columbia 84.0%, ESPN BPI 86.1%) makes Columbia about an 11.3-point favorite; DraftKings is the only book at -9.5, where Columbia covers about 56.5%: EV about +5.2% at -116. At the -10.5 consensus, BetMGM/bet365 -105 is about +3.3%. The line has come down from Columbia -12.5 at the open even though 65% of spread money is on Columbia, so the move is against us; 0.25u only. No outside pick found."
+    },
+    {
+      "id": "digest-2026-12-11-4",
       "tier": "value",
       "sport": "PARLAY",
       "market": "Parlay",
-      "matchup": "Iowa +1.5 + Idaho State +2.5",
-      "when": "7:00 / 9:00 PM ET",
-      "selection": "Iowa +1.5 + Idaho State +2.5 (2-leg parlay)",
-      "book": "FanDuel",
-      "odds": 256,
+      "matchup": "Denver +1.5 + Colorado State +1.5",
+      "when": "12:00 / 8:00 PM ET",
+      "selection": "Denver +1.5 + Colorado State +1.5 (2-leg parlay)",
+      "book": "BetMGM",
+      "odds": 258,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.134,
-      "reasoning": "Both top picks at FanDuel: Iowa +1.5 (-106) and Idaho State +2.5 (-120) pay about +256. At our cover estimates (54.3% and 58.6%, separate games) the parlay hits about 31.8%: EV about +13%. Higher-payout play, 0.25u.",
+      "estEv": 0.14,
+      "reasoning": "Both sides at BetMGM: Denver +1.5 (-105) and Colorado State +1.5 (-120) pay about +258. At our cover estimates (55.1% and 57.9%, separate games) the parlay hits about 31.9%: EV about +14%. Higher-payout play, 0.25u.",
       "legs": [
         {
-          "selection": "Iowa +1.5",
-          "book": "FanDuel",
-          "odds": -106
+          "selection": "Denver +1.5",
+          "book": "BetMGM",
+          "odds": -105
         },
         {
-          "selection": "Idaho State +2.5",
-          "book": "FanDuel",
+          "selection": "Colorado State +1.5",
+          "book": "BetMGM",
           "odds": -120
         }
       ]
     },
     {
-      "id": "digest-2026-12-10-5",
+      "id": "digest-2026-12-11-5",
       "tier": "value",
-      "sport": "NHL",
+      "sport": "NCAAB",
       "market": "Total",
-      "matchup": "Minnesota Wild at Columbus Blue Jackets",
+      "matchup": "Tennessee State at Western Illinois",
       "when": "7:00 PM ET",
-      "selection": "Under 6",
-      "book": "BetMGM",
-      "odds": -120,
+      "selection": "Under 145.5",
+      "book": "DraftKings",
+      "odds": -112,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.051,
-      "reasoning": "Totals pick (run_totals.py). Market 5.5, model 5.5, blend 5.8; fair 57.9% for Under 6, EV +5.1% at BetMGM -120. The 6 is off the 5.5 consensus, but it's confirmed at a second book: Caesars Under 6 -122. A push at exactly 6 returns the stake. 87% of total tickets are on the Over. Confirm the line is still posted."
+      "estEv": 0.07,
+      "reasoning": "Totals pick (run_totals.py). Market 145, model 137.5, blend 142.7; fair 56.5% for Under 145.5, EV +7.0% at DraftKings -112. Confirmed at a second book: BetMGM and Caesars Under 145.5 -115. The total opened 143.5; 145.5 is the high end of the market (BetRivers/bet365/Bally 144.5)."
     },
     {
-      "id": "digest-2026-12-10-6",
+      "id": "digest-2026-12-11-6",
       "tier": "value",
-      "sport": "NHL",
+      "sport": "NCAAB",
       "market": "Total",
-      "matchup": "Calgary Flames at New York Islanders",
+      "matchup": "Army at Columbia",
       "when": "7:00 PM ET",
-      "selection": "Under 6",
-      "book": "BetMGM",
-      "odds": -110,
+      "selection": "Under 137.5",
+      "book": "DraftKings",
+      "odds": -105,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.038,
-      "reasoning": "Totals pick (run_totals.py). Market 5.5, model 5.8, blend 5.9; fair 54.8% for Under 6, EV +3.8% at BetMGM -110. Confirmed at a second book: Caesars Under 6 -110. The rest of the market is 5.5 (Over -135). Confirm the line is still posted."
+      "estEv": 0.039,
+      "reasoning": "Totals pick (run_totals.py). Market 137.5, model 132.4, blend 136.1; fair 53.2% for the Under, EV +3.9% at DraftKings -105. 137.5 is the consensus at every book (BetMGM/bet365/Caesars Under -110). 73% of total tickets are on the Over. Same game as top pick Columbia -9.5."
     },
     {
-      "id": "digest-2026-12-10-7",
+      "id": "digest-2026-12-11-7",
       "tier": "value",
-      "sport": "NBA",
+      "sport": "NCAAB",
       "market": "Total",
-      "matchup": "Toronto Raptors at Milwaukee Bucks",
+      "matchup": "No. 17 Tennessee at Purdue",
       "when": "8:00 PM ET",
-      "selection": "Over 225.5",
-      "book": "BetRivers",
-      "odds": -115,
+      "selection": "Under 135.5",
+      "book": "DraftKings",
+      "odds": -104,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.043,
-      "reasoning": "Totals pick (run_totals.py). Market 226.5, model 231.5, blend 228.1; fair 55.8% for the Over, EV +4.3% at BetRivers -115 (Bally Bet also 225.5 -115). The total opened 224.5 and is 226.5 at most books. Injuries: Kawhi Leonard, RJ Barrett and Trayce Jackson-Davis out for Toronto; Myles Turner out for Milwaukee (ESPN)."
+      "estEv": 0.031,
+      "reasoning": "Totals pick (run_totals.py). Market 136.5, model 130.7, blend 134.4; fair 52.5% for Under 135.5, EV +3.1% at DraftKings -104. 135.5 also posted at BetRivers (-113) and Bally Bet (-112); consensus is 136.5 (BetMGM/bet365 Under 136.5 -115). Tennessee leads the nation in eFG% defense (VSiN). 87% of total tickets are on the Over. Confirm the line is still posted."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 1,
-      "l": 2,
+      "w": 3,
+      "l": 4,
       "p": 0,
-      "units": -0.271,
-      "usd": -2.71
+      "units": -0.8290000000000001,
+      "usd": -8.29
     },
     "season": {
-      "w": 35,
-      "l": 40,
+      "w": 38,
+      "l": 44,
       "p": 0,
-      "units": 2.197000000000001,
-      "usd": 21.97,
-      "hitRate": 0.4667
+      "units": 1.3680000000000012,
+      "usd": 13.68,
+      "hitRate": 0.4634
     }
   },
   "passed": [
-    "Blues at Mammoth Over 6 (totals model, EV +5.1%): only BetMGM posts 6; consensus is 6.5. Skipped under the promotion rule.",
-    "William & Mary at Delaware (Polymarket only): blend likes Delaware +2.5 because ESPN BPI has Delaware 73.8%, but the line moved 4 points toward W&M. Pass.",
-    "Mount St. Mary's at Coppin State, Coppin +1.5 (raw blend about +10%): ESPN BPI 63% for a 2-9 Coppin team vs about 49% in the market. Too far apart to trust. Pass.",
-    "NBA sides (Blazers +1.5 at Dallas, Cavaliers +1.5 at Miami, about +7-8% in the blend): ESPN's numbers don't look like they account for Portland missing Lillard, Holiday and Sharpe or Cleveland missing Mobley. Pass.",
-    "Big spreads (UMES-Virginia Tech, SE Louisiana-Cal, Long Beach State-Illinois State, Bryant-Fordham) skipped.",
-    "Europa League and Conference League (36 games) and the rest of the NHL and NBA cards: no verified edge. No MLB, NCAAF or top-league domestic soccer today."
+    "UNC Greensboro +24.5 at NC State (raw blend about +24%) and Prairie View/NC Central/Montana State longshot moneylines: ESPN BPI vs market gaps on big spreads; our normal model understates blowout tails. Pass.",
+    "Lamar +13.5 at Oregon State (blend about +4.7%): Lamar played at Portland last night (back-to-back road games). Pass.",
+    "Grand Canyon at Memphis (ESPN+), Northern Iowa at UC Irvine, SC State at Northern Kentucky: blend EV negative.",
+    "Michigan at Maryland women (No. 2 vs No. 16, NBCSN): odds not pulled; left out.",
+    "NHL (4 games) beyond totals, Bundesliga (Schalke at Hamburg), Serie A (Frosinone at Udinese), La Liga (Sevilla at Elche), Ligue 1 (Toulouse at Auxerre): no verified edge; odds for soccer not pulled. No NFL, NCAAF, MLB or Premier League games today."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
   "marquee": [
     {
-      "id": "marquee-2026-12-10-1",
-      "sport": "NFL",
+      "id": "marquee-2026-12-11-1",
+      "sport": "NBA",
       "market": "Moneyline",
-      "matchup": "Minnesota Vikings at New England Patriots (Thursday Night Football)",
-      "when": "8:15 PM ET",
+      "matchup": "San Antonio Spurs vs Boston Celtics (NBA Cup Final, Hinkle Fieldhouse, Indianapolis)",
+      "when": "8:00 PM ET",
       "network": "Prime Video",
-      "selection": "Patriots ML",
+      "selection": "Celtics ML (backs a favorite team)",
       "line": "ML",
       "book": "FanDuel",
-      "odds": 205,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.006,
-      "reasoning": "Starting QB changed recently (Tommy DeVito for injured Drake Maye), so this uses market consensus, not FPI. Consensus Vikings -235 / Patriots +195, no-vig Patriots 32.6%; FanDuel's +205 is the best price, EV about -0.6%. VSiN: New England went from +5.5 to +4.5 despite most tickets on Minnesota, and Dave Tuley's best bet is Patriots +4.5; the total fell from 43.5 to 39.5 (Makinen's number 38.9; Zach Cohen likes the Over). Minnesota is without sack leader Andrew Van Ginkel; 34 degrees at kickoff. Fun bet, 0.1u ($1).",
-      "teams": [
-        {
-          "name": "Minnesota Vikings",
-          "abbr": "MIN",
-          "initials": "MIN",
-          "logo": {
-            "provider": "espn",
-            "league": "nfl",
-            "id": "min"
-          }
-        },
-        {
-          "name": "New England Patriots",
-          "abbr": "NE",
-          "initials": "NE",
-          "logo": {
-            "provider": "espn",
-            "league": "nfl",
-            "id": "ne"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-10-2",
-      "sport": "NCAAB",
-      "market": "Spread",
-      "matchup": "Iowa State at Iowa (Cy-Hawk)",
-      "when": "7:00 PM ET",
-      "network": "FS1",
-      "selection": "Iowa +1.5",
-      "line": "+1.5",
-      "book": "FanDuel",
-      "odds": -106,
-      "units": 0.5,
+      "odds": 128,
+      "units": 0.25,
       "watchOnly": false,
       "tier": "bet",
       "confidence": 3,
-      "estEv": 0.055,
-      "reasoning": "This is top pick #1 (Iowa +1.5, 0.5u). Model EV +5.5% (vs the no-vig consensus alone, -106 is about -3%). VSiN's Adam Burke has Iowa +1. Not logged again in the marquee record.",
+      "estEv": 0.033,
+      "reasoning": "Backs a favorite team (Celtics). Consensus Spurs -134 / Celtics +111, no-vig Celtics 45.3%; FanDuel's +128 is the best price by far (DK/bet365 +110), EV about +3.3% vs consensus. Victor Wembanyama (left knee contusion) and Dylan Harper (ankle) are questionable; Keldon Johnson, Tobias Harris and Luke Kornet are out (The Athletic, USA Today). Wemby says he intends to play. Agrees with VSiN's Zach Cohen: Celtics +2.5 and Celtics ML +128. 0.25u.",
       "teams": [
         {
-          "name": "Iowa State",
-          "abbr": "ISU",
-          "initials": "ISU",
+          "name": "San Antonio Spurs",
+          "abbr": "SA",
+          "initials": "SA",
           "logo": {
             "provider": "espn",
-            "league": "ncaa",
-            "id": "66"
+            "league": "nba",
+            "id": "sa"
           }
         },
         {
-          "name": "Iowa",
-          "abbr": "IOWA",
-          "initials": "IOWA",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "2294"
-          }
-        }
-      ],
-      "alreadyPickRef": "digest-2026-12-10-1"
-    },
-    {
-      "id": "marquee-2026-12-10-3",
-      "sport": "NHL",
-      "market": "Moneyline",
-      "matchup": "Boston Bruins at Tampa Bay Lightning",
-      "when": "7:00 PM ET",
-      "network": "ESPN+ / NESN",
-      "selection": "Bruins ML (backs a favorite team)",
-      "line": "ML",
-      "book": "Caesars",
-      "odds": 133,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.016,
-      "reasoning": "Backs a favorite team (Bruins). Consensus Bruins +125 / Lightning -155, no-vig Bruins 42.2%; Caesars and BetRivers have +133, EV about -1.6%. Boston (17-11-1) put David Pastrnak on IR Wednesday and lost 7-3 at Florida Tuesday; Tampa Bay is without Nikita Kucherov and Brandon Hagel (NHL.com). Projected goalies Swayman vs Vasilevskiy (not confirmed). Fun bet, 0.1u ($1).",
-      "teams": [
-        {
-          "name": "Boston Bruins",
+          "name": "Boston Celtics",
           "abbr": "BOS",
           "initials": "BOS",
           "logo": {
             "provider": "espn",
-            "league": "nhl",
+            "league": "nba",
             "id": "bos"
-          }
-        },
-        {
-          "name": "Tampa Bay Lightning",
-          "abbr": "TB",
-          "initials": "TB",
-          "logo": {
-            "provider": "espn",
-            "league": "nhl",
-            "id": "tb"
           }
         }
       ]
     },
     {
-      "id": "marquee-2026-12-10-4",
-      "sport": "NHL",
+      "id": "marquee-2026-12-11-2",
+      "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Pittsburgh Penguins at Florida Panthers",
-      "when": "7:00 PM ET",
-      "network": "ESPN",
-      "selection": "Penguins ML",
+      "matchup": "No. 17 Tennessee at Purdue",
+      "when": "8:00 PM ET",
+      "network": "FOX",
+      "selection": "Purdue ML",
       "line": "ML",
       "book": "BetRivers",
-      "odds": 160,
+      "odds": 125,
       "units": 0.1,
       "watchOnly": false,
       "tier": "fun",
       "confidence": 2,
       "estEv": -0.003,
-      "reasoning": "National ESPN game. Consensus Penguins +150 / Panthers -180, no-vig Penguins 38.4%; BetRivers +160 is the best price, EV about -0.3% (Caesars +149 is about -4.5%). The price has moved toward Florida (open Penguins +175) with 96% of moneyline money on the Panthers, so we're on the side the money left. Fun bet, 0.1u ($1).",
+      "reasoning": "Consensus Tennessee -140 / Purdue +116, no-vig Purdue 44.3%; BetRivers and Bally Bet +125 is the best price, EV about -0.3% vs consensus. This is a price play only: ESPN BPI has Tennessee 60.3%, and VSiN's Adam Burke takes Tennessee -1.5 (Vols No. 1 nationally in eFG% defense; Purdue is 5-6 with a loss to Valparaiso). The line moved from Tennessee -1.5 to -2.5 with 85% of spread money on Tennessee. Fun bet, 0.1u ($1).",
       "teams": [
         {
-          "name": "Pittsburgh Penguins",
-          "abbr": "PIT",
-          "initials": "PIT",
+          "name": "Tennessee",
+          "abbr": "TENN",
+          "initials": "TENN",
           "logo": {
             "provider": "espn",
-            "league": "nhl",
-            "id": "pit"
+            "league": "ncaa",
+            "id": "2633"
           }
         },
         {
-          "name": "Florida Panthers",
-          "abbr": "FLA",
-          "initials": "FLA",
+          "name": "Purdue",
+          "abbr": "PUR",
+          "initials": "PUR",
           "logo": {
             "provider": "espn",
-            "league": "nhl",
-            "id": "fla"
+            "league": "ncaa",
+            "id": "2509"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-11-3",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Wichita State vs Kansas State",
+      "when": "8:30 PM ET",
+      "network": "TNT",
+      "selection": "Kansas State +7",
+      "line": "+7",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.017,
+      "reasoning": "Wichita State is 9-1, Kansas State 4-6. The spread has dropped from Wichita State -8.5 to -6.5 even though 80% of spread money is on the Shockers, so the move favors K-State. Caesars hangs +7 -110 (everyone else +6.5); vs the no-vig consensus that's about -1.7%. ESPN BPI is more bullish on Wichita State (78.5%). Fun bet, 0.1u ($1).",
+      "teams": [
+        {
+          "name": "Wichita State",
+          "abbr": "WICH",
+          "initials": "WICH",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2724"
+          }
+        },
+        {
+          "name": "Kansas State",
+          "abbr": "KSU",
+          "initials": "KSU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2306"
           }
         }
       ]
@@ -313,19 +271,19 @@
   ],
   "marqueeRecord": {
     "yesterday": {
-      "w": 3,
+      "w": 1,
       "l": 2,
       "p": 0,
-      "units": 0.141,
-      "usd": 1.41
+      "units": -0.067,
+      "usd": -0.67
     },
     "season": {
-      "w": 3,
-      "l": 2,
+      "w": 4,
+      "l": 4,
       "p": 0,
-      "units": 0.141,
-      "usd": 1.41,
-      "hitRate": 0.6
+      "units": 0.074,
+      "usd": 0.74,
+      "hitRate": 0.5
     }
   }
 }
