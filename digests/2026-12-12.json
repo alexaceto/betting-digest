@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-12",
+  "fetchedAt": 1797083100000,
+  "stakeUnits": 3.25,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-12-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "North Carolina at Georgetown (Capital One Arena)",
+      "when": "12:00 PM ET",
+      "selection": "North Carolina +1.5",
+      "book": "DraftKings",
+      "odds": -107,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.095,
+      "reasoning": "Our blend (no-vig market Georgetown 53.2%, ESPN BPI Georgetown 42.2%) makes this a pick'em (fair margin UNC +0.3), so UNC +1.5 covers about 56.6%: EV about +9.5% at DraftKings -107 (BetRivers/Bally -108/-109 about +9%). KenPom has UNC 58th vs Georgetown 86th, with UNC's defense 46th vs the Hoyas' 171st (Predictem). Agrees with Action Network's writer, Predictem and Dimers (all UNC +1.5; Dimers 54.8% cover). USA Today's Sportsbook Wire takes Georgetown ML. Spread money is 60% on UNC; the line hasn't moved from the open."
+    },
+    {
+      "id": "digest-2026-12-12-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Saint Mary's at New Mexico (The Pit)",
+      "when": "6:30 PM ET",
+      "selection": "Saint Mary's +5.5",
+      "book": "DraftKings",
+      "odds": -115,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.076,
+      "reasoning": "Blend (market New Mexico 64.7%, ESPN BPI 58.4%) makes New Mexico about a 3.4-point favorite, so +5.5 covers about 57.6%: EV about +7.6% at DraftKings -115 (+4.5 -102 at BetMGM is about +6.9%). KenPom has Saint Mary's 45th and New Mexico 75th (Predictem, which also takes SMC +5.5). Caution: New Mexico is 6-0 at home and Jake Hall averages 27.0; BangTheBook takes New Mexico ML. 32% of moneyline money is on SMC on just 7% of tickets. Small stake."
+    },
+    {
+      "id": "digest-2026-12-12-3",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Dartmouth at New Hampshire",
+      "when": "1:00 PM ET",
+      "selection": "New Hampshire ML",
+      "book": "bet365",
+      "odds": 120,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.109,
+      "reasoning": "Blend (market Dartmouth 54.3%, ESPN BPI UNH 57.5%) makes this a coin flip (UNH 50.4%), so bet365's +120 is worth about +10.9%. bet365 is the high price (DK +109, Caesars +105, BetRivers/Bally +102); if it's gone, UNH +1.5 -110 at Caesars is about +6.6%. The spread has moved toward UNH (+2.5 open to +1.5). No outside pick found."
+    },
+    {
+      "id": "digest-2026-12-12-4",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Northern Illinois at Lindenwood",
+      "when": "2:00 PM ET",
+      "selection": "Lindenwood +5.5",
+      "book": "DraftKings",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.113,
+      "reasoning": "Blend (market NIU 66.4%, ESPN BPI NIU 53.9%) makes NIU about a 3.2-point favorite, so +5.5 covers about 58.3%: EV about +11.3% at DraftKings -110 (bet365 -112 about +10.9%). 92% of moneyline tickets are on NIU (8-3) against Lindenwood (4-7) at home, and the line hasn't moved off 5.5. The edge is mostly ESPN BPI, which is noisy for low-major teams this early, so 0.25u. No outside pick found."
+    },
+    {
+      "id": "digest-2026-12-12-5",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Boston University at Maine",
+      "when": "1:00 PM ET",
+      "selection": "Maine ML",
+      "book": "DraftKings",
+      "odds": 194,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.07,
+      "reasoning": "Underdog play. Blend (market Maine 33.5%, ESPN BPI 40.8%) gives Maine about 36.4%, so DraftKings +194 is worth about +7% (bet365 +185 about +3.8%). The spread has dropped from BU -6.5 to -4.5 even though 89% of moneyline tickets are on BU, so the market has moved our way."
+    },
+    {
+      "id": "digest-2026-12-12-6",
+      "tier": "value",
+      "sport": "PARLAY",
+      "market": "Parlay",
+      "matchup": "North Carolina +1.5 + Saint Mary's +5.5",
+      "when": "12:00 / 6:30 PM ET",
+      "selection": "North Carolina +1.5 + Saint Mary's +5.5 (2-leg parlay)",
+      "book": "DraftKings",
+      "odds": 262,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.179,
+      "reasoning": "Both legs at DraftKings: UNC +1.5 (-107) and Saint Mary's +5.5 (-115) pay about +262. At our cover estimates (56.6% and 57.6%, separate games) the parlay hits about 32.6%: EV about +18%. Higher-payout play, 0.25u."
+    },
+    {
+      "id": "digest-2026-12-12-7",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Mississippi State at Marquette",
+      "when": "6:30 PM ET",
+      "selection": "Under 143.5",
+      "book": "BetMGM",
+      "odds": -105,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.081,
+      "reasoning": "Market 143.5, model 135.7, blend 141.2; fair 55.4% for Under 143.5, EV +8.1% at BetMGM -105. 143.5 is the consensus number (DraftKings/bet365 Under -111)."
+    },
+    {
+      "id": "digest-2026-12-12-8",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Florida Panthers at Detroit Red Wings",
+      "when": "7:00 PM ET",
+      "selection": "Under 6",
+      "book": "BetMGM",
+      "odds": -105,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.065,
+      "reasoning": "Market 5.5, model 5.8, blend 5.9; fair 55.2% for Under 6, EV +6.5% at BetMGM -105. 6 is off the 5.5 consensus but confirmed at a second book (Caesars Under 6 -117), so it clears the promotion rule. Confirm 6 is still posted."
+    },
+    {
+      "id": "digest-2026-12-12-9",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Florida State at Texas A&M",
+      "when": "3:00 PM ET",
+      "selection": "Over 171.5",
+      "book": "Bally Bet",
+      "odds": -109,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.042,
+      "reasoning": "Market 172, model 177.0, blend 173.3; fair 54.3% for Over 171.5, EV +4.2% at Bally Bet -109. 171.5 is also at BetRivers and bet365 (-110)."
+    },
+    {
+      "id": "digest-2026-12-12-10",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Dartmouth at New Hampshire",
+      "when": "1:00 PM ET",
+      "selection": "Under 140.5",
+      "book": "DraftKings",
+      "odds": -105,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.038,
+      "reasoning": "Market 140.5, model 135.8, blend 139.2; fair 53.2% for Under 140.5, EV +3.8% at DraftKings -105 (consensus number; bet365/Caesars -110). Note 96% of total money is on the Over."
+    },
+    {
+      "id": "digest-2026-12-12-11",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Montana at Cal Poly",
+      "when": "5:30 PM ET",
+      "selection": "Under 153.5",
+      "book": "DraftKings",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.038,
+      "reasoning": "Market 152.5-153, model 149.3, blend 151.7; fair 54.4% for Under 153.5, EV +3.8% at DraftKings -110. 153.5 is also posted at BetMGM and Caesars."
+    },
+    {
+      "id": "digest-2026-12-12-12",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Butler at Providence",
+      "when": "2:00 PM ET",
+      "selection": "Under 151.5",
+      "book": "DraftKings",
+      "odds": -105,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.037,
+      "reasoning": "Market 151.5, model 146.0, blend 150.2; fair 53.1% for Under 151.5, EV +3.7% at DraftKings -105 (BetMGM -105 too)."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "units": 0.7810000000000001,
+      "usd": 7.81
+    },
+    "season": {
+      "w": 42,
+      "l": 47,
+      "p": 0,
+      "units": 2.1490000000000014,
+      "usd": 21.49,
+      "hitRate": 0.4719
+    }
+  },
+  "passed": [
+    "Big-spread blowouts (West Georgia +42.5, UL Monroe +30.5, Penn State +30.5, Merrimack +28.5 and similar): ESPN BPI vs market gaps on huge spreads; our normal model overstates the tails. Pass.",
+    "UMBC at Wagner (Wagner +1.5, blend about +12.8%): ESPN BPI has 2-8 Wagner at 67%, too far from the market (49%) to trust. Pass.",
+    "Nuggets at Jazz (Jazz ML +188, blend about +10%): the line already moved 7.5 to 5.5 and Utah is without Jaren Jackson Jr.; BPI likely stale. Pass. Other NBA sides under +4%.",
+    "Arkansas State at St. Thomas ML -132 (+8%), DePaul at Saint Louis ML -132 (+7%), San Francisco +2.5 at Fresno State (+7.7%): smaller edges driven by BPI alone; kept the card small.",
+    "Louisville at Kentucky (4:00 PM, ABC), St. John's at Alabama (3:30 PM, ESPN), Gonzaga at Creighton (10:00 PM) and Chelsea at Manchester City (12:30 PM, NBC) are worth watching; best bets were within about ±1% and they missed the five-game marquee cut.",
+    "NHL sides (no projection model today), soccer sides (odds not pulled). No NFL or MLB games today."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-12-1",
+      "sport": "NHL",
+      "market": "Moneyline",
+      "matchup": "New Jersey Devils at Boston Bruins",
+      "when": "1:00 PM ET",
+      "network": "NHL Network / NESN / MSGSN",
+      "selection": "Bruins ML (backs a favorite team)",
+      "line": "ML",
+      "book": "BetRivers",
+      "odds": 133,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.02,
+      "reasoning": "Backs a favorite team (Bruins). Consensus Devils -155 / Bruins +130, no-vig Bruins about 42%; BetRivers/Bally +133 is the best price, EV about -2%, fun bet. The line moved from -125 to -155 with 95% of moneyline money on New Jersey: the Devils have won nine straight and activated Anthony Mantha and Amadeus Lombardi, while Boston is without David Pastrnak (IR) and Nikita Zadorov left Thursday's 5-1 win at Tampa with an upper-body injury (ESPN, X). The totals model leans Over 6 (BetMGM -130, about +6.8%), but 6 is only posted at BetMGM, so it was skipped as a pick.",
+      "teams": [
+        {
+          "name": "New Jersey Devils",
+          "abbr": "NJ",
+          "initials": "NJ",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "nj"
+          }
+        },
+        {
+          "name": "Boston Bruins",
+          "abbr": "BOS",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "bos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-12-2",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Ohio State at Notre Dame",
+      "when": "2:30 PM ET",
+      "network": "ACC Network",
+      "selection": "Ohio State +1.5 (bet against a favorite team)",
+      "line": "+1.5",
+      "book": "BetRivers",
+      "odds": -121,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.02,
+      "reasoning": "Bet against a favorite team (Notre Dame). Books disagree on who's favored: it opened Notre Dame -1.5, DraftKings/bet365/BetMGM now have Ohio State -1.5, and BetRivers/Bally still hang Ohio State +1.5 -121. The no-vig moneyline is a coin flip (Ohio State 50.2%) and ESPN BPI agrees (Notre Dame 48.6%), so getting +1.5 on a pick'em is worth about +2%. The edge comes from the stale BetRivers line, not from fading the Irish. If you'd rather back the Irish, Notre Dame +1.5 -118 at BetMGM is about +1%.",
+      "teams": [
+        {
+          "name": "Ohio State",
+          "abbr": "OSU",
+          "initials": "OSU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "194"
+          }
+        },
+        {
+          "name": "Notre Dame",
+          "abbr": "ND",
+          "initials": "ND",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "87"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-12-3",
+      "sport": "NCAAF",
+      "market": "Spread",
+      "matchup": "Army vs Navy (MetLife Stadium)",
+      "when": "3:00 PM ET",
+      "network": "CBS",
+      "selection": "Army +2.5",
+      "line": "+2.5",
+      "book": "FanDuel",
+      "odds": -100,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.01,
+      "reasoning": "The only FBS game today. Consensus Navy -141 / Army +119 (no-vig Army about 44%), so Army +2.5 at even money is about +1% vs consensus. Our blend with ESPN FPI (Army 54.4%) says it's worth up to +9%, but the line has moved from Navy -0.5 to -2.5 (-3 at Circa). This goes against VSiN: Adam Burke and four Circa contest players (Whitelaw, Sack, Lenenberg, Pritchard) took Navy -2.5. The total fell from 38 to 37 at Circa with 96% of the handle on the Under (VSiN Daily). bet365's posted prices look stale and were ignored.",
+      "teams": [
+        {
+          "name": "Navy",
+          "abbr": "NAVY",
+          "initials": "NAVY",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2426"
+          }
+        },
+        {
+          "name": "Army",
+          "abbr": "ARMY",
+          "initials": "ARMY",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "349"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-12-4",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "No. 16 Miami vs No. 3 Texas (neutral site)",
+      "when": "5:30 PM ET",
+      "network": "ESPN",
+      "selection": "Miami +1.5",
+      "line": "+1.5",
+      "book": "Bally Bet",
+      "odds": -118,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.003,
+      "reasoning": "Ranked vs ranked. Consensus Texas -114 / Miami -105 (no-vig Miami 49%), and the line has flipped from Miami -1.5 at the open to Texas -1.5 with 80% of spread money on Texas. Miami +1.5 -118 at Bally (or +1 -110 at Caesars) is about break-even vs consensus (about +3% on our BPI blend). Miami is 9-2 and Texas 10-0.",
+      "teams": [
+        {
+          "name": "Miami",
+          "abbr": "MIA",
+          "initials": "MIA",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2390"
+          }
+        },
+        {
+          "name": "Texas",
+          "abbr": "TEX",
+          "initials": "TEX",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "251"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-12-5",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "No. 5 Kansas at No. 20 UConn",
+      "when": "8:00 PM ET",
+      "network": "FOX",
+      "selection": "Kansas +3.5",
+      "line": "+3.5",
+      "book": "BetMGM",
+      "odds": -102,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.004,
+      "reasoning": "Game of the night. Consensus UConn -185 / Kansas +150 (no-vig UConn 61.9%; ESPN BPI 60.9%) makes UConn about a 3.3-point favorite, so +3.5 at BetMGM -102 is about +0.4%. Caution: the line has swung from Kansas -1.5 at the open to UConn -3.5, and UConn has 54% of the spread money on 28% of tickets (sharp side). VSiN's Adam Burke takes Under 148.5 (UConn should run Kansas off the rim and force contested jumpers); our totals model has no lean on it.",
+      "teams": [
+        {
+          "name": "Kansas",
+          "abbr": "KU",
+          "initials": "KU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2305"
+          }
+        },
+        {
+          "name": "UConn",
+          "abbr": "UCONN",
+          "initials": "UCONN",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "41"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 3,
+      "l": 0,
+      "p": 0,
+      "units": 0.536,
+      "usd": 5.36
+    },
+    "season": {
+      "w": 7,
+      "l": 4,
+      "p": 0,
+      "units": 0.61,
+      "usd": 6.1,
+      "hitRate": 0.6364
+    }
+  }
+}
