@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-14",
+  "fetchedAt": 1797254400000,
+  "stakeUnits": 1.75,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-14-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Towson at Howard",
+      "when": "7:00 PM ET",
+      "selection": "Howard +1.5",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.06,
+      "reasoning": "Caesars deals Howard +1.5 at -110 while the other six books charge -117 to -130 for the same number, so it's the best price on the board. The 7-book no-vig spread market makes Howard +1.5 a 52.2% cover (about break-even at -110 on price alone). ESPN BPI has Howard winning 55.1% at home, about a 1.4-point favorite, and a 60/40 market/BPI blend puts the cover near 55.5%: EV about +6%. 64% of the moneyline money is on Howard on 45% of the tickets, and the total ticked up from 136.5 to 137.5. Howard is 6-5, Towson 6-4. No outside or VSiN pick found."
+    },
+    {
+      "id": "digest-2026-12-14-2",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Atlanta Hawks at Phoenix Suns",
+      "when": "9:00 PM ET",
+      "selection": "Hawks ML",
+      "book": "Bally Bet",
+      "odds": 117,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.03,
+      "reasoning": "Stale-price underdog. The line moved from Suns -3.5 to -1.5 (75% of moneyline money on Atlanta), and DraftKings, FanDuel and bet365 now have the Hawks at +100 (about 48% no-vig), but Bally Bet is still +117 and BetRivers +114. At 48% that price is worth about +4% (about +1% against the 6-book median that still includes the slow books). ESPN BPI gives Atlanta 55%. Atlanta is without Jalen Johnson, Luguentz Dort, CJ McCollum, Mouhamed Gueye and Asa Newell; Phoenix is without Luke Kennard and Mark Williams, with Khaman Maluach day-to-day. Confirm +114 or better is still posted."
+    },
+    {
+      "id": "digest-2026-12-14-3",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Denver at Utah Tech",
+      "when": "9:00 PM ET",
+      "selection": "Under 146.5",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.094,
+      "reasoning": "Totals pick from run_totals.py (promoted 12/9). Market 145.5, Torvik model 138.1, blend 143.4; fair 57.3%, EV +9.4% at 146.5. Off the 145.5 consensus but confirmed at a second book: Bally Bet also has Under 146.5 (-109)."
+    },
+    {
+      "id": "digest-2026-12-14-4",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Buffalo Sabres at Ottawa Senators",
+      "when": "2:00 PM ET",
+      "selection": "Under 6.5",
+      "book": "BetRivers",
+      "odds": -137,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.045,
+      "reasoning": "Totals pick from run_totals.py. Market 5.5, model 6.0, blend 6.0; fair 60.4%, EV +4.5% at Under 6.5 -137. Off the 5.5 consensus but confirmed at a second book: Bally Bet also has Under 6.5 -137 (BetMGM/Caesars 6). Confirm the 6.5 is still posted."
+    },
+    {
+      "id": "digest-2026-12-14-5",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Northern Colorado at Stanford",
+      "when": "10:00 PM ET",
+      "selection": "Under 140.5",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.032,
+      "reasoning": "Totals pick from run_totals.py. Market 140.5, Torvik model 135.1, blend 138.8; fair 54.0%, EV +3.2%. 140.5 is the consensus number (DK, FD, BetMGM, bet365, Caesars)."
+    },
+    {
+      "id": "digest-2026-12-14-6",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Total",
+      "matchup": "Atlanta Hawks at Phoenix Suns",
+      "when": "9:00 PM ET",
+      "selection": "Over 222.5",
+      "book": "Bally Bet",
+      "odds": -109,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.031,
+      "reasoning": "Totals pick from run_totals.py. Market 222.5, model 227.4, blend 224.2; fair 53.8%, EV +3.1%. Consensus line; 84% of tickets and 87% of money on the Over, total up from 220.5. Same game as the Hawks ML value play."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 8,
+      "l": 3,
+      "p": 0,
+      "units": 1.931,
+      "usd": 19.31
+    },
+    "season": {
+      "w": 57,
+      "l": 55,
+      "p": 0,
+      "units": 5.0900000000000025,
+      "usd": 50.9,
+      "hitRate": 0.5089
+    }
+  },
+  "passed": [
+    "Charleston at Belmont: Belmont +1.5 -120 (BetMGM) shows about +5% in our blend (ESPN BPI Belmont 54%), but the line flipped from Belmont -1.5 to +1.5 even with 89% of spread money on Belmont, and leading scorer Jack Smiley (17.9 ppg) missed the last two games with no status found. The Angle qualifies this game (side unknown). Pass.",
+    "McNeese vs Santa Clara (Henderson, NV): VSiN's Adam Burke and Predictem take McNeese +4.5; market check about -3.5% and BPI (Santa Clara 63%) matches the market. Pass.",
+    "Arizona State at Oregon State: Oregon State ML -110 is about +3% with BPI but -2% on the market alone, and the line already moved 3 points; marquee fun bet only.",
+    "Queens at Sacred Heart: BPI has Sacred Heart 42.5% vs the market's 32%; gap too big, and the line moved toward Queens (86% of spread money). Pass.",
+    "NBA BPI-vs-market gaps (Raptors-Hornets: BPI Hornets 28% vs market 48%; Warriors-Grizzlies: BPI Memphis 58% vs 48%, both teams missing several players): pass.",
+    "Big spreads (Stetson-Cincinnati -30.5, Winthrop-Wyoming -21.5, Northern Colorado-Stanford -21.5): model not trusted at these numbers. Knicks-Rockets Over 211.5: only FanDuel posts it."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-14-1",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Pittsburgh Steelers at Jacksonville Jaguars (Monday Night Football)",
+      "when": "8:15 PM ET",
+      "network": "ESPN / ABC",
+      "selection": "Steelers ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": 235,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.013,
+      "reasoning": "Fun bet, EV about -1.3%. Pittsburgh switched quarterbacks (Mason Rudolph is 2-0 since Aaron Rodgers was benched and released), so this uses market consensus only: the 7-book no-vig gives the Steelers 29.5%, and FanDuel's +235 is the top price. Everything else is worse (Steelers +6.5 -110 about -3%, Under 37.5 about -4%). The total fell from about 41.5 to 37.5 with rain (VSiN: 80% chance at kickoff). VSiN's Makinen and Reynolds are on Jacksonville; Circa Invitational defending champ Chris Macero is the lone Steelers +6.5 backer. Steelers out: CB Brandin Echols, LB Jack Sawyer, CB Donte Kent; RB Rico Dowdle questionable. Jaguars: WR Parker Washington out, RB Bhayshul Tuten questionable.",
+      "teams": [
+        {
+          "name": "Pittsburgh Steelers",
+          "abbr": "PIT",
+          "initials": "PIT",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "pit"
+          }
+        },
+        {
+          "name": "Jacksonville Jaguars",
+          "abbr": "JAX",
+          "initials": "JAX",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "jax"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-14-2",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Washington Wizards at Boston Celtics",
+      "when": "7:30 PM ET",
+      "network": "Monumental Sports Network (local) / NBC Sports Boston",
+      "selection": "Wizards ML (bet against a favorite team)",
+      "line": "ML",
+      "book": "BetRivers",
+      "odds": 380,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 1,
+      "estEv": 0.001,
+      "reasoning": "Bet against a favorite team (Celtics), only because it's the least-bad price: BetRivers/Bally +380 on Washington is the top of the market and about break-even (EV +0.1%) against the 6-book no-vig (Wizards 20.9%). The edge is purely the price (others +331 to +360). If you'd rather back Boston, Celtics ML -423 at DraftKings is about -2% and Celtics -10.5 about -3%. Boston (17-8) is without Paul George, Payton Pritchard and Neemias Queta; Washington (9-16) is without Tristan Vukcevic, Justin Champagnie and Jamir Watkins, with Kyshawn George day-to-day.",
+      "teams": [
+        {
+          "name": "Washington Wizards",
+          "abbr": "WSH",
+          "initials": "WSH",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "wsh"
+          }
+        },
+        {
+          "name": "Boston Celtics",
+          "abbr": "BOS",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "bos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-14-3",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Arizona State at Oregon State",
+      "when": "10:00 PM ET",
+      "network": "CBS Sports Network",
+      "selection": "Oregon State ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": -110,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.021,
+      "reasoning": "Fun bet, EV about -2% against the 7-book no-vig (Oregon State 51.3%); ESPN BPI likes the unbeaten Beavers (11-0) at 57.5%, which would make it about +3%. The line flipped from Oregon State +1.5 to -1.5 with 90% of the moneyline money on the Beavers. Arizona State is 8-2. ASU +1.5 -110 (Caesars) is about break-even on the market alone if you'd rather fade the move.",
+      "teams": [
+        {
+          "name": "Arizona State",
+          "abbr": "ASU",
+          "initials": "ASU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "9"
+          }
+        },
+        {
+          "name": "Oregon State",
+          "abbr": "ORST",
+          "initials": "ORST",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "204"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-14-4",
+      "sport": "SOCCER",
+      "market": "Moneyline",
+      "matchup": "Tottenham Hotspur at Hull City (EPL)",
+      "when": "3:00 PM ET",
+      "network": "USA Network / Universo",
+      "selection": "Draw",
+      "line": "ML (3-way)",
+      "book": "BetMGM",
+      "odds": 290,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 1,
+      "estEv": 0.009,
+      "reasoning": "BetMGM's +290 on the draw is the top of the market (others +260 to +265), worth about +0.9% against the 6-book no-vig (Spurs 52.8%, draw 25.9%, Hull 21.4%). Tottenham ML -115 (DraftKings) is about -1%; Under 2.5 about -3.5%. Spurs opened -157 and have drifted to about -125.",
+      "teams": [
+        {
+          "name": "Tottenham Hotspur",
+          "abbr": "TOT",
+          "initials": "TOT",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "367"
+          }
+        },
+        {
+          "name": "Hull City",
+          "abbr": "HUL",
+          "initials": "HUL",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "306"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "units": -0.314,
+      "usd": -3.14
+    },
+    "season": {
+      "w": 9,
+      "l": 12,
+      "p": 0,
+      "units": -0.304,
+      "usd": -3.04,
+      "hitRate": 0.4286
+    }
+  }
+}
