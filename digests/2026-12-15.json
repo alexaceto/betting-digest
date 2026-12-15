@@ -47,7 +47,7 @@
       "units": 0.25,
       "confidence": 1,
       "estEv": 0.03,
-      "reasoning": "Polymarket only (you're home in Virginia, so VCU is off sportsbooks). Totals lean from run_totals.py: market 138.5, model 132.8, blend 136.9; fair 53.8%. The sportsbook price (FanDuel -105) is not available to you. On Polymarket the Under 138.5 trades at 51% (about -104); with the roughly 1.2-cent taker fee that is about +3% EV. THIN: the book shows only about 5 shares at 51 cents, then 52 and 53 cents (about 300 shares), the market has about $5K liquidity, and the bid is 46 cents. Place it as a limit order at 51 or 52 cents; skip above 53 cents. Polymarket's O/U 138.5 and sportsbook 138.5 are the same number."
+      "reasoning": "Polymarket only (VCU is a Virginia school, so it is Polymarket-only for Virginia bettors). Totals lean from run_totals.py: market 138.5, model 132.8, blend 136.9; fair 53.8%. The sportsbook price (FanDuel -105) is not available to you. On Polymarket the Under 138.5 trades at 51% (about -104); with the roughly 1.2-cent taker fee that is about +3% EV. THIN: the book shows only about 5 shares at 51 cents, then 52 and 53 cents (about 300 shares), the market has about $5K liquidity, and the bid is 46 cents. Use a limit order at 51 or 52 cents; skip above 53 cents. Polymarket's O/U 138.5 and sportsbook 138.5 are the same number."
     }
   ],
   "record": {
