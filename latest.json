@@ -1,278 +1,323 @@
 {
-  "date": "2026-12-15",
-  "fetchedAt": 1797340500000,
-  "stakeUnits": 0.75,
+  "date": "2026-12-16",
+  "fetchedAt": 1797427800000,
+  "stakeUnits": 1.5,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-15-1",
+      "id": "digest-2026-12-16-1",
       "tier": "value",
       "sport": "NCAAB",
       "market": "Total",
-      "matchup": "UT Rio Grande Valley at Dayton",
+      "matchup": "Maryland Eastern Shore at Saint Joseph's",
       "when": "7:00 PM ET",
-      "selection": "Under 140.5",
-      "book": "Caesars",
-      "odds": -110,
+      "selection": "Under 134.5",
+      "book": "Bally Bet",
+      "odds": -108,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.042,
-      "reasoning": "Totals pick from run_totals.py (promoted 12/9). Market 139.5, Torvik model 135.9, blend 138.6; fair 54.6%, EV +4.2% at 140.5. 140.5 is above the 139.5 consensus but confirmed at two other books (DraftKings Under 140.5 -112, BetMGM -115)."
+      "estEv": 0.114,
+      "reasoning": "Totals pick from run_totals.py (promoted 12/9). Market 133.5, model 125.3, blend 131.2; fair 57.9%, EV +11.4% at 134.5. The extra half point is confirmed at a second book: BetRivers also hangs Under 134.5 (-109); the rest of the market is 133.5."
     },
     {
-      "id": "digest-2026-12-15-2",
+      "id": "digest-2026-12-16-2",
       "tier": "value",
       "sport": "NHL",
       "market": "Total",
-      "matchup": "Los Angeles Kings at Detroit Red Wings",
-      "when": "7:30 PM ET",
-      "selection": "Under 6",
+      "matchup": "Vancouver Canucks at Anaheim Ducks",
+      "when": "9:00 PM ET",
+      "selection": "Over 7",
+      "book": "BetMGM",
+      "odds": 105,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.057,
+      "reasoning": "Totals pick from run_totals.py. Market 6.5, model 7.5, blend 7.3; fair 52.0%, EV +5.7% at Over 7 +105. Off the 6.5 consensus but confirmed at Caesars (Over 7 +105). Agrees with VSiN Daily, which calls this the goals game of the night (Vancouver has lost 10 of 12; the last four meetings had 9, 11, 7 and 8 goals). Confirm the 7 is still posted."
+    },
+    {
+      "id": "digest-2026-12-16-3",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Akron at Buffalo",
+      "when": "6:30 PM ET",
+      "selection": "Under 141.5",
       "book": "BetMGM",
       "odds": -110,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.036,
-      "reasoning": "Totals pick from run_totals.py. Market 5.5, model 5.8, blend 5.9; fair 54.6%, EV +3.6% at Under 6 -110. Off the 5.5 consensus but confirmed at a second book: Caesars also posts Under 6 (-113). Confirm the 6 is still posted; at 5.5 the book prices are Under +104 to +114, which is a different bet."
+      "estEv": 0.051,
+      "reasoning": "Totals pick from run_totals.py. Market 141.5, model 134.4, blend 139.3; fair 55.1%, EV +5.1%. 141.5 is the consensus number at five books."
     },
     {
-      "id": "digest-2026-12-15-3",
+      "id": "digest-2026-12-16-4",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "New York Rangers at Philadelphia Flyers",
+      "when": "7:30 PM ET",
+      "selection": "Under 6.5",
+      "book": "Bally Bet",
+      "odds": -141,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.048,
+      "reasoning": "Totals pick from run_totals.py. Market 5.5, model 5.9, blend 6.0; fair 61.3%, EV +4.8% at Under 6.5 -141. Off the 5.5 consensus but confirmed at BetRivers (Under 6.5 -141). Confirm the 6.5 is still posted; at 5.5 the Under is +110 to +116, a different bet."
+    },
+    {
+      "id": "digest-2026-12-16-5",
       "tier": "value",
       "sport": "NCAAB",
       "market": "Total",
-      "matchup": "Central Connecticut State at VCU (Polymarket only)",
-      "when": "7:00 PM ET",
-      "selection": "Under 138.5",
-      "book": "Polymarket",
-      "odds": -104,
+      "matchup": "Texas Southern at Minnesota",
+      "when": "8:30 PM ET",
+      "selection": "Under 148.5",
+      "book": "Bally Bet",
+      "odds": -109,
       "units": 0.25,
-      "confidence": 1,
-      "estEv": 0.03,
-      "reasoning": "Polymarket only (VCU is a Virginia school, so it is Polymarket-only for Virginia bettors). Totals lean from run_totals.py: market 138.5, model 132.8, blend 136.9; fair 53.8%. The sportsbook price (FanDuel -105) is not available to you. On Polymarket the Under 138.5 trades at 51% (about -104); with the roughly 1.2-cent taker fee that is about +3% EV. THIN: the book shows only about 5 shares at 51 cents, then 52 and 53 cents (about 300 shares), the market has about $5K liquidity, and the bid is 46 cents. Use a limit order at 51 or 52 cents; skip above 53 cents. Polymarket's O/U 138.5 and sportsbook 138.5 are the same number."
+      "confidence": 2,
+      "estEv": 0.046,
+      "reasoning": "Totals pick from run_totals.py. Market 147.5, model 143.9, blend 146.6; fair 54.5%, EV +4.6%. 148.5 is posted at four books."
+    },
+    {
+      "id": "digest-2026-12-16-6",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Total",
+      "matchup": "Miami Heat at Memphis Grizzlies",
+      "when": "8:00 PM ET",
+      "selection": "Over 228.5",
+      "book": "BetRivers",
+      "odds": -108,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.042,
+      "reasoning": "Totals pick from run_totals.py. Market 229.5, model 232.1, blend 230.3; fair 54.1%, EV +4.2%. 228.5 is posted at two books. Memphis is short-handed (Ty Jerome, Cameron Boozer, GG Jackson, Karim Lopez out per ESPN)."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 1,
-      "l": 5,
+      "w": 3,
+      "l": 0,
       "p": 0,
-      "units": -1.271,
-      "usd": -12.71
+      "units": 0.694,
+      "usd": 6.94
     },
     "season": {
-      "w": 58,
+      "w": 61,
       "l": 60,
       "p": 0,
-      "units": 3.8190000000000026,
-      "usd": 38.19,
-      "hitRate": 0.4915
+      "units": 4.5130000000000035,
+      "usd": 45.13,
+      "hitRate": 0.5041
     }
   },
   "passed": [
-    "Kennesaw State vs Tulsa (Salute to Veterans Bowl, 5:30 PM ET, ESPN): our model (60% market / 40% ESPN BPI) showed Tulsa -3.5 at +9.6%, but BPI (Tulsa 71%) does not reflect that QB Baylor Hayes and both starting CBs are in the portal. The market already moved Tulsa from -7 to -4. Both sides about -4% on the market alone: pass (marquee, watch only).",
-    "North Alabama at Morehead State: Morehead +1.5 shows +12% only because ESPN BPI (Morehead 64%) disagrees with the market (48%) by 16 points, no splits available, line unmoved. Pass.",
-    "Nuggets at Trail Blazers: BPI favors Portland 58.5% vs the market's 47%; Portland is without Damian Lillard, Jrue Holiday, Shaedon Sharpe and Vit Krejci. Market already prices it. Pass.",
-    "Siena at Monmouth and Delaware at Duquesne: BPI vs market gaps of 15-20 points on long-odds moneylines. Pass.",
-    "Big college spreads (Mississippi Valley State-Mississippi State -32.5, Morgan State-Maryland -31.5, Gardner-Webb-Wake Forest -28.5 and others): the model's cover chance is not trusted at these numbers. Pass.",
-    "Milwaukee at Little Rock: Milwaukee +4.5 -115 about +4.6% in our blend, but it rests on ESPN BPI over the market and Milwaukee is 2-10. Pass."
+    "Spurs at Raptors: blend showed Spurs ML -119 at +10%, but only because ESPN BPI (Raptors 28%) disagrees with the market (48%); San Antonio is without De'Aaron Fox, Dylan Harper, Keldon Johnson and Luke Kornet, Toronto without Kawhi Leonard. Pass.",
+    "Lakers at Timberwolves: Wolves ML +7.9% in the blend, but BPI likely does not reflect Anthony Edwards being out. Pass (marquee fun bet only).",
+    "Heat at Grizzlies Memphis +2.5 (+5%): rests on BPI with four Memphis players out. Pass.",
+    "Big college spreads (Alcorn-Miami -46.5, LIU-Louisville -34.5, Canisius-Syracuse -32.5 and others) and long-shot moneylines (Memphis +975, UMES +4100 etc.): the model is not trusted at these numbers. Pass.",
+    "Duke at UCLA women's (ranked vs ranked, ION): no odds pulled, left out of Marquee."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
   "marquee": [
     {
-      "id": "marquee-2026-12-15-1",
+      "id": "marquee-2026-12-16-1",
       "sport": "NBA",
-      "market": "Total",
-      "matchup": "San Antonio Spurs at Cleveland Cavaliers",
-      "when": "8:00 PM ET",
-      "network": "NBC / Peacock",
-      "selection": "Under 225.5",
-      "line": "225.5",
-      "book": "BetRivers",
-      "odds": -107,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.029,
-      "reasoning": "Fun bet, EV about -2.9% against the 4-book no-vig at 225.5 (Under 50.2%); BetRivers' -107 is the best price. The league's best record (Spurs 21-5) plays a Cavs team that has lost 8 of 10 and ranks 27th in defense, but San Antonio is without De'Aaron Fox (several weeks), Keldon Johnson and Luke Kornet, with Dylan Harper questionable; Cleveland has only Nae'Qwan Tomlin out. Spurs -4.5 -109 (Caesars) is about -3% and Cavs +4.5 -105 (DraftKings) about -3.5%. Sportsbook Wire also leans Under.",
-      "teams": [
-        {
-          "name": "San Antonio Spurs",
-          "abbr": "SA",
-          "initials": "SA",
-          "logo": {
-            "provider": "espn",
-            "league": "nba",
-            "id": "sa"
-          }
-        },
-        {
-          "name": "Cleveland Cavaliers",
-          "abbr": "CLE",
-          "initials": "CLE",
-          "logo": {
-            "provider": "espn",
-            "league": "nba",
-            "id": "cle"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-15-2",
-      "sport": "NHL",
-      "market": "Total",
-      "matchup": "Florida Panthers at Boston Bruins",
+      "market": "Spread",
+      "matchup": "Washington Wizards at Boston Celtics",
       "when": "7:00 PM ET",
-      "network": "TNT",
-      "selection": "Over 6.5",
-      "line": "6.5",
-      "book": "FanDuel",
-      "odds": 106,
+      "network": "ESPN",
+      "selection": "Wizards +11.5",
+      "line": "+11.5",
+      "book": "bet365",
+      "odds": -101,
       "units": 0.1,
       "watchOnly": false,
       "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.02,
-      "reasoning": "Fun bet on a Bruins game, EV about -2.0% against the 6-book no-vig at 6.5 (Over 47.6%); FanDuel's +106 is the best price. Bruins ML -110 (BetMGM) is about -3.4%. Boston is missing David Pastrnak, Elias Lindholm and Nikita Zadorov (Hampus Lindholm day-to-day) and starts Jeremy Swayman (.890 save %); Florida is without Matthew Tkachuk and starts Jacob Markstrom (.904), after playing in Philadelphia on Monday night (a 4-3 loss to the Flyers per ESPN) while Boston rested. The Panthers won the last meeting 7-3 on Dec 8; Boston has averaged 7.6 combined goals over its last 5 (Sportsbook Wire). Bruins are 18-13-1, Panthers 20-10-4.",
+      "confidence": 1,
+      "estEv": -0.029,
+      "reasoning": "Favorite-team game. BET AGAINST A FAVORITE TEAM (Celtics): fun bet, EV about -2.9% against the no-vig at 11.5 (48.8%). Every option is about -3% (Celtics -12.5 -102 BetMGM -3.9%, Over 218.5 -106 FanDuel -3.0%); the small lean to Washington comes from Derrick White and Payton Pritchard both listed day-to-day for Boston (ESPN). Washington is without Vukcevic, Champagnie and Watkins; Alex Sarr is day-to-day.",
       "teams": [
         {
-          "name": "Florida Panthers",
-          "abbr": "FLA",
-          "initials": "FLA",
+          "name": "Washington Wizards",
+          "abbr": "WSH",
+          "initials": "WSH",
           "logo": {
             "provider": "espn",
-            "league": "nhl",
-            "id": "fla"
+            "league": "nba",
+            "id": "wsh"
           }
         },
         {
-          "name": "Boston Bruins",
+          "name": "Boston Celtics",
           "abbr": "BOS",
           "initials": "BOS",
           "logo": {
             "provider": "espn",
-            "league": "nhl",
+            "league": "nba",
             "id": "bos"
           }
         }
       ]
     },
     {
-      "id": "marquee-2026-12-15-3",
-      "sport": "NCAAB",
+      "id": "marquee-2026-12-16-2",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "New York Rangers at Philadelphia Flyers",
+      "when": "7:30 PM ET",
+      "network": "TNT / truTV",
+      "selection": "Under 6.5",
+      "line": "6.5",
+      "book": "Bally Bet",
+      "odds": -141,
+      "units": 0.0,
+      "watchOnly": true,
+      "tier": "watch",
+      "confidence": 2,
+      "estEv": 0.048,
+      "reasoning": "Already a totals pick today (Under 6.5 -141, Bally Bet, 0.25u). National TNT game; no extra marquee stake.",
+      "teams": [
+        {
+          "name": "New York Rangers",
+          "abbr": "NYR",
+          "initials": "NYR",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "nyr"
+          }
+        },
+        {
+          "name": "Philadelphia Flyers",
+          "abbr": "PHI",
+          "initials": "PHI",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "phi"
+          }
+        }
+      ],
+      "alreadyPickRef": "Under 6.5 (Rangers-Flyers totals pick)"
+    },
+    {
+      "id": "marquee-2026-12-16-3",
+      "sport": "NCAAF",
       "market": "Moneyline",
-      "matchup": "North Carolina at NC State (Greensboro)",
-      "when": "7:00 PM ET",
-      "network": "ESPN2",
-      "selection": "NC State ML",
+      "matchup": "San Juan Bowl: South Alabama vs Fresno State",
+      "when": "7:30 PM ET",
+      "network": "CBS Sports Network",
+      "selection": "South Alabama ML",
       "line": "ML",
-      "book": "FanDuel",
-      "odds": -110,
+      "book": "BetRivers",
+      "odds": 155,
       "units": 0.1,
       "watchOnly": false,
       "tier": "fun",
       "confidence": 2,
-      "estEv": -0.02,
-      "reasoning": "Fun bet, EV about -2.0% against the 7-book no-vig (NC State 51.3%); FanDuel's -110 is the best price. The line flipped from UNC -1.5 at the open to NC State -1.5. NC State (9-2) has won 4 of its last 5, including at Tennessee, and just beat UNC Greensboro 80-49; UNC (7-3) won at Georgetown 79-71 on Saturday. Dimers has NC State 52.7% and Action Network's CBB model projects NC State by 1.9. Neutral floor (First Horizon Coliseum). UNC +1.5 -116 (DraftKings) is about -4%.",
+      "estEv": -0.026,
+      "reasoning": "Fun bet, EV about -2.6% against the 7-book no-vig (South Alabama 38.2%). Per VSiN Daily, Fresno State opened -6 and was down to -3.5 at Circa by Tuesday night, and all three Circa Friday Football Invitational contestants who played it took South Alabama (+4.5). The +3.5 (-106 Caesars, -3.3%) and Under 55.5 (-108 DK, -2.3%) price about the same.",
       "teams": [
         {
-          "name": "North Carolina",
-          "abbr": "UNC",
-          "initials": "UNC",
+          "name": "South Alabama",
+          "abbr": "USA",
+          "initials": "USA",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "153"
+            "id": "6"
           }
         },
         {
-          "name": "NC State",
-          "abbr": "NCSU",
-          "initials": "NCSU",
+          "name": "Fresno State",
+          "abbr": "FRES",
+          "initials": "FRES",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "152"
+            "id": "278"
           }
         }
       ]
     },
     {
-      "id": "marquee-2026-12-15-4",
+      "id": "marquee-2026-12-16-4",
       "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Clemson at South Carolina",
+      "market": "Total",
+      "matchup": "Memphis at #2 Texas",
       "when": "9:00 PM ET",
       "network": "ESPN2",
-      "selection": "Clemson ML",
-      "line": "ML",
-      "book": "BetRivers",
-      "odds": 148,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 1,
-      "estEv": -0.008,
-      "reasoning": "Fun dog, EV about -0.8% against the 7-book no-vig (Clemson 40.0%); BetRivers' +148 is the top price (others +130 to +141). The line moved from South Carolina -4.5 at the open to -3.5 (DraftKings -2.5). South Carolina is 9-1; Clemson is 5-6, lost 5 of its last 6 and is 1-10 ATS, but Clemson won this game 68-61 last December. Clemson is missing five rotation players per Sports Chat Place (Dillon Hunter, Carter Welling, Harris Reynolds, Honor Huff, Zac Foster). South Carolina ML -160 (FanDuel) is about -2.5%.",
-      "teams": [
-        {
-          "name": "Clemson",
-          "abbr": "CLEM",
-          "initials": "CLEM",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "228"
-          }
-        },
-        {
-          "name": "South Carolina",
-          "abbr": "SC",
-          "initials": "SC",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "2579"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-15-5",
-      "sport": "NCAAF",
-      "market": "Total",
-      "matchup": "Kennesaw State vs Tulsa (Salute to Veterans Bowl, Montgomery)",
-      "when": "5:30 PM ET",
-      "network": "ESPN",
-      "selection": "Under 53.5",
-      "line": "53.5",
-      "book": "Bally Bet",
+      "selection": "Under 161.5",
+      "line": "161.5",
+      "book": "DraftKings",
       "odds": -107,
       "units": 0.0,
       "watchOnly": true,
       "tier": "watch",
       "confidence": 1,
-      "estEv": -0.034,
-      "reasoning": "Watch only, no bet worth making. The best price on the closest option (Under 53.5 -107, Bally Bet) is about -3.4% against the 7-book no-vig (50/50). Tulsa was -7 in VSiN's guide opener and has dropped to -3.5/-4 (Circa -4) after starting QB Baylor Hayes and both starting CBs entered the transfer portal and two tackles are hurt (backup Dexter Williams II, a former Kennesaw State QB, starts). The market has already priced that in: Tulsa -3.5 -109 (bet365) is about -4% and Kennesaw State +4 -109 (Bally Bet) about -4%. ESPN BPI still shows Tulsa 71%, but it likely does not reflect the opt-outs, so it was ignored. VSiN: Makinen and Reynolds Under, Youmans Over; Makinen and Youmans back Kennesaw State, Reynolds Tulsa.",
+      "estEv": -0.031,
+      "reasoning": "Fun bet, EV about -3.1% against the 7-book no-vig at 161.5 (50.1%). Texas -15.5 is priced evenly everywhere (Memphis +15.5 -107 DK about -3.2%). VSiN's Adam Burke has the featured preview of this game (not fetched beyond the headline), so no expert lean is cited.",
       "teams": [
         {
-          "name": "Kennesaw State",
-          "abbr": "KENN",
-          "initials": "KENN",
+          "name": "Memphis",
+          "abbr": "MEM",
+          "initials": "MEM",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "338"
+            "id": "235"
           }
         },
         {
-          "name": "Tulsa",
-          "abbr": "TLSA",
-          "initials": "TLSA",
+          "name": "Texas",
+          "abbr": "TEX",
+          "initials": "TEX",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "202"
+            "id": "251"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-16-5",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Los Angeles Lakers at Minnesota Timberwolves",
+      "when": "9:30 PM ET",
+      "network": "ESPN",
+      "selection": "Timberwolves ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": -138,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.019,
+      "reasoning": "Fun bet, EV about -1.9% against the 6-book no-vig (Minnesota 56.9%); FanDuel's -138 is the best price. Minnesota is without Anthony Edwards and Donte DiVincenzo (ESPN), already in the -3.5 line (opened -2.5); Luka Doncic is day-to-day for the Lakers, so check his status before tip.",
+      "teams": [
+        {
+          "name": "Los Angeles Lakers",
+          "abbr": "LAL",
+          "initials": "LAL",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "lal"
+          }
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "abbr": "MIN",
+          "initials": "MIN",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "min"
           }
         }
       ]
@@ -280,19 +325,19 @@
   ],
   "marqueeRecord": {
     "yesterday": {
-      "w": 1,
-      "l": 3,
+      "w": 2,
+      "l": 2,
       "p": 0,
-      "units": -0.509,
-      "usd": -5.09
+      "units": 0.054,
+      "usd": 0.54
     },
     "season": {
-      "w": 10,
-      "l": 15,
+      "w": 12,
+      "l": 17,
       "p": 0,
-      "units": -0.813,
-      "usd": -8.13,
-      "hitRate": 0.4
+      "units": -0.759,
+      "usd": -7.59,
+      "hitRate": 0.4138
     }
   }
 }

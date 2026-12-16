@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-16",
+  "fetchedAt": 1797427800000,
+  "stakeUnits": 1.5,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-16-1",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Maryland Eastern Shore at Saint Joseph's",
+      "when": "7:00 PM ET",
+      "selection": "Under 134.5",
+      "book": "Bally Bet",
+      "odds": -108,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.114,
+      "reasoning": "Totals pick from run_totals.py (promoted 12/9). Market 133.5, model 125.3, blend 131.2; fair 57.9%, EV +11.4% at 134.5. The extra half point is confirmed at a second book: BetRivers also hangs Under 134.5 (-109); the rest of the market is 133.5."
+    },
+    {
+      "id": "digest-2026-12-16-2",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Vancouver Canucks at Anaheim Ducks",
+      "when": "9:00 PM ET",
+      "selection": "Over 7",
+      "book": "BetMGM",
+      "odds": 105,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.057,
+      "reasoning": "Totals pick from run_totals.py. Market 6.5, model 7.5, blend 7.3; fair 52.0%, EV +5.7% at Over 7 +105. Off the 6.5 consensus but confirmed at Caesars (Over 7 +105). Agrees with VSiN Daily, which calls this the goals game of the night (Vancouver has lost 10 of 12; the last four meetings had 9, 11, 7 and 8 goals). Confirm the 7 is still posted."
+    },
+    {
+      "id": "digest-2026-12-16-3",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Akron at Buffalo",
+      "when": "6:30 PM ET",
+      "selection": "Under 141.5",
+      "book": "BetMGM",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.051,
+      "reasoning": "Totals pick from run_totals.py. Market 141.5, model 134.4, blend 139.3; fair 55.1%, EV +5.1%. 141.5 is the consensus number at five books."
+    },
+    {
+      "id": "digest-2026-12-16-4",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "New York Rangers at Philadelphia Flyers",
+      "when": "7:30 PM ET",
+      "selection": "Under 6.5",
+      "book": "Bally Bet",
+      "odds": -141,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.048,
+      "reasoning": "Totals pick from run_totals.py. Market 5.5, model 5.9, blend 6.0; fair 61.3%, EV +4.8% at Under 6.5 -141. Off the 5.5 consensus but confirmed at BetRivers (Under 6.5 -141). Confirm the 6.5 is still posted; at 5.5 the Under is +110 to +116, a different bet."
+    },
+    {
+      "id": "digest-2026-12-16-5",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Texas Southern at Minnesota",
+      "when": "8:30 PM ET",
+      "selection": "Under 148.5",
+      "book": "Bally Bet",
+      "odds": -109,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.046,
+      "reasoning": "Totals pick from run_totals.py. Market 147.5, model 143.9, blend 146.6; fair 54.5%, EV +4.6%. 148.5 is posted at four books."
+    },
+    {
+      "id": "digest-2026-12-16-6",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Total",
+      "matchup": "Miami Heat at Memphis Grizzlies",
+      "when": "8:00 PM ET",
+      "selection": "Over 228.5",
+      "book": "BetRivers",
+      "odds": -108,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.042,
+      "reasoning": "Totals pick from run_totals.py. Market 229.5, model 232.1, blend 230.3; fair 54.1%, EV +4.2%. 228.5 is posted at two books. Memphis is short-handed (Ty Jerome, Cameron Boozer, GG Jackson, Karim Lopez out per ESPN)."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 3,
+      "l": 0,
+      "p": 0,
+      "units": 0.694,
+      "usd": 6.94
+    },
+    "season": {
+      "w": 61,
+      "l": 60,
+      "p": 0,
+      "units": 4.5130000000000035,
+      "usd": 45.13,
+      "hitRate": 0.5041
+    }
+  },
+  "passed": [
+    "Spurs at Raptors: blend showed Spurs ML -119 at +10%, but only because ESPN BPI (Raptors 28%) disagrees with the market (48%); San Antonio is without De'Aaron Fox, Dylan Harper, Keldon Johnson and Luke Kornet, Toronto without Kawhi Leonard. Pass.",
+    "Lakers at Timberwolves: Wolves ML +7.9% in the blend, but BPI likely does not reflect Anthony Edwards being out. Pass (marquee fun bet only).",
+    "Heat at Grizzlies Memphis +2.5 (+5%): rests on BPI with four Memphis players out. Pass.",
+    "Big college spreads (Alcorn-Miami -46.5, LIU-Louisville -34.5, Canisius-Syracuse -32.5 and others) and long-shot moneylines (Memphis +975, UMES +4100 etc.): the model is not trusted at these numbers. Pass.",
+    "Duke at UCLA women's (ranked vs ranked, ION): no odds pulled, left out of Marquee."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-16-1",
+      "sport": "NBA",
+      "market": "Spread",
+      "matchup": "Washington Wizards at Boston Celtics",
+      "when": "7:00 PM ET",
+      "network": "ESPN",
+      "selection": "Wizards +11.5",
+      "line": "+11.5",
+      "book": "bet365",
+      "odds": -101,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.029,
+      "reasoning": "Favorite-team game. BET AGAINST A FAVORITE TEAM (Celtics): fun bet, EV about -2.9% against the no-vig at 11.5 (48.8%). Every option is about -3% (Celtics -12.5 -102 BetMGM -3.9%, Over 218.5 -106 FanDuel -3.0%); the small lean to Washington comes from Derrick White and Payton Pritchard both listed day-to-day for Boston (ESPN). Washington is without Vukcevic, Champagnie and Watkins; Alex Sarr is day-to-day.",
+      "teams": [
+        {
+          "name": "Washington Wizards",
+          "abbr": "WSH",
+          "initials": "WSH",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "wsh"
+          }
+        },
+        {
+          "name": "Boston Celtics",
+          "abbr": "BOS",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "bos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-16-2",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "New York Rangers at Philadelphia Flyers",
+      "when": "7:30 PM ET",
+      "network": "TNT / truTV",
+      "selection": "Under 6.5",
+      "line": "6.5",
+      "book": "Bally Bet",
+      "odds": -141,
+      "units": 0.0,
+      "watchOnly": true,
+      "tier": "watch",
+      "confidence": 2,
+      "estEv": 0.048,
+      "reasoning": "Already a totals pick today (Under 6.5 -141, Bally Bet, 0.25u). National TNT game; no extra marquee stake.",
+      "teams": [
+        {
+          "name": "New York Rangers",
+          "abbr": "NYR",
+          "initials": "NYR",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "nyr"
+          }
+        },
+        {
+          "name": "Philadelphia Flyers",
+          "abbr": "PHI",
+          "initials": "PHI",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "phi"
+          }
+        }
+      ],
+      "alreadyPickRef": "Under 6.5 (Rangers-Flyers totals pick)"
+    },
+    {
+      "id": "marquee-2026-12-16-3",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "San Juan Bowl: South Alabama vs Fresno State",
+      "when": "7:30 PM ET",
+      "network": "CBS Sports Network",
+      "selection": "South Alabama ML",
+      "line": "ML",
+      "book": "BetRivers",
+      "odds": 155,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.026,
+      "reasoning": "Fun bet, EV about -2.6% against the 7-book no-vig (South Alabama 38.2%). Per VSiN Daily, Fresno State opened -6 and was down to -3.5 at Circa by Tuesday night, and all three Circa Friday Football Invitational contestants who played it took South Alabama (+4.5). The +3.5 (-106 Caesars, -3.3%) and Under 55.5 (-108 DK, -2.3%) price about the same.",
+      "teams": [
+        {
+          "name": "South Alabama",
+          "abbr": "USA",
+          "initials": "USA",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "6"
+          }
+        },
+        {
+          "name": "Fresno State",
+          "abbr": "FRES",
+          "initials": "FRES",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "278"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-16-4",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Memphis at #2 Texas",
+      "when": "9:00 PM ET",
+      "network": "ESPN2",
+      "selection": "Under 161.5",
+      "line": "161.5",
+      "book": "DraftKings",
+      "odds": -107,
+      "units": 0.0,
+      "watchOnly": true,
+      "tier": "watch",
+      "confidence": 1,
+      "estEv": -0.031,
+      "reasoning": "Fun bet, EV about -3.1% against the 7-book no-vig at 161.5 (50.1%). Texas -15.5 is priced evenly everywhere (Memphis +15.5 -107 DK about -3.2%). VSiN's Adam Burke has the featured preview of this game (not fetched beyond the headline), so no expert lean is cited.",
+      "teams": [
+        {
+          "name": "Memphis",
+          "abbr": "MEM",
+          "initials": "MEM",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "235"
+          }
+        },
+        {
+          "name": "Texas",
+          "abbr": "TEX",
+          "initials": "TEX",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "251"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-16-5",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Los Angeles Lakers at Minnesota Timberwolves",
+      "when": "9:30 PM ET",
+      "network": "ESPN",
+      "selection": "Timberwolves ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": -138,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.019,
+      "reasoning": "Fun bet, EV about -1.9% against the 6-book no-vig (Minnesota 56.9%); FanDuel's -138 is the best price. Minnesota is without Anthony Edwards and Donte DiVincenzo (ESPN), already in the -3.5 line (opened -2.5); Luka Doncic is day-to-day for the Lakers, so check his status before tip.",
+      "teams": [
+        {
+          "name": "Los Angeles Lakers",
+          "abbr": "LAL",
+          "initials": "LAL",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "lal"
+          }
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "abbr": "MIN",
+          "initials": "MIN",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "min"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "units": 0.054,
+      "usd": 0.54
+    },
+    "season": {
+      "w": 12,
+      "l": 17,
+      "p": 0,
+      "units": -0.759,
+      "usd": -7.59,
+      "hitRate": 0.4138
+    }
+  }
+}
