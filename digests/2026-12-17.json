@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-17",
+  "fetchedAt": 1797514200000,
+  "stakeUnits": 2.0,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-17-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Illinois State at Murray State",
+      "when": "6:00 PM ET",
+      "selection": "Illinois State +9.5",
+      "book": "DraftKings",
+      "odds": -117,
+      "units": 0.5,
+      "confidence": 2,
+      "estEv": 0.061,
+      "reasoning": "Missouri Valley opener on ESPN2; Murray State is 11-1, Illinois State 7-5. The blend (60% no-vig market, 40% ESPN BPI) makes Murray a 7.5-point favorite against a 9.5 line (BPI has Murray at 70.6%, market 78.2%), so Illinois State +9.5 covers about 57.2% of the time: EV +6.1% at -117 (bet365 and Bally Bet also -117). VSiN's Adam Burke picks Illinois State +9 and Action Network picks Illinois State +8.5; Dimers' model and Knup lean Murray State. Caution: the line moved from Murray -8.5 (open) to -9.5 with 80% of the spread money on Murray, and Illinois State's leading rebounder Noah Cleveland missed the last game with a head injury (VSiN). Confidence 2, 0.5u."
+    },
+    {
+      "id": "digest-2026-12-17-2",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Nicholls at Houston Christian",
+      "when": "8:30 PM ET",
+      "selection": "Over 143.5",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.051,
+      "reasoning": "Totals pick from run_totals.py (promoted 12/9). Market 143.5, model 150.1, blend 145.6; fair 55.0%, EV +5.1%. 143.5 is the consensus number (DraftKings, BetRivers, bet365, Caesars, Bally Bet)."
+    },
+    {
+      "id": "digest-2026-12-17-3",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Manhattan at Wagner",
+      "when": "7:00 PM ET",
+      "selection": "Under 137.5",
+      "book": "bet365",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.045,
+      "reasoning": "Totals pick from run_totals.py. Market 136.5, model 132.1, blend 135.5; fair 54.8%, EV +4.5% at Under 137.5. Off the 136.5 consensus but confirmed at a second book: BetRivers also hangs Under 137.5 (-115). Confirm the 137.5 is still posted."
+    },
+    {
+      "id": "digest-2026-12-17-4",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Calgary Flames at Tampa Bay Lightning",
+      "when": "7:00 PM ET",
+      "selection": "Over 5.5",
+      "book": "BetRivers",
+      "odds": -136,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.045,
+      "reasoning": "Totals pick from run_totals.py. Market 6.5, model 6.0, blend 6.3; fair 60.2%, EV +4.5% at Over 5.5 -136. Off the 6.5 consensus but confirmed at Bally Bet (Over 5.5 -136). Tampa Bay lists Kucherov and Vasilevskiy day-to-day, Calgary lists Huberdeau day-to-day (ESPN). Confirm the 5.5 is still posted."
+    },
+    {
+      "id": "digest-2026-12-17-5",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Holy Cross at Texas A&M",
+      "when": "7:00 PM ET",
+      "selection": "Over 161.5",
+      "book": "Bally Bet",
+      "odds": -106,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.036,
+      "reasoning": "Totals pick from run_totals.py. Market 161.5, model 166.5, blend 162.9; fair 53.3%, EV +3.6%. 161.5 is posted at six books; Bally Bet has the best Over price (-106)."
+    },
+    {
+      "id": "digest-2026-12-17-6",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Detroit Red Wings at Washington Capitals",
+      "when": "7:00 PM ET",
+      "selection": "Over 6",
+      "book": "BetMGM",
+      "odds": -118,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.034,
+      "reasoning": "Totals pick from run_totals.py. Market 6.5, model 6.4, blend 6.5; fair 56.3%, EV +3.4% at Over 6 -118. Off the 6.5 consensus but confirmed at Caesars (Over 6 -122). Confirm the 6 is still posted."
+    },
+    {
+      "id": "digest-2026-12-17-7",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "North Carolina A&T at Howard",
+      "when": "8:00 PM ET",
+      "selection": "Under 145.5",
+      "book": "BetMGM",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.031,
+      "reasoning": "Totals pick from run_totals.py. Market 145.5, model 139.8, blend 143.8; fair 54.0%, EV +3.1%. 145.5 is posted at BetMGM and bet365."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "units": -0.11300000000000002,
+      "usd": -1.13
+    },
+    "season": {
+      "w": 64,
+      "l": 63,
+      "p": 0,
+      "units": 4.400000000000003,
+      "usd": 44.0,
+      "hitRate": 0.5039
+    }
+  },
+  "passed": [
+    "49ers -10.5: blend showed +16.9% from ESPN FPI (49ers by 13.9), but the line dropped from -12.5/-13.5 to -10.5 against the public, and the experts split. Marquee fun bet only.",
+    "Coppin State at Liberty (Polymarket only): blend liked Coppin +21.5, but it rests on the normal-model conversion at a 21-point spread where the model is not trusted; Polymarket spread books are thin (Coppin +21.5 ask about 54c). Pass.",
+    "Big college spreads (Bethune-Cookman +27.5, Jackson State +28.5, Cleveland State +21.5, Coppin +21.5) and long-shot moneylines: the model is not trusted at these numbers. Pass.",
+    "Manhattan-Wagner Wagner +2 at Caesars (+27% in the blend): Caesars lists Wagner as a 2-point underdog while every other book has Wagner -1.5, so the price looks stale or mismarked; BPI (Wagner 70.5%) also disagrees with the market (52.6%). Pass.",
+    "Mavericks ML +250 (+4.8% blend) and Hawks +4.5 (+4.6% blend): BPI-vs-market gaps with major injuries (Dallas without P.J. Washington, Irving day-to-day; Atlanta without Jalen Johnson, McCollum and three others), and the Hawks-Nuggets line already moved from -7.5 to -4.5. Pass.",
+    "Middle Tennessee +5.5 (+2.1%) and Green Bay +1 (+1.0%): small edges below the usual bar. Pass.",
+    "Totals leans skipped: Toronto-New Jersey Over 6, Blues-Bruins Over 6 (BetMGM only) and Grambling-Duke Under 148.5 (Caesars only).",
+    "Women's basketball: no Notre Dame women's game and no ranked-vs-ranked game on national TV today."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-17-1",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Illinois State at Murray State",
+      "when": "6:00 PM ET",
+      "network": "ESPN2",
+      "selection": "Illinois State +9.5",
+      "line": "+9.5",
+      "book": "DraftKings",
+      "odds": -117,
+      "units": 0.0,
+      "watchOnly": true,
+      "tier": "watch",
+      "confidence": 2,
+      "estEv": 0.061,
+      "reasoning": "Already today's top pick (Illinois State +9.5 -117, DraftKings, 0.5u). Missouri Valley opener on ESPN2; no extra marquee stake.",
+      "teams": [
+        {
+          "name": "Illinois State",
+          "abbr": "ILST",
+          "initials": "ILST",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2287"
+          }
+        },
+        {
+          "name": "Murray State",
+          "abbr": "MURR",
+          "initials": "MURR",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "93"
+          }
+        }
+      ],
+      "alreadyPickRef": "Illinois State +9.5 (top pick)"
+    },
+    {
+      "id": "marquee-2026-12-17-2",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "St. Louis Blues at Boston Bruins",
+      "when": "7:00 PM ET",
+      "network": "NESN / ESPN+",
+      "selection": "Over 6.5",
+      "line": "6.5",
+      "book": "Caesars",
+      "odds": 101,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.014,
+      "reasoning": "Favorite-team game (Bruins). Fun bet, EV about -1.4% against the 6-book no-vig at 6.5 (Over 49.1%); Caesars +101 is the best price. Boston is without Pastrnak, Hampus Lindholm, Elias Lindholm and Zadorov (ESPN); the Over is 7-1 in Boston's last 8 (USA Today Sportsbook Wire), and VSiN's Jonathan Davis notes the first-period Over 1.5 has cashed in 11 straight Boston games. The totals model's Over 6 (-125 BetMGM) is posted only at BetMGM, so it is not a totals pick.",
+      "teams": [
+        {
+          "name": "St. Louis Blues",
+          "abbr": "STL",
+          "initials": "STL",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "stl"
+          }
+        },
+        {
+          "name": "Boston Bruins",
+          "abbr": "BOS",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "bos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-17-3",
+      "sport": "NFL",
+      "market": "Spread",
+      "matchup": "San Francisco 49ers at Los Angeles Chargers (Thursday Night Football)",
+      "when": "8:15 PM ET",
+      "network": "Prime Video",
+      "selection": "49ers -10.5",
+      "line": "-10.5",
+      "book": "BetMGM",
+      "odds": -105,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.022,
+      "reasoning": "Fun bet, EV about -2.2% against the 7-book no-vig at 10.5 (49ers 50.1%). San Francisco is 12-1 on a six-game winning streak; the line has dropped from -12.5/-13.5 to -10.5 after the Chargers' 41-18 win over the Raiders, even with most tickets on the 49ers. Experts split: BettingPros likes 49ers -10.5, FanDuel Research and TheSpread like Chargers +10.5 (-106 Caesars, about -3.0%). 49ers WR Mike Evans and Deebo Samuel are questionable; Chargers S Derwin James is questionable (ESPN/VSiN). SoFi weather: 68F, dry.",
+      "teams": [
+        {
+          "name": "San Francisco 49ers",
+          "abbr": "SF",
+          "initials": "SF",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "sf"
+          }
+        },
+        {
+          "name": "Los Angeles Chargers",
+          "abbr": "LAC",
+          "initials": "LAC",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "lac"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-17-4",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Grambling at #6 Duke",
+      "when": "8:00 PM ET",
+      "network": "ACC Network",
+      "selection": "Grambling +34.5",
+      "line": "+34.5",
+      "book": "bet365",
+      "odds": 100,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.024,
+      "reasoning": "Fun bet, EV about -2.4% against the 4-book no-vig at +34.5 (Grambling 48.8%). Ranked No. 6 Duke at home, but a 34-point spread leaves little to lean on; Dimers' model lists Grambling +34.5 as a value play today. The totals model's Under 148.5 is posted only at Caesars, so it is not a totals pick.",
+      "teams": [
+        {
+          "name": "Grambling",
+          "abbr": "GRAM",
+          "initials": "GRAM",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2755"
+          }
+        },
+        {
+          "name": "Duke",
+          "abbr": "DUKE",
+          "initials": "DUKE",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "150"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-17-5",
+      "sport": "NBA",
+      "market": "Spread",
+      "matchup": "Dallas Mavericks at Philadelphia 76ers",
+      "when": "7:00 PM ET",
+      "network": "NBA TV",
+      "selection": "Mavericks +7.5",
+      "line": "+7.5",
+      "book": "DraftKings",
+      "odds": -105,
+      "units": 0.0,
+      "watchOnly": true,
+      "tier": "watch",
+      "confidence": 1,
+      "estEv": -0.04,
+      "reasoning": "Watch only: every main market prices about -3.3% to -4.6% against the no-vig (Mavericks +7.5 -105 DK about -4.0%; Mavericks ML +250 bet365 about -3.5%; 76ers ML -299 DK about -3.3%). Philadelphia is without Jaylen Brown and Dean Wade; Dallas is without P.J. Washington, with Kyrie Irving day-to-day (ESPN). The line moved from 76ers -5.5 (open) to -7.5.",
+      "teams": [
+        {
+          "name": "Dallas Mavericks",
+          "abbr": "DAL",
+          "initials": "DAL",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "dal"
+          }
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "abbr": "PHI",
+          "initials": "PHI",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "phi"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "units": -0.201,
+      "usd": -2.01
+    },
+    "season": {
+      "w": 13,
+      "l": 20,
+      "p": 0,
+      "units": -0.96,
+      "usd": -9.6,
+      "hitRate": 0.3939
+    }
+  }
+}
