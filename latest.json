@@ -1,403 +1,412 @@
 {
-  "date": "2026-12-18",
-  "fetchedAt": 1797598740000,
-  "stakeUnits": 3.25,
+  "date": "2026-12-19",
+  "fetchedAt": 1797685500000,
+  "stakeUnits": 2.5,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-18-1",
+      "id": "digest-2026-12-19-1",
       "tier": "top",
-      "sport": "NCAAF",
-      "market": "Spread",
-      "matchup": "#8 Indiana at #9 BYU",
-      "when": "8:00 PM ET",
-      "selection": "BYU +2.5",
-      "book": "Fanatics",
-      "odds": -115,
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Chicago Bears at Buffalo Bills",
+      "when": "8:20 PM ET",
+      "selection": "Bears ML",
+      "book": "Polymarket",
+      "odds": 170,
       "units": 0.5,
       "confidence": 3,
-      "estEv": 0.032,
-      "reasoning": "CFP First Round in Provo where BYU has won 14 straight at LaVell Edwards Stadium (7-0 SU, 6-1 ATS at home this season). Fanatics hangs +2.5 (-115) a full point better than the +1.5 consensus (and +1.5 better than BetMGM/Caesars' +1). Indiana is 1-3 ATS on the road, missing its starting center and right guard, and faces mobile QB Bear Bachmeier. Agrees with VSiN's Zach Cohen (BYU ML) and Stormy Buonantony's sideline report."
+      "estEv": 0.043,
+      "reasoning": "Polymarket US prices Chicago at 37.0c (+170, 37.0% implied) with deep $552k liquidity, while six live sportsbooks cluster between +140 and +150 (39.0% no-vig fair). VSiN notes Circa moved Buffalo to -3.5 with 71% of the money on the Bills, yet all three Circa Friday Football Invitational contestants who played the game (Jarvis, Macero, Ste. Marie) backed Bears +3. Net EV +4.3% after Polymarket trading fee."
     },
     {
-      "id": "digest-2026-12-18-2",
+      "id": "digest-2026-12-19-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Tarleton State at Florida Gulf Coast",
+      "when": "2:00 PM ET",
+      "selection": "Tarleton State ML",
+      "book": "Polymarket",
+      "odds": 150,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.049,
+      "reasoning": "Six live sportsbooks price Tarleton State between +120 and +132 (42.4% no-vig fair probability). Buying Tarleton State at 40.0c (+150, 40.0% implied) on Polymarket US captures 18–30 cents of price improvement for +4.9% net EV after fees. Moderate/thin liquidity ($22.4k) — confirm 40c ask."
+    },
+    {
+      "id": "digest-2026-12-19-3",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "Campbell at East Carolina",
-      "when": "7:00 PM ET",
-      "selection": "East Carolina +1.5",
-      "book": "BetMGM",
-      "odds": -110,
-      "units": 0.5,
-      "confidence": 3,
-      "estEv": 0.045,
-      "reasoning": "Sharp book split on a 5-7 vs 5-7 matchup: FanDuel, bet365, BetRivers, and ESPN BET make East Carolina a -1.5 home favorite, while BetMGM still posts ECU +1.5 at -110. Multi-book moneyline consensus is essentially pick'em (49.3% ECU) and ESPN BPI favors the Pirates 53.7% at home, yielding ~54.7% fair probability at +1.5."
-    },
-    {
-      "id": "digest-2026-12-18-3",
-      "tier": "top",
-      "sport": "NBA",
-      "market": "Spread",
-      "matchup": "Los Angeles Lakers at Minnesota Timberwolves",
-      "when": "8:00 PM ET",
-      "selection": "Timberwolves -1.5",
-      "book": "BetRivers",
-      "odds": -112,
-      "units": 0.5,
+      "matchup": "South Carolina at Maryland",
+      "when": "1:00 PM ET",
+      "selection": "Maryland -5.5",
+      "book": "Polymarket",
+      "odds": 108,
+      "units": 0.25,
       "confidence": 2,
-      "estEv": 0.03,
-      "reasoning": "Two 20-win Western contenders (LAL 20-6, MIN 20-8) where BetRivers posts Minnesota -1.5 (-112) a full point below the -2.5 consensus at six books (DraftKings, FanDuel, BetMGM, bet365, Bally Bet, ESPN BET). Even with Donte DiVincenzo out for Minnesota, buying a full point off consensus at standard juice clears +3.0% EV (fair ~54.4%)."
+      "estEv": 0.024,
+      "reasoning": "All six live sportsbooks hang Maryland -5.5 around -105 to -111 (49.6% no-vig fair). Polymarket US offers Maryland -5.5 at 48.0c (+108, 48.0% implied), eliminating sportsbook vig for +2.4% net EV after fees. Thin liquidity ($16.7k) — confirm 48c ask."
     },
     {
-      "id": "digest-2026-12-18-4",
+      "id": "digest-2026-12-19-4",
       "tier": "value",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Missouri at #13 Indiana",
-      "when": "5:30 PM ET",
-      "selection": "Missouri ML",
-      "book": "BetRivers",
-      "odds": 410,
+      "matchup": "Arkansas at Arizona",
+      "when": "6:30 PM ET",
+      "selection": "Arkansas ML",
+      "book": "Polymarket",
+      "odds": 285,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.081,
-      "reasoning": "Outlier moneyline price at BetRivers (+410) against a tight +340 to +350 market across seven other books (DraftKings, FanDuel, BetMGM, bet365, Caesars, ESPN BET, Fanatics). Pure 8-book no-vig consensus gives Missouri 21.2% fair win probability (+8.1% EV at +410), and ESPN BPI is even higher at 24.8%."
+      "estEv": 0.05,
+      "reasoning": "Live sportsbooks cluster tightly at Arkansas +240 to +250 (27.6% no-vig fair). Polymarket US's 26.0c (+285, 26.0% implied) gives 35–45 cents of extra upside for +5.0% net EV after fees with $30.8k liquidity."
     },
     {
-      "id": "digest-2026-12-18-5",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "San Jose State at Stanford",
-      "when": "10:00 PM ET",
-      "selection": "San Jose State ML",
-      "book": "BetRivers",
-      "odds": 575,
-      "units": 0.25,
-      "confidence": 1,
-      "estEv": 0.041,
-      "reasoning": "Pure price-shopping longshot: BetRivers hangs San Jose State +575 while seven other books sit between +500 and +530. Against the 8-book no-vig fair probability of 15.4%, +575 (14.8% implied) produces +4.1% EV for a small 0.25u dart."
-    },
-    {
-      "id": "digest-2026-12-18-6",
+      "id": "digest-2026-12-19-5",
       "tier": "value",
       "sport": "NHL",
-      "market": "Total",
-      "matchup": "Detroit Red Wings at Philadelphia Flyers",
-      "when": "7:00 PM ET",
-      "selection": "Under 6",
-      "book": "BetMGM",
-      "odds": -110,
+      "market": "Spread",
+      "matchup": "Utah Mammoth at Edmonton Oilers",
+      "when": "3:30 PM ET",
+      "selection": "Oilers -1.5",
+      "book": "Polymarket",
+      "odds": 223,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.064,
-      "reasoning": "Promoted totals pick from run_totals.py. Market 5.5, model 5.6, blend 5.8; fair 56.4%, EV +6.4%. Off the 5.5 consensus but confirmed at three books (BetMGM -110, Caesars -114, Bally Bet -118); confirm 6 is still posted at BetMGM."
+      "estEv": 0.03,
+      "reasoning": "All six live sportsbooks price Edmonton -1.5 between +188 and +200 (32.2% no-vig fair). Polymarket US offers Edmonton -1.5 at 31.0c (+223, 31.0% implied) with $56.8k liquidity, clearing +3.0% net EV after fees."
     },
     {
-      "id": "digest-2026-12-18-7",
+      "id": "digest-2026-12-19-6",
+      "tier": "value",
+      "sport": "NCAAF",
+      "market": "Total",
+      "matchup": "Texas Tech at Miami (FL)",
+      "when": "7:30 PM ET",
+      "selection": "Over 62.5",
+      "book": "Polymarket",
+      "odds": 104,
+      "units": 0.25,
+      "confidence": 3,
+      "estEv": 0.095,
+      "reasoning": "Promoted totals pick (CFP First Round). Totals model projects 67.0 (blend 64.1 vs 62.5 market, fair 54.2%), and Polymarket US hangs Over 62.5 at 49.0c (+104, 49.0% implied) with $59.2k liquidity (+9.5% net EV). Texas Tech QB Thomas Castellanos was cleared to play Friday."
+    },
+    {
+      "id": "digest-2026-12-19-7",
       "tier": "value",
       "sport": "NCAAB",
       "market": "Total",
-      "matchup": "Le Moyne at Saint Peter's",
-      "when": "7:00 PM ET",
-      "selection": "Under 131.5",
-      "book": "BetRivers",
-      "odds": -110,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.063,
-      "reasoning": "Promoted totals pick from run_totals.py. Market 131, model 124.5, blend 129.1; fair 55.7%, EV +6.3%. Confirmed at three books (BetRivers -110, Caesars -110, DraftKings -114)."
-    },
-    {
-      "id": "digest-2026-12-18-8",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Total",
-      "matchup": "Fairleigh Dickinson at Loyola (MD)",
-      "when": "7:00 PM ET",
-      "selection": "Under 138.5",
-      "book": "Bally Bet",
-      "odds": -108,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.053,
-      "reasoning": "Promoted totals pick from run_totals.py. Market 138.5, model 131.9, blend 136.5; fair 54.7%, EV +5.3%. Consensus 138.5 across all books, best price -108 at Bally Bet (-109 BetRivers)."
-    },
-    {
-      "id": "digest-2026-12-18-9",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Total",
-      "matchup": "Iona at Saint Mary's",
-      "when": "10:00 PM ET",
-      "selection": "Under 144.5",
-      "book": "FanDuel",
-      "odds": -110,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.039,
-      "reasoning": "Promoted totals pick from run_totals.py. Market 144.5, model 139.0, blend 142.6; fair 54.4%, EV +3.9%. Consensus 144.5 across six books; best price -110 at FanDuel and ESPN BET."
-    },
-    {
-      "id": "digest-2026-12-18-10",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Total",
-      "matchup": "Belmont at Bradley",
-      "when": "8:00 PM ET",
-      "selection": "Under 130.5",
-      "book": "DraftKings",
+      "matchup": "Bowling Green at Akron",
+      "when": "2:00 PM ET",
+      "selection": "Under 150.5",
+      "book": "Polymarket",
       "odds": -104,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.034,
-      "reasoning": "Promoted totals pick from run_totals.py. Market 130.5, model 126.4, blend 129.3; fair 52.7%, EV +3.4%. Consensus 130.5 across five books (Caesars posts 131 -110); best price -104 at DraftKings."
+      "estEv": 0.052,
+      "reasoning": "Promoted totals pick. Totals model projects 144.5 (blend 148.7 vs 150.5 market, fair 54.2%). Polymarket US offers Under 150.5 at 51.0c (-104, 51.0% implied) for +5.2% net EV after fees. Thin liquidity ($13.8k) — confirm 51c ask."
+    },
+    {
+      "id": "digest-2026-12-19-8",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "North Florida at UT Arlington",
+      "when": "6:00 PM ET",
+      "selection": "Over 165.5",
+      "book": "Polymarket",
+      "odds": -117,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.029,
+      "reasoning": "Promoted totals pick. Totals model projects 171.8 (blend 168.1 vs 166.5 market, fair 56.1%). Polymarket US posts Over 165.5 at 54.0c (-117, 54.0% implied) for +2.9% net EV after fees. Thin liquidity ($6.4k) — confirm 54c ask."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 3,
-      "l": 4,
+      "w": 2,
+      "l": 8,
       "p": 0,
-      "units": -0.612,
-      "usd": -6.12
+      "units": -1.8339999999999999,
+      "usd": -18.34
     },
     "season": {
-      "w": 67,
-      "l": 67,
+      "w": 69,
+      "l": 75,
       "p": 0,
-      "units": 3.7880000000000034,
-      "usd": 37.88,
-      "hitRate": 0.5
+      "units": 1.9540000000000033,
+      "usd": 19.54,
+      "hitRate": 0.4792
     }
   },
   "passed": [
-    "New Haven at Stony Brook Under 128.5 (BetRivers NY -112): skipped from promoted totals because only BetRivers posts 128.5 vs 127 consensus (not confirmed at a second book).",
-    "Detroit Pistons +0.5 (BetRivers -114) vs Cavaliers: passed because Cade Cunningham is listed Out, making the off-market line likely injury-driven rather than stale value.",
-    "UConn vs Florida Atlantic (11:00 AM ET, ESPN, Boca Raton Bowl): passed on sides/totals with 20-25 mph wind gusts and rain in the Boca Raton forecast and FAU operating under interim coaching.",
-    "Soccer totals (Serie A, Bundesliga): run_totals.py soccer fetch hung on football-data.co.uk; totals unavailable for Soccer today."
+    "Seahawks at Eagles (5:00 PM ET, FOX): Eagles ML at 16c (+525) on Polymarket US looks negative EV vs live sportsbooks (+500 to +550, ~15.0% fair) after Eagles injury news (Dallas Goedert out); skipped.",
+    "Lakers at Nuggets (9:00 PM ET, NBA TV): Lakers ML at 35c (+186) vs 36.0% 5-book fair is only +1.9% net after fees; passed in favor of stronger edges.",
+    "15 of 18 run_totals.py sportsbook leans (including Canadiens-Wild Under 6, Colorado-Purdue Under 141.5, Mercyhurst-St. Bonaventure Under 135.5): either unavailable at the model number on Polymarket US or negative EV at the Polymarket ask; skipped under the Wisconsin travel rule."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
   "marquee": [
     {
-      "id": "marquee-2026-12-18-1",
+      "id": "marquee-2026-12-19-1",
       "sport": "NCAAF",
-      "market": "Spread",
-      "matchup": "#8 Indiana at #9 BYU (CFP First Round)",
-      "when": "8:00 PM ET",
-      "network": "ESPN",
-      "selection": "BYU +2.5",
-      "line": "+2.5",
-      "book": "Fanatics",
-      "odds": -115,
-      "units": 0.5,
-      "watchOnly": false,
-      "tier": "bet",
-      "confidence": 3,
-      "estEv": 0.032,
-      "reasoning": "Already a Top Pick today. BYU has won 14 straight at LaVell Edwards Stadium, Indiana is down its starting center and right guard, and Fanatics hangs +2.5 vs +1.5 consensus (VSiN's Zach Cohen also likes BYU).",
-      "teams": [
-        {
-          "name": "Indiana",
-          "abbr": "IU",
-          "initials": "IU",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "84"
-          }
-        },
-        {
-          "name": "BYU",
-          "abbr": "BYU",
-          "initials": "BYU",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "252"
-          }
-        }
-      ],
-      "alreadyPickRef": "digest-2026-12-18-1"
-    },
-    {
-      "id": "marquee-2026-12-18-2",
-      "sport": "NCAAF",
-      "market": "Spread",
-      "matchup": "Cincinnati vs #13 Alabama (Gasparilla Bowl)",
-      "when": "2:30 PM ET",
-      "network": "ESPN",
-      "selection": "Alabama -16",
-      "line": "-16",
-      "book": "BetMGM",
-      "odds": -110,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.015,
-      "reasoning": "BetMGM and Fanatics hang -16 (-110) a half-point better than the -16.5 consensus. Cincinnati dismissed HC Scott Satterfield and ranks outside the top 125 in defensive success rate vs both pass and run, while Alabama brings QB Keelon Russell (opt-outs Ryan Coleman-Williams and Zabien Brown). Agrees with VSiN's Zach Cohen; small 0.1u fun bet (EV -1.5% vs pure market consensus).",
-      "teams": [
-        {
-          "name": "Cincinnati",
-          "abbr": "CIN",
-          "initials": "CIN",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "2132"
-          }
-        },
-        {
-          "name": "Alabama",
-          "abbr": "ALA",
-          "initials": "ALA",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "333"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-18-3",
-      "sport": "NBA",
       "market": "Total",
-      "matchup": "Utah Jazz at Boston Celtics (Favorite Team)",
-      "when": "7:30 PM ET",
-      "network": "NBCSB / KJZZ-TV",
-      "selection": "Over 222.5",
-      "line": "222.5",
-      "book": "DraftKings",
-      "odds": -107,
+      "matchup": "Iowa at Tennessee (CFP First Round)",
+      "when": "12:00 PM ET",
+      "network": "ABC/ESPN",
+      "selection": "Under 36.5",
+      "line": "36.5",
+      "book": "Polymarket",
+      "odds": 104,
       "units": 0.25,
       "watchOnly": false,
       "tier": "bet",
       "confidence": 2,
       "estEv": 0.01,
-      "reasoning": "Celtics (19-8) host the 7-21 Jazz with only Payton Pritchard out for Boston. DraftKings hangs 222.5 (-107) a full point below the 223.5 consensus across seven other books, giving a clean +1.0% EV total without laying -12.5 or fading a favorite team.",
+      "reasoning": "CFP opener in Knoxville carries one of bowl season's lowest totals at 36.5 across six live books (50.0% fair). Buying Under 36.5 at 49.0c (+104, 49.0% implied) on Polymarket US ($192k liquidity) sidesteps sportsbook juice for slight +1.0% net EV.",
       "teams": [
         {
-          "name": "Jazz",
-          "abbr": "UTAH",
-          "initials": "UTAH",
+          "name": "Iowa",
+          "abbr": "IOWA",
+          "initials": "IOWA",
           "logo": {
             "provider": "espn",
-            "league": "nba",
-            "id": "utah"
+            "league": "ncaa",
+            "id": "2294"
           }
         },
         {
-          "name": "Celtics",
+          "name": "Tennessee",
+          "abbr": "TENN",
+          "initials": "TENN",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2633"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-19-2",
+      "sport": "NCAAF",
+      "market": "Spread",
+      "matchup": "Boise State at Texas (CFP First Round)",
+      "when": "3:30 PM ET",
+      "network": "TNT/TBS",
+      "selection": "Boise State +17.5",
+      "line": "+17.5",
+      "book": "Polymarket",
+      "odds": 100,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.014,
+      "reasoning": "Texas is a heavy 17.5-point home favorite in Austin (consensus -110/-110, 49.8% fair). Polymarket US hangs Boise State +17.5 at even-money 50.0c (+100, $117k liquidity) — about -1.4% net EV after fees, a clean 0.1u fun sweat.",
+      "teams": [
+        {
+          "name": "Boise State",
+          "abbr": "BSU",
+          "initials": "BSU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "68"
+          }
+        },
+        {
+          "name": "Texas",
+          "abbr": "TEX",
+          "initials": "TEX",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "251"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-19-3",
+      "sport": "NCAAF",
+      "market": "Total",
+      "matchup": "Texas Tech at Miami (FL) (CFP First Round)",
+      "when": "7:30 PM ET",
+      "network": "TNT/TBS",
+      "selection": "Over 62.5",
+      "line": "62.5",
+      "book": "Polymarket",
+      "odds": 104,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 3,
+      "estEv": 0.095,
+      "reasoning": "Already a Totals Pick today. Texas Tech QB Thomas Castellanos was cleared to play Friday, moving Miami from -8.5 to -7 at Circa; model projects 67.0 (blend 64.1) vs Polymarket US 49.0c (+104, $59k liq).",
+      "teams": [
+        {
+          "name": "Texas Tech",
+          "abbr": "TTU",
+          "initials": "TTU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2641"
+          }
+        },
+        {
+          "name": "Miami (FL)",
+          "abbr": "MIA",
+          "initials": "MIA",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2390"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-19-6"
+    },
+    {
+      "id": "marquee-2026-12-19-4",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Chicago Bears at Buffalo Bills",
+      "when": "8:20 PM ET",
+      "network": "CBS",
+      "selection": "Bears ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 170,
+      "units": 0.5,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 3,
+      "estEv": 0.043,
+      "reasoning": "Already a Top Pick today. Polymarket US 37.0c (+170, $552k liq) beats every major sportsbook (+140 to +150, 39.0% fair); all three Circa Friday Football Invitational contestants on the game backed Bears +3.",
+      "teams": [
+        {
+          "name": "Chicago Bears",
+          "abbr": "CHI",
+          "initials": "CHI",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "chi"
+          }
+        },
+        {
+          "name": "Buffalo Bills",
+          "abbr": "BUF",
+          "initials": "BUF",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "buf"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-19-1"
+    },
+    {
+      "id": "marquee-2026-12-19-5",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Gonzaga at Michigan State",
+      "when": "5:00 PM ET",
+      "network": "CBS",
+      "selection": "Under 148.5",
+      "line": "148.5",
+      "book": "Polymarket",
+      "odds": 108,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.026,
+      "reasoning": "Both 10-1 Michigan State and Gonzaga had a full week off (VSiN's Adam Burke notes it is MSU's third Quad 1 game and Gonzaga's sixth). Polymarket US prices Under 148.5 at 48.0c (+108) vs 49.7% 4-book fair (+2.6% net EV; thin $15.3k liq).",
+      "teams": [
+        {
+          "name": "Gonzaga",
+          "abbr": "GONZ",
+          "initials": "GONZ",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2250"
+          }
+        },
+        {
+          "name": "Michigan State",
+          "abbr": "MSU",
+          "initials": "MSU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "127"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-19-6",
+      "sport": "NHL",
+      "market": "Moneyline",
+      "matchup": "Boston Bruins at New Jersey Devils",
+      "when": "12:00 PM ET",
+      "network": "ESPN+",
+      "selection": "Bruins ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 186,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.01,
+      "reasoning": "Favorite team game. Backing Boston at 35.0c (+186, $173k liq) on Polymarket US beats every major sportsbook (+170 to +180, 35.0% fair) and sits around -1.0% net EV after fees (0.1u fun bet). Note VSiN's Jonathan Davis also likes 1P Over 1.5 (-140, 12 straight Bruins games), not listed on Polymarket US.",
+      "teams": [
+        {
+          "name": "Boston Bruins",
           "abbr": "BOS",
           "initials": "BOS",
           "logo": {
             "provider": "espn",
-            "league": "nba",
+            "league": "nhl",
             "id": "bos"
           }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-18-4",
-      "sport": "NBA",
-      "market": "Spread",
-      "matchup": "Golden State Warriors at Toronto Raptors",
-      "when": "7:00 PM ET",
-      "network": "Prime Video",
-      "selection": "Raptors -0.5",
-      "line": "-0.5",
-      "book": "BetMGM",
-      "odds": -112,
-      "units": 0.25,
-      "watchOnly": false,
-      "tier": "bet",
-      "confidence": 2,
-      "estEv": 0.003,
-      "reasoning": "National-TV Prime Video tilt with heavy injuries on both sides (Warriors without Jimmy Butler III and Moses Moody; Raptors without Scottie Barnes and Kawhi Leonard). BetMGM posts Raptors -0.5 (-112) a full point better than the -1.5 consensus at five books (fair ~53.0%, EV +0.3%).",
-      "teams": [
-        {
-          "name": "Warriors",
-          "abbr": "GS",
-          "initials": "GS",
-          "logo": {
-            "provider": "espn",
-            "league": "nba",
-            "id": "gs"
-          }
         },
         {
-          "name": "Raptors",
-          "abbr": "TOR",
-          "initials": "TOR",
+          "name": "New Jersey Devils",
+          "abbr": "NJ",
+          "initials": "NJ",
           "logo": {
             "provider": "espn",
-            "league": "nba",
-            "id": "tor"
+            "league": "nhl",
+            "id": "nj"
           }
         }
       ]
-    },
-    {
-      "id": "marquee-2026-12-18-5",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Missouri at #13 Indiana",
-      "when": "5:30 PM ET",
-      "network": "FS1",
-      "selection": "Missouri ML",
-      "line": "ML",
-      "book": "BetRivers",
-      "odds": 410,
-      "units": 0.25,
-      "watchOnly": false,
-      "tier": "bet",
-      "confidence": 2,
-      "estEv": 0.081,
-      "reasoning": "Already a Value Play today. Outlier +410 moneyline at BetRivers vs +340/+350 across seven other books on a national FS1 matchup (21.2% no-vig consensus, +8.1% EV).",
-      "teams": [
-        {
-          "name": "Missouri",
-          "abbr": "MIZ",
-          "initials": "MIZ",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "142"
-          }
-        },
-        {
-          "name": "Indiana",
-          "abbr": "IU",
-          "initials": "IU",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "84"
-          }
-        }
-      ],
-      "alreadyPickRef": "digest-2026-12-18-4"
     }
   ],
   "marqueeRecord": {
     "yesterday": {
-      "w": 1,
-      "l": 2,
+      "w": 2,
+      "l": 1,
       "p": 0,
-      "units": -0.099,
-      "usd": -0.99
+      "units": 0.357,
+      "usd": 3.57
     },
     "season": {
-      "w": 14,
-      "l": 22,
+      "w": 16,
+      "l": 23,
       "p": 0,
-      "units": -1.059,
-      "usd": -10.59,
-      "hitRate": 0.3889
+      "units": -0.702,
+      "usd": -7.02,
+      "hitRate": 0.4103
     }
   }
 }
