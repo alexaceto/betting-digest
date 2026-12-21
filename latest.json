@@ -1,378 +1,322 @@
 {
-  "date": "2026-12-20",
-  "fetchedAt": 1797771600000,
-  "stakeUnits": 3.0,
+  "date": "2026-12-21",
+  "fetchedAt": 1797858000000,
+  "stakeUnits": 2.75,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-20-1",
+      "id": "digest-2026-12-21-1",
+      "tier": "top",
+      "sport": "NBA",
+      "market": "Spread",
+      "matchup": "New York Knicks at Cleveland Cavaliers",
+      "when": "7:00 PM ET",
+      "selection": "Cavaliers -2.5",
+      "book": "Polymarket",
+      "odds": 113,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.035,
+      "reasoning": "Multi-book sportsbook consensus prices Cleveland -2.5 at 49.1% no-vig fair (+104), while Polymarket US hangs 47.0c (+113, 47.0% implied) with deep $89k liquidity. Spreads (+3.33u season) and NBA (74% beat-close CLV) are two of the model's best profiles, leaving +3.5% net EV after Polymarket fees."
+    },
+    {
+      "id": "digest-2026-12-21-2",
+      "tier": "top",
+      "sport": "NHL",
+      "market": "Spread",
+      "matchup": "Carolina Hurricanes at Vegas Golden Knights",
+      "when": "10:00 PM ET",
+      "selection": "Hurricanes -1.5",
+      "book": "Polymarket",
+      "odds": 178,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.043,
+      "reasoning": "Five live sportsbooks put Carolina -1.5 at 37.9% no-vig fair (+164), whereas Polymarket US posts 36.0c (+178, 36.0% implied) with $77k liquidity. NHL leads all sports in model CLV (83% beat-close, +2.33% avg CLV across 55 picks), delivering +4.3% net EV after fees."
+    },
+    {
+      "id": "digest-2026-12-21-3",
+      "tier": "top",
+      "sport": "NBA",
+      "market": "Total",
+      "matchup": "Philadelphia 76ers at Charlotte Hornets",
+      "when": "7:00 PM ET",
+      "selection": "Under 213.5",
+      "book": "Polymarket",
+      "odds": 104,
+      "units": 0.25,
+      "confidence": 3,
+      "estEv": 0.028,
+      "reasoning": "Four sportsbooks hold the 213.5 total at 50.9% no-vig fair to the Under (-104), while Polymarket US offers Under 213.5 at 49.0c (+104) with $36.6k liquidity. Totals (+1.35u season, 68% beat-close CLV) remain a core strength, giving +2.8% net EV after Polymarket fees."
+    },
+    {
+      "id": "digest-2026-12-21-4",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Spread",
-      "matchup": "UC Irvine at Hawai'i",
-      "when": "10:00 PM ET",
-      "selection": "UC Irvine -1.5",
-      "book": "Polymarket",
-      "odds": 117,
-      "units": 0.5,
-      "confidence": 3,
-      "estEv": 0.042,
-      "reasoning": "Six live sportsbooks put UC Irvine -1.5 at 48.4% no-vig fair (+107), while Polymarket US offers the exact spread at 46.0c (+117, 46.0% implied) with a tight 1c spread and $10.3k liquidity. Spreads (+2.99u season) remain the model's strongest bet type, giving +4.2% net EV after Polymarket fees."
-    },
-    {
-      "id": "digest-2026-12-20-2",
-      "tier": "top",
-      "sport": "NFL",
-      "market": "Total",
-      "matchup": "Indianapolis Colts at Tennessee Titans",
-      "when": "1:00 PM ET",
-      "selection": "Over 46.5",
+      "matchup": "Cornell at Monmouth",
+      "when": "7:00 PM ET",
+      "selection": "Cornell -1.5",
       "book": "Polymarket",
       "odds": 108,
-      "units": 0.5,
-      "confidence": 3,
-      "estEv": 0.032,
-      "reasoning": "Nine live sportsbooks price Over 46.5 at an even 50.0% no-vig fair (+100). Polymarket US hangs 48.0c (+108, 48.0% implied) with a 1c spread and deep $146k liquidity, yielding +3.2% net EV after fees on a clean consensus total."
-    },
-    {
-      "id": "digest-2026-12-20-3",
-      "tier": "top",
-      "sport": "NFL",
-      "market": "Moneyline",
-      "matchup": "Detroit Lions at Minnesota Vikings",
-      "when": "8:20 PM ET",
-      "selection": "Lions ML",
-      "book": "Polymarket",
-      "odds": 186,
-      "units": 0.25,
-      "confidence": 3,
-      "estEv": 0.05,
-      "reasoning": "VSiN highlights heavy sharp money on Minnesota -4 (92% of Circa handle, 7-3 Circa Million leaders) with Kirk Cousins starting and Detroit missing seven players (including backup RBs Pacheco/Vaki and OL depth). Even after pricing in those injuries, ten live sportsbooks still hold Detroit at 37.1% no-vig fair (+169), making Polymarket US's 35.0c (+186, $376k liquidity) a +5.0% net EV price discrepancy—sized at 0.25u given the injury and sharp-money split."
-    },
-    {
-      "id": "digest-2026-12-20-4",
-      "tier": "top",
-      "sport": "NHL",
-      "market": "Moneyline",
-      "matchup": "Los Angeles Kings at Buffalo Sabres",
-      "when": "6:00 PM ET",
-      "selection": "Kings ML",
-      "book": "Polymarket",
-      "odds": 144,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.036,
-      "reasoning": "Ten live sportsbooks price Los Angeles at 42.9% no-vig fair (+133). Polymarket US lists the Kings at 41.0c (+144, 41.0% implied) with a 1c spread and $160k liquidity, capturing 11 cents of price improvement for +3.6% net EV after fees."
+      "estEv": 0.027,
+      "reasoning": "Four sportsbooks price Cornell -1.5 at 49.8% no-vig fair (+101), while Polymarket US asks 48.0c (+108) on the exact -1.5 number. Liquidity is thinner ($14.3k, use limit orders), netting +2.7% EV after fees in our best-performing bet type (spreads +3.33u)."
     },
     {
-      "id": "digest-2026-12-20-5",
-      "tier": "top",
-      "sport": "NBA",
-      "market": "Spread",
-      "matchup": "Indiana Pacers at LA Clippers",
-      "when": "10:00 PM ET",
-      "selection": "Clippers +3.5",
-      "book": "Polymarket",
-      "odds": 113,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.026,
-      "reasoning": "Four live sportsbooks at +3.5 average 48.7% no-vig fair (+105) on LA. Polymarket US posts Clippers +3.5 at 47.0c (+113, 47.0% implied) with $44.9k liquidity and a 1c spread for +2.6% net EV in our profitable NBA spread bucket."
-    },
-    {
-      "id": "digest-2026-12-20-6",
+      "id": "digest-2026-12-21-5",
       "tier": "value",
       "sport": "NFL",
       "market": "Moneyline",
-      "matchup": "Denver Broncos at Las Vegas Raiders",
-      "when": "4:25 PM ET",
-      "selection": "Raiders ML",
+      "matchup": "New England Patriots at Kansas City Chiefs",
+      "when": "8:15 PM ET",
+      "selection": "Patriots ML",
       "book": "Polymarket",
-      "odds": 270,
+      "odds": 525,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.06,
-      "reasoning": "Ten live sportsbooks price Las Vegas at 28.9% no-vig fair (+246) at home in an AFC West rivalry spot. Polymarket US hangs 27.0c (+270, 27.0% implied) with deep $333k liquidity, delivering +6.0% net EV after fees."
+      "estEv": 0.079,
+      "reasoning": "Six sportsbooks put New England's upset probability at 17.4% no-vig fair (+475), while Polymarket US hangs 16.0c (+525) with massive $923k liquidity (+7.9% net EV after fees). VSiN's Zach Cohen, Matt Youmans, and Dave Tuley all back New England (+10.5/+11), and 20-31 mph Arrowhead gusts in a 37-total game boost underdog variance despite RB TreVeyon Henderson (illness) being out."
     },
     {
-      "id": "digest-2026-12-20-7",
+      "id": "digest-2026-12-21-6",
       "tier": "value",
-      "sport": "NBA",
+      "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Detroit Pistons at Boston Celtics",
-      "when": "8:00 PM ET",
-      "selection": "Pistons ML",
+      "matchup": "George Washington at Utah State",
+      "when": "6:30 PM ET",
+      "selection": "George Washington ML",
       "book": "Polymarket",
-      "odds": 270,
+      "odds": 400,
       "units": 0.25,
       "confidence": 2,
-      "estEv": 0.057,
-      "reasoning": "Bet against favorite team (Boston Celtics): edge comes strictly from Polymarket US pricing Detroit 23 cents longer than the nine-book no-vig consensus (27.0c / +270 vs 28.8% fair / +247) with $78.8k liquidity and a 1c spread, clearing +5.7% net EV after fees."
+      "estEv": 0.067,
+      "reasoning": "Five sportsbooks price George Washington at 21.5% no-vig fair (+365), while Polymarket US offers 20.0c (+400, 20.0% implied) for +6.7% net EV after fees. Kept to 0.25u given thinner CBB liquidity ($16.6k) and high ML variance."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 2,
+      "w": 4,
       "l": 6,
       "p": 0,
-      "units": -1.526,
-      "usd": -15.26
+      "units": -0.265,
+      "usd": -2.65
     },
     "season": {
-      "w": 71,
-      "l": 81,
+      "w": 75,
+      "l": 87,
       "p": 0,
-      "units": 0.42800000000000327,
-      "usd": 4.28,
-      "hitRate": 0.4671
+      "units": 0.1630000000000033,
+      "usd": 1.63,
+      "hitRate": 0.463
     }
   },
   "passed": [
-    "Notre Dame (W) #5 at South Carolina (W) #1 (7:30 PM ET, ESPN): excluded under the women's sports rule — Polymarket US hangs 16c/86c ($3.4k thin book) with no verified sportsbook consensus showing EV >= 0.",
-    "NFL Falcons +5 / Texans -3.5 / Packers -13.5: VSiN Circa sharp splits noted, but Polymarket US spread pricing offers no positive EV vs multi-book consensus.",
-    "7 other run_totals.py leans (FDU@Nebraska U149.5, Manhattan@UNH U143.5, Southern@Cal O155.5, Jets@Cardinals O43.5, Lions@Vikings U45.5, Predators@Devils O6, Rangers@Islanders U6): skipped on Polymarket US due to missing exact line, wide/empty orderbook, or unconfirmed off-consensus number.",
-    "Soccer totals model: football-data.co.uk feed stalled today; soccer totals skipped rather than guessed."
+    "Quinnipiac ML (9c / +1011) & East Texas A&M ML (17c / +488) & Western Michigan ML (18c / +456): positive paper EV on Polymarket US, but passed due to extreme longshot variance and poor model ML record (8-23, -4.34u).",
+    "Myrtle Beach Bowl (App State vs Middle Tennessee, 11 AM ET, ESPN): Polymarket US prices App State -7.5 / MTSU +7.5 and O/U 50.5 at 51c-54c (-1% to -3% EV), no positive-EV edge.",
+    "3 other run_totals.py leans skipped on Polymarket US: Northern Illinois@Arizona Over 150.5 (58c ask = negative EV), Bucknell@Hofstra Under 131.5 (55c ask = +0.3% net EV, thin $4.4k liq), Suns@Timberwolves Over 221.5 (exact line not posted on Polymarket US).",
+    "Women's college basketball: no Notre Dame women's game and no ranked-vs-ranked national TV matchup on today's slate."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
   "marquee": [
     {
-      "id": "marquee-2026-12-20-1",
+      "id": "marquee-2026-12-21-1",
       "sport": "NFL",
       "market": "Moneyline",
-      "matchup": "Detroit Lions at Minnesota Vikings",
-      "when": "8:20 PM ET",
-      "network": "NBC",
-      "selection": "Lions ML",
+      "matchup": "New England Patriots at Kansas City Chiefs",
+      "when": "8:15 PM ET",
+      "network": "ABC/ESPN",
+      "selection": "Patriots ML",
       "line": "ML",
       "book": "Polymarket",
-      "odds": 186,
-      "units": 0.25,
-      "watchOnly": false,
-      "tier": "bet",
-      "confidence": 3,
-      "estEv": 0.05,
-      "reasoning": "10-3 vs 10-3 Sunday Night Football clash for a share of the NFC North lead. Already a Top Pick at 35.0c (+186) on Polymarket US ($376k liquidity) vs 37.1% 10-book fair.",
-      "teams": [
-        {
-          "name": "Detroit Lions",
-          "abbr": "DET",
-          "initials": "DET",
-          "logo": {
-            "provider": "espn",
-            "league": "nfl",
-            "id": "det"
-          }
-        },
-        {
-          "name": "Minnesota Vikings",
-          "abbr": "MIN",
-          "initials": "MIN",
-          "logo": {
-            "provider": "espn",
-            "league": "nfl",
-            "id": "min"
-          }
-        }
-      ],
-      "alreadyPickRef": "Top pick: Lions ML (+186, 0.25u)"
-    },
-    {
-      "id": "marquee-2026-12-20-2",
-      "sport": "NCAAB",
-      "market": "Total",
-      "matchup": "#16 UConn at #10 Virginia",
-      "when": "3:00 PM ET",
-      "network": "ESPN",
-      "selection": "Over 143.5",
-      "line": "143.5",
-      "book": "Polymarket",
-      "odds": 100,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.01,
-      "reasoning": "Premier ranked-vs-ranked matinee on ESPN (and a Virginia school, so Polymarket-only even at home). Multi-book consensus sits at 143.5 (50.0% fair); Polymarket US's 50.0c (+100, thin $4.4k liquidity) is the cleanest way in at about -1.0% net EV after fees.",
-      "teams": [
-        {
-          "name": "UConn",
-          "abbr": "CONN",
-          "initials": "CONN",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "41"
-          }
-        },
-        {
-          "name": "Virginia",
-          "abbr": "UVA",
-          "initials": "UVA",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "258"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-20-3",
-      "sport": "NCAAB",
-      "market": "Total",
-      "matchup": "Colorado State at Florida Atlantic",
-      "when": "6:00 PM ET",
-      "network": "CBSSN",
-      "selection": "Under 156.5",
-      "line": "156.5",
-      "book": "Polymarket",
-      "odds": 104,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.012,
-      "reasoning": "Favorite-team showcase for FAU on CBS Sports Network. Sportsbooks sit at 156.5–157.5 (Under 156.5 fair 48.9%); Polymarket US posts Under 156.5 at 49.0c (+104, $15.2k liquidity), edging out FAU ML (34c, -2.8% EV) as the least-bad fun bet at -1.2% net EV.",
-      "teams": [
-        {
-          "name": "Colorado State",
-          "abbr": "CSU",
-          "initials": "CSU",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "36"
-          }
-        },
-        {
-          "name": "Florida Atlantic",
-          "abbr": "FAU",
-          "initials": "FAU",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "2226"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-20-4",
-      "sport": "NHL",
-      "market": "Moneyline",
-      "matchup": "Philadelphia Flyers at Boston Bruins",
-      "when": "1:00 PM ET",
-      "network": "ESPN+/NESN",
-      "selection": "Bruins ML",
-      "line": "ML",
-      "book": "Polymarket",
-      "odds": 100,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.006,
-      "reasoning": "Favorite-team Sunday matinee at TD Garden after Boston fell 5-2 in New Jersey last night. Ten live books make this a near coin flip (Bruins 50.2% fair); Polymarket US's 50.0c (+100, deep $214k liquidity) sits right at -0.6% net EV after fees.",
-      "teams": [
-        {
-          "name": "Philadelphia Flyers",
-          "abbr": "PHI",
-          "initials": "PHI",
-          "logo": {
-            "provider": "espn",
-            "league": "nhl",
-            "id": "phi"
-          }
-        },
-        {
-          "name": "Boston Bruins",
-          "abbr": "BOS",
-          "initials": "BOS",
-          "logo": {
-            "provider": "espn",
-            "league": "nhl",
-            "id": "bos"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-20-5",
-      "sport": "NBA",
-      "market": "Moneyline",
-      "matchup": "Detroit Pistons at Boston Celtics",
-      "when": "8:00 PM ET",
-      "network": "League Pass",
-      "selection": "Pistons ML",
-      "line": "ML",
-      "book": "Polymarket",
-      "odds": 270,
+      "odds": 525,
       "units": 0.25,
       "watchOnly": false,
       "tier": "bet",
       "confidence": 2,
-      "estEv": 0.057,
-      "reasoning": "Favorite-team Celtics game; already covered in Value Plays as a bet against Boston because Polymarket US hangs Detroit at 27.0c (+270, $78.8k liquidity) vs 28.8% 9-book fair (+5.7% net EV).",
+      "estEv": 0.079,
+      "reasoning": "Monday Night Football with New England's playoff odds swinging from 80% (win) to 47% (loss) and 20-31 mph gusts at Arrowhead. Already a Value Play at 16.0c (+525) on Polymarket US ($923k liq) vs 17.4% 6-book fair; VSiN's Cohen/Youmans/Tuley also lean Patriots.",
       "teams": [
         {
-          "name": "Detroit Pistons",
-          "abbr": "DET",
-          "initials": "DET",
+          "name": "New England Patriots",
+          "abbr": "NE",
+          "initials": "NE",
           "logo": {
             "provider": "espn",
-            "league": "nba",
-            "id": "det"
+            "league": "nfl",
+            "id": "ne"
           }
         },
         {
-          "name": "Boston Celtics",
-          "abbr": "BOS",
-          "initials": "BOS",
+          "name": "Kansas City Chiefs",
+          "abbr": "KC",
+          "initials": "KC",
           "logo": {
             "provider": "espn",
-            "league": "nba",
-            "id": "bos"
+            "league": "nfl",
+            "id": "kc"
           }
         }
       ],
-      "alreadyPickRef": "Value play: Pistons ML (+270, 0.25u — bet against favorite team)"
+      "alreadyPickRef": "Value play: Patriots ML (+525, 0.25u)"
     },
     {
-      "id": "marquee-2026-12-20-6",
+      "id": "marquee-2026-12-21-2",
       "sport": "SOCCER",
-      "market": "Moneyline",
-      "matchup": "Manchester United at Arsenal",
-      "when": "11:30 AM ET",
-      "network": "NBC",
-      "selection": "Manchester United ML",
-      "line": "ML",
+      "market": "Total",
+      "matchup": "Aston Villa at Chelsea (Favorite Team)",
+      "when": "3:00 PM ET",
+      "network": "USA / Peacock",
+      "selection": "Over 3.5 Goals",
+      "line": "3.5",
       "book": "Polymarket",
-      "odds": 669,
+      "odds": 156,
       "units": 0.25,
       "watchOnly": false,
       "tier": "bet",
       "confidence": 2,
-      "estEv": 0.028,
-      "reasoning": "Premier League marquee clash on NBC at the Emirates. Multi-book 3-way consensus de-vigs to Arsenal 69.3% / Draw 17.2% / Man Utd 13.5%; Polymarket US's 13.0c (+669, massive $657k liquidity) on Man Utd Yes clears +2.8% net EV after fees.",
+      "estEv": 0.018,
+      "reasoning": "Favorite-team Premier League clash at Stamford Bridge. Four sportsbooks put Over 3.5 goals at 40.1% no-vig fair (+149), while Polymarket US offers 39.0c (+156) with deep $231k liquidity — a genuine +1.8% net EV bet after fees.",
       "teams": [
         {
-          "name": "Manchester United",
-          "abbr": "MUN",
-          "initials": "MUN",
+          "name": "Aston Villa",
+          "abbr": "AVL",
+          "initials": "AVL",
           "logo": {
             "provider": "espn",
             "league": "soccer",
-            "id": "360"
+            "id": "362"
           }
         },
         {
-          "name": "Arsenal",
-          "abbr": "ARS",
-          "initials": "ARS",
+          "name": "Chelsea",
+          "abbr": "CHE",
+          "initials": "CHE",
           "logo": {
             "provider": "espn",
             "league": "soccer",
-            "id": "359"
+            "id": "363"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-21-3",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Texas Tech vs. Duke (at MSG)",
+      "when": "7:00 PM ET",
+      "network": "Prime Video",
+      "selection": "Duke ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": -156,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.008,
+      "reasoning": "Headliner college hoops clash at Madison Square Garden. Polymarket US posts Duke ML at 61.0c (-156, $31.7k liq) right on the 61.1% 6-book no-vig fair (~-0.8% net EV after fees, fun bet); aligns with VSiN's Adam Burke (Duke -3.5) citing Duke's #2 vs #337 Effective Height edge.",
+      "teams": [
+        {
+          "name": "Texas Tech",
+          "abbr": "TTU",
+          "initials": "TTU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2641"
+          }
+        },
+        {
+          "name": "Duke",
+          "abbr": "DUKE",
+          "initials": "DUKE",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "150"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-21-4",
+      "sport": "NCAAF",
+      "market": "Spread",
+      "matchup": "Western Michigan vs. Texas State (Potato Bowl)",
+      "when": "2:30 PM ET",
+      "network": "ESPN",
+      "selection": "Texas State -13.5",
+      "line": "-13.5",
+      "book": "Polymarket",
+      "odds": -108,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.02,
+      "reasoning": "Famous Idaho Potato Bowl on Boise's blue turf. Western Michigan is missing head coach Tim Lester and several defensive starters, and VSiN's Adam Burke backs Texas State -14; Polymarket US hangs Texas State -13.5 at 52.0c (-108, $109k liq) vs ~51.5% fair (~-2.0% net EV, fun bet).",
+      "teams": [
+        {
+          "name": "Western Michigan",
+          "abbr": "WMU",
+          "initials": "WMU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2711"
+          }
+        },
+        {
+          "name": "Texas State",
+          "abbr": "TXST",
+          "initials": "TXST",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "326"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-21-5",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Le Moyne at Notre Dame (Favorite Team)",
+      "when": "2:00 PM ET",
+      "network": "ACC Network Extra",
+      "selection": "Notre Dame -28.5",
+      "line": "-28.5",
+      "book": "Polymarket",
+      "odds": 108,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.02,
+      "reasoning": "Favorite-team afternoon home game for the Irish (consensus -27.5). Polymarket US asks 52c on -27.5 (too steep) but 48.0c (+108, $5k thin liq) on Notre Dame -28.5 vs ~47.5% fair (~-2.0% net EV after fees, 0.1u fun bet).",
+      "teams": [
+        {
+          "name": "Le Moyne",
+          "abbr": "LEM",
+          "initials": "LEM",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2330"
+          }
+        },
+        {
+          "name": "Notre Dame",
+          "abbr": "ND",
+          "initials": "ND",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "87"
           }
         }
       ]
@@ -383,16 +327,16 @@
       "w": 0,
       "l": 4,
       "p": 0,
-      "units": -0.7,
-      "usd": -7.0
+      "units": -0.55,
+      "usd": -5.5
     },
     "season": {
       "w": 16,
-      "l": 27,
+      "l": 31,
       "p": 0,
-      "units": -1.402,
-      "usd": -14.02,
-      "hitRate": 0.3721
+      "units": -1.952,
+      "usd": -19.52,
+      "hitRate": 0.3404
     }
   }
 }
