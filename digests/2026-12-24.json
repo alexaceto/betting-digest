@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-24",
+  "fetchedAt": 1798117200000,
+  "stakeUnits": 0.5,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-24-1",
+      "tier": "top",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "San Diego State Aztecs vs. UNLV Rebels",
+      "when": "7:00 PM ET",
+      "selection": "San Diego State ML",
+      "book": "Polymarket",
+      "odds": 150,
+      "units": 0.25,
+      "confidence": 3,
+      "estEv": 0.035,
+      "reasoning": "Six-book no-vig consensus (DK/FD/BetMGM/bet365/Caesars/Fanatics at +128 to +130) gives San Diego State 41.8% to win the Hawaii Bowl, and ESPN FPI leans even stronger at 43.2%. Polymarket US offers 40.0c (+150, 1c spread, $155.9k liquidity) for +3.5% net EV after fees. UNLV QB Jackson Arnold is expected to start and 85% of ML tickets / 87% of money are on UNLV, creating classic contrarian bowl value in a game where four of the last five Hawaii Bowls were decided by 4 points or fewer (VSiN's Matt Youmans); SDSU DB Jaylon Hawkins is out."
+    },
+    {
+      "id": "digest-2026-12-24-2",
+      "tier": "value",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Houston Texans at Philadelphia Eagles",
+      "when": "8:15 PM ET",
+      "selection": "Eagles ML",
+      "book": "Polymarket",
+      "odds": 300,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.014,
+      "reasoning": "Six-book no-vig consensus (+265 to +290 across DK/FD/BetMGM/bet365/Caesars/Fanatics) prices Philadelphia at 25.6% (skipping ESPN FPI due to Tanner McKee starting with Joe Milton and Saquon Barkley on IR). Polymarket US asks 25.0c (+300, 1c spread, $458.7k liquidity) for +1.4% net EV after fees. VSiN Daily notes Houston is just 4-8 SU and 3-9 ATS as a favorite this season and ranks last in rushing EPA/play, while rain (78% precip, 30 mph gusts, total down from 42.5 to 35.5) adds turnover variance that favors a +300 home dog."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "units": -0.3890000000000001,
+      "usd": -3.89
+    },
+    "season": {
+      "w": 89,
+      "l": 102,
+      "p": 0,
+      "units": 1.7360000000000035,
+      "usd": 17.36,
+      "hitRate": 0.466
+    }
+  },
+  "passed": [
+    "Wyoming -1.5 (Polymarket 48c / +108, nominal +0.9% net EV) & Wyoming ML (51c, +0.2% EV): 16 Wyoming players are out (32% of rushing yards) vs just 3 for Tulane, Circa steamed from -3.5 to -1 with 71% of spread money on Tulane, and ESPN FPI favors Tulane 50.7%.",
+    "San Diego State +2.5 (Polymarket 45c / +122, +3.4% EV): skipped to avoid double-dipping with San Diego State ML (+150, +3.5% EV, deeper $156k liquidity and 6-book exact consensus).",
+    "Wyoming vs. Tulane Under 46.5 (totals model +3.4% EV at Bally Bet -108): skipped under Wisconsin Polymarket-only rule because Polymarket US does not list O/U 46.5 (only 45.5 and 47.5).",
+    "Texans -6.5 (53c, -3.0% EV), Eagles +6.5 (48c, -0.9% EV), Eagles +7.5 (56c, -1.9% EV), Over 34.5 (54c, -1.4% EV), Under 36.5 (54c, -3.8% EV): all negative EV on Polymarket US after fees.",
+    "No NBA, NHL, NCAAB, NCAAWB, MLB, or top-5 European soccer games scheduled on Christmas Eve (Dec 24)."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-24-1",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Houston Texans at Philadelphia Eagles (TNF)",
+      "when": "8:15 PM ET",
+      "network": "Prime Video",
+      "selection": "Eagles ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 300,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.014,
+      "reasoning": "Already a Value Play above (0.25u). Christmas Eve TNF in rainy Philadelphia (30 mph gusts, total down from 42.5 to 35.5) with Tanner McKee starting and Saquon Barkley on IR; Houston is 4-8 SU as a favorite and Polymarket's 25c (+300) beats the 25.6% 6-book consensus.",
+      "teams": [
+        {
+          "name": "Houston Texans",
+          "abbr": "HOU",
+          "initials": "HOU",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "hou"
+          }
+        },
+        {
+          "name": "Philadelphia Eagles",
+          "abbr": "PHI",
+          "initials": "PHI",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "phi"
+          }
+        }
+      ],
+      "alreadyPickRef": "Value play (Eagles ML, 0.25u)"
+    },
+    {
+      "id": "marquee-2026-12-24-2",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "San Diego State Aztecs vs. UNLV Rebels (Hawaii Bowl)",
+      "when": "7:00 PM ET",
+      "network": "ESPN",
+      "selection": "San Diego State ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 150,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 3,
+      "estEv": 0.035,
+      "reasoning": "Already a Top Pick above (0.25u). Former conference rivals meet in Honolulu (79°F, 21 mph gusts) with UNLV QB Jackson Arnold expected to start; Polymarket US 40c (+150) clears the 41.8% 6-book fair price (+3.5% net EV) in a bowl series that has produced 4 straight close finishes.",
+      "teams": [
+        {
+          "name": "San Diego State Aztecs",
+          "abbr": "SDSU",
+          "initials": "SDS",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "21"
+          }
+        },
+        {
+          "name": "UNLV Rebels",
+          "abbr": "UNLV",
+          "initials": "UNL",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2439"
+          }
+        }
+      ],
+      "alreadyPickRef": "Top pick (San Diego State ML, 0.25u)"
+    },
+    {
+      "id": "marquee-2026-12-24-3",
+      "sport": "NCAAF",
+      "market": "Total",
+      "matchup": "Wyoming Cowboys vs. Tulane Green Wave (New Mexico Bowl)",
+      "when": "2:30 PM ET",
+      "network": "ESPN",
+      "selection": "Under 47.5",
+      "line": "47.5",
+      "book": "Polymarket",
+      "odds": -122,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.001,
+      "reasoning": "EV about -0.1% (fun bet, 0.1u). Polymarket US lacks the 46.5 total our model likes (blend 45.1), so Under 47.5 at 55.0c (-122, $81.5k liq) is the cleanest watch-along play: 30°F kickoff in Albuquerque with 12 mph gusts, Wyoming missing 16 players (32% of its rushing yards), and Tulane down 4-game starting QB Kadin Semonza.",
+      "teams": [
+        {
+          "name": "Wyoming Cowboys",
+          "abbr": "WYO",
+          "initials": "WYO",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2751"
+          }
+        },
+        {
+          "name": "Tulane Green Wave",
+          "abbr": "TULN",
+          "initials": "TUL",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2655"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "units": 0.216,
+      "usd": 2.16
+    },
+    "season": {
+      "w": 21,
+      "l": 37,
+      "p": 0,
+      "units": -2.379,
+      "usd": -23.79,
+      "hitRate": 0.3621
+    }
+  }
+}
