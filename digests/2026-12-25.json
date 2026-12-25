@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-25",
+  "fetchedAt": 1798203300000,
+  "stakeUnits": 1.5,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-25-1",
+      "tier": "top",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "San Antonio Spurs at New York Knicks",
+      "when": "12:00 PM ET",
+      "selection": "Knicks ML",
+      "book": "Polymarket",
+      "odds": 186,
+      "units": 0.5,
+      "confidence": 4,
+      "estEv": 0.042,
+      "reasoning": "Seven-book no-vig consensus (DK +170, FD/Caesars/ESPN BET +180, BetRivers +175) gives New York 36.8% to win, and ESPN BPI is even stronger at 39.8%. Polymarket US asks 35.0c (+186, 35.0% implied, $329.6k liquidity) for +4.2% net EV after ~1% fee. Heavy public action on San Antonio (64% tickets / 73% money) after a move from NYK -1.5 to SAS -5.5 created a Polymarket mispricing with De'Aaron Fox and Keldon Johnson out for the Spurs (Miles McBride, Landry Shamet, Jordan Clarkson out for NYK)."
+    },
+    {
+      "id": "digest-2026-12-25-2",
+      "tier": "top",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Green Bay Packers at Chicago Bears",
+      "when": "1:00 PM ET",
+      "selection": "Packers ML",
+      "book": "Polymarket",
+      "odds": 163,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.034,
+      "reasoning": "Eight-book no-vig consensus (+143 to +155 across DK/FD/BetMGM/Caesars/BetRivers/ESPN BET) puts Green Bay at 39.7% (ESPN FPI 38.9%). Polymarket US asks 38.0c (+163, 38.0% implied, $1.69M liquidity) for +3.4% net EV after ~1% fee as 87% of ML tickets, 92% of ML money, and 17 of 18 eligible Circa Survivor entries pile onto Chicago. VSiN's Steve Makinen notes Christmas Day favorites are 6-17 ATS (12-11 SU) since 2006 and Zach Cohen highlights Green Bay's #1 deep-passing attack vs Chicago's #31 deep defense, while 30F and 31 mph gusts at Soldier Field add dog-friendly variance."
+    },
+    {
+      "id": "digest-2026-12-25-3",
+      "tier": "top",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Buffalo Bills at Denver Broncos",
+      "when": "4:30 PM ET",
+      "selection": "Broncos ML",
+      "book": "Polymarket",
+      "odds": 163,
+      "units": 0.25,
+      "confidence": 3,
+      "estEv": 0.03,
+      "reasoning": "Eight-book no-vig consensus (+145 to +150 across DK/FD/BetMGM/Caesars/BetRivers/ESPN BET) prices Denver at 39.5%, and ESPN FPI agrees at 40.2%. Polymarket US asks 38.0c (+163, 38.0% implied, $1.25M liquidity) for +3.0% net EV after ~1% fee as 86% of tickets and 90% of ML money flood Buffalo. Mild Mile High weather (51F, 5 mph wind) in a clash for the AFC No. 1 seed; note this disagrees with VSiN's Zach Cohen, who is skeptical of Bo Nix in this matchup."
+    },
+    {
+      "id": "digest-2026-12-25-4",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Oklahoma City Thunder at Minnesota Timberwolves",
+      "when": "8:00 PM ET",
+      "selection": "Thunder ML",
+      "book": "Polymarket",
+      "odds": 170,
+      "units": 0.25,
+      "confidence": 3,
+      "estEv": 0.04,
+      "reasoning": "Seven-book no-vig consensus (+165 to +175 across DK/FD/Caesars/BetRivers/ESPN BET) prices Oklahoma City at 38.9%. Polymarket US asks 37.0c (+170, 37.0% implied, $157.0k liquidity) for +4.0% net EV after ~1% fee after 73% of ML money pushed Minnesota from +4.5 open to -5.5 on OKC's injury report (Jalen Williams, Cason Wallace, Jaylin Williams, Ajay Mitchell out; Donte DiVincenzo, Terrence Shannon Jr., Bones Hyland out for MIN). Kept to 0.25u because ESPN BPI is lower at 36.5%."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "units": -0.5,
+      "usd": -5.0
+    },
+    "season": {
+      "w": 89,
+      "l": 104,
+      "p": 0,
+      "units": 1.2360000000000035,
+      "usd": 12.36,
+      "hitRate": 0.4611
+    }
+  },
+  "passed": [
+    "76ers at Lakers (5:00 PM ET): Both Luka Doncic and Joel Embiid are out; Polymarket 76ers -1.5 at 48.0c (+108) is only +0.7% net EV and ESPN BPI favors LAL 51-49.",
+    "Nuggets at Warriors (10:30 PM ET): Golden State is missing Draymond Green, Jimmy Butler III, Moses Moody, and De'Anthony Melton (Denver missing DeMar DeRozan); Polymarket Warriors ML at 37.0c (+170) is just +0.2% net EV.",
+    "Heat ML (+203) in main model picks: +1.6% net EV vs 7-book consensus, but ESPN BPI disagrees sharply (73.8% Boston), so kept to the Celtics marquee slot only (0.25u).",
+    "Totals (all 8 games): No NFL or NBA game cleared the +3% EV bar without a conflicting signal (GB-CHI Over had a 31 mph wind-gust conflict)."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-25-1",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "San Antonio Spurs at New York Knicks",
+      "when": "12:00 PM ET",
+      "network": "ABC/ESPN",
+      "selection": "Knicks ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 186,
+      "units": 0.5,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 4,
+      "estEv": 0.042,
+      "reasoning": "Already a Top Pick above (0.5u). Noon Christmas tip at MSG with De'Aaron Fox and Keldon Johnson out for San Antonio; Polymarket US 35.0c (+186, $329.6k liq) beats the 36.8% 7-book fair price (+4.2% net EV) and 39.8% ESPN BPI.",
+      "teams": [
+        {
+          "name": "San Antonio Spurs",
+          "initials": "SAS",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "sa"
+          }
+        },
+        {
+          "name": "New York Knicks",
+          "initials": "NYK",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "ny"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-25-1"
+    },
+    {
+      "id": "marquee-2026-12-25-2",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Green Bay Packers at Chicago Bears",
+      "when": "1:00 PM ET",
+      "network": "Netflix",
+      "selection": "Packers ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 163,
+      "units": 0.5,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 3,
+      "estEv": 0.034,
+      "reasoning": "Already a Top Pick above (0.5u). NFC North rivalry at windy Soldier Field (30F, 31 mph gusts) with 92% of ML money and 17 Circa Survivor entries on Chicago; Polymarket US 38.0c (+163, $1.69M liq) delivers +3.4% net EV vs 8-book fair (39.7%).",
+      "teams": [
+        {
+          "name": "Green Bay Packers",
+          "initials": "GB",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "gb"
+          }
+        },
+        {
+          "name": "Chicago Bears",
+          "initials": "CHI",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "chi"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-25-2"
+    },
+    {
+      "id": "marquee-2026-12-25-3",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Miami Heat at Boston Celtics",
+      "when": "2:30 PM ET",
+      "network": "ABC/ESPN",
+      "selection": "Heat ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 203,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.016,
+      "reasoning": "Bet against favorite team (Boston Celtics). Edge comes purely from Polymarket US's 33.0c (+203, 33.0% implied, $289.3k liq) price beating every major sportsbook (+180 to +191; 7-book no-vig fair 33.9%, +1.6% net EV) as 85% of ML tickets back Boston. Kept out of main model picks because ESPN BPI strongly favors Boston at 73.8%.",
+      "teams": [
+        {
+          "name": "Miami Heat",
+          "initials": "MIA",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "mia"
+          }
+        },
+        {
+          "name": "Boston Celtics",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "bos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-25-4",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Buffalo Bills at Denver Broncos",
+      "when": "4:30 PM ET",
+      "network": "Netflix",
+      "selection": "Broncos ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 163,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 3,
+      "estEv": 0.03,
+      "reasoning": "Already a Top Pick above (0.25u). AFC No. 1 seed showdown in Denver (51F, 5 mph wind) with 90% of ML money on Buffalo; Polymarket US 38.0c (+163, $1.25M liq) beats both 8-book fair (39.5%) and ESPN FPI (40.2%) for +3.0% net EV.",
+      "teams": [
+        {
+          "name": "Buffalo Bills",
+          "initials": "BUF",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "buf"
+          }
+        },
+        {
+          "name": "Denver Broncos",
+          "initials": "DEN",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "den"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-25-3"
+    },
+    {
+      "id": "marquee-2026-12-25-5",
+      "sport": "NFL",
+      "market": "Spread",
+      "matchup": "Los Angeles Rams at Seattle Seahawks",
+      "when": "8:15 PM ET",
+      "network": "Fox",
+      "selection": "Seahawks -3.5",
+      "line": "-3.5",
+      "book": "Polymarket",
+      "odds": -100,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.004,
+      "reasoning": "EV about -0.4% (fun bet, 0.1u). NFC West primetime finale at Lumen Field (45F, 20% precip, 10 mph gusts) with Davante Adams and Puka Nacua on IR for LA and Zach Charbonnet out for Seattle. Polymarket US asks 50.0c (-100, $465.7k liq) vs 50.3% 6-book fair, aligning with VSiN's Steve Makinen rating Seattle -4.7 (63.6% win).",
+      "teams": [
+        {
+          "name": "Los Angeles Rams",
+          "initials": "LAR",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "lar"
+          }
+        },
+        {
+          "name": "Seattle Seahawks",
+          "initials": "SEA",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "sea"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "units": -0.1,
+      "usd": -1.0
+    },
+    "season": {
+      "w": 21,
+      "l": 38,
+      "p": 0,
+      "units": -2.479,
+      "usd": -24.79,
+      "hitRate": 0.3559
+    }
+  }
+}

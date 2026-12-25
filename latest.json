@@ -1,184 +1,284 @@
 {
-  "date": "2026-12-24",
-  "fetchedAt": 1798117200000,
-  "stakeUnits": 0.5,
+  "date": "2026-12-25",
+  "fetchedAt": 1798203300000,
+  "stakeUnits": 1.5,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-24-1",
+      "id": "digest-2026-12-25-1",
       "tier": "top",
-      "sport": "NCAAF",
+      "sport": "NBA",
       "market": "Moneyline",
-      "matchup": "San Diego State Aztecs vs. UNLV Rebels",
-      "when": "7:00 PM ET",
-      "selection": "San Diego State ML",
+      "matchup": "San Antonio Spurs at New York Knicks",
+      "when": "12:00 PM ET",
+      "selection": "Knicks ML",
       "book": "Polymarket",
-      "odds": 150,
-      "units": 0.25,
-      "confidence": 3,
-      "estEv": 0.035,
-      "reasoning": "Six-book no-vig consensus (DK/FD/BetMGM/bet365/Caesars/Fanatics at +128 to +130) gives San Diego State 41.8% to win the Hawaii Bowl, and ESPN FPI leans even stronger at 43.2%. Polymarket US offers 40.0c (+150, 1c spread, $155.9k liquidity) for +3.5% net EV after fees. UNLV QB Jackson Arnold is expected to start and 85% of ML tickets / 87% of money are on UNLV, creating classic contrarian bowl value in a game where four of the last five Hawaii Bowls were decided by 4 points or fewer (VSiN's Matt Youmans); SDSU DB Jaylon Hawkins is out."
+      "odds": 186,
+      "units": 0.5,
+      "confidence": 4,
+      "estEv": 0.042,
+      "reasoning": "Seven-book no-vig consensus (DK +170, FD/Caesars/ESPN BET +180, BetRivers +175) gives New York 36.8% to win, and ESPN BPI is even stronger at 39.8%. Polymarket US asks 35.0c (+186, 35.0% implied, $329.6k liquidity) for +4.2% net EV after ~1% fee. Heavy public action on San Antonio (64% tickets / 73% money) after a move from NYK -1.5 to SAS -5.5 created a Polymarket mispricing with De'Aaron Fox and Keldon Johnson out for the Spurs (Miles McBride, Landry Shamet, Jordan Clarkson out for NYK)."
     },
     {
-      "id": "digest-2026-12-24-2",
-      "tier": "value",
+      "id": "digest-2026-12-25-2",
+      "tier": "top",
       "sport": "NFL",
       "market": "Moneyline",
-      "matchup": "Houston Texans at Philadelphia Eagles",
-      "when": "8:15 PM ET",
-      "selection": "Eagles ML",
+      "matchup": "Green Bay Packers at Chicago Bears",
+      "when": "1:00 PM ET",
+      "selection": "Packers ML",
       "book": "Polymarket",
-      "odds": 300,
+      "odds": 163,
+      "units": 0.5,
+      "confidence": 3,
+      "estEv": 0.034,
+      "reasoning": "Eight-book no-vig consensus (+143 to +155 across DK/FD/BetMGM/Caesars/BetRivers/ESPN BET) puts Green Bay at 39.7% (ESPN FPI 38.9%). Polymarket US asks 38.0c (+163, 38.0% implied, $1.69M liquidity) for +3.4% net EV after ~1% fee as 87% of ML tickets, 92% of ML money, and 17 of 18 eligible Circa Survivor entries pile onto Chicago. VSiN's Steve Makinen notes Christmas Day favorites are 6-17 ATS (12-11 SU) since 2006 and Zach Cohen highlights Green Bay's #1 deep-passing attack vs Chicago's #31 deep defense, while 30F and 31 mph gusts at Soldier Field add dog-friendly variance."
+    },
+    {
+      "id": "digest-2026-12-25-3",
+      "tier": "top",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Buffalo Bills at Denver Broncos",
+      "when": "4:30 PM ET",
+      "selection": "Broncos ML",
+      "book": "Polymarket",
+      "odds": 163,
       "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.014,
-      "reasoning": "Six-book no-vig consensus (+265 to +290 across DK/FD/BetMGM/bet365/Caesars/Fanatics) prices Philadelphia at 25.6% (skipping ESPN FPI due to Tanner McKee starting with Joe Milton and Saquon Barkley on IR). Polymarket US asks 25.0c (+300, 1c spread, $458.7k liquidity) for +1.4% net EV after fees. VSiN Daily notes Houston is just 4-8 SU and 3-9 ATS as a favorite this season and ranks last in rushing EPA/play, while rain (78% precip, 30 mph gusts, total down from 42.5 to 35.5) adds turnover variance that favors a +300 home dog."
+      "confidence": 3,
+      "estEv": 0.03,
+      "reasoning": "Eight-book no-vig consensus (+145 to +150 across DK/FD/BetMGM/Caesars/BetRivers/ESPN BET) prices Denver at 39.5%, and ESPN FPI agrees at 40.2%. Polymarket US asks 38.0c (+163, 38.0% implied, $1.25M liquidity) for +3.0% net EV after ~1% fee as 86% of tickets and 90% of ML money flood Buffalo. Mild Mile High weather (51F, 5 mph wind) in a clash for the AFC No. 1 seed; note this disagrees with VSiN's Zach Cohen, who is skeptical of Bo Nix in this matchup."
+    },
+    {
+      "id": "digest-2026-12-25-4",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Oklahoma City Thunder at Minnesota Timberwolves",
+      "when": "8:00 PM ET",
+      "selection": "Thunder ML",
+      "book": "Polymarket",
+      "odds": 170,
+      "units": 0.25,
+      "confidence": 3,
+      "estEv": 0.04,
+      "reasoning": "Seven-book no-vig consensus (+165 to +175 across DK/FD/Caesars/BetRivers/ESPN BET) prices Oklahoma City at 38.9%. Polymarket US asks 37.0c (+170, 37.0% implied, $157.0k liquidity) for +4.0% net EV after ~1% fee after 73% of ML money pushed Minnesota from +4.5 open to -5.5 on OKC's injury report (Jalen Williams, Cason Wallace, Jaylin Williams, Ajay Mitchell out; Donte DiVincenzo, Terrence Shannon Jr., Bones Hyland out for MIN). Kept to 0.25u because ESPN BPI is lower at 36.5%."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 4,
-      "l": 5,
+      "w": 0,
+      "l": 2,
       "p": 0,
-      "units": -0.3890000000000001,
-      "usd": -3.89
+      "units": -0.5,
+      "usd": -5.0
     },
     "season": {
       "w": 89,
-      "l": 102,
+      "l": 104,
       "p": 0,
-      "units": 1.7360000000000035,
-      "usd": 17.36,
-      "hitRate": 0.466
+      "units": 1.2360000000000035,
+      "usd": 12.36,
+      "hitRate": 0.4611
     }
   },
   "passed": [
-    "Wyoming -1.5 (Polymarket 48c / +108, nominal +0.9% net EV) & Wyoming ML (51c, +0.2% EV): 16 Wyoming players are out (32% of rushing yards) vs just 3 for Tulane, Circa steamed from -3.5 to -1 with 71% of spread money on Tulane, and ESPN FPI favors Tulane 50.7%.",
-    "San Diego State +2.5 (Polymarket 45c / +122, +3.4% EV): skipped to avoid double-dipping with San Diego State ML (+150, +3.5% EV, deeper $156k liquidity and 6-book exact consensus).",
-    "Wyoming vs. Tulane Under 46.5 (totals model +3.4% EV at Bally Bet -108): skipped under Wisconsin Polymarket-only rule because Polymarket US does not list O/U 46.5 (only 45.5 and 47.5).",
-    "Texans -6.5 (53c, -3.0% EV), Eagles +6.5 (48c, -0.9% EV), Eagles +7.5 (56c, -1.9% EV), Over 34.5 (54c, -1.4% EV), Under 36.5 (54c, -3.8% EV): all negative EV on Polymarket US after fees.",
-    "No NBA, NHL, NCAAB, NCAAWB, MLB, or top-5 European soccer games scheduled on Christmas Eve (Dec 24)."
+    "76ers at Lakers (5:00 PM ET): Both Luka Doncic and Joel Embiid are out; Polymarket 76ers -1.5 at 48.0c (+108) is only +0.7% net EV and ESPN BPI favors LAL 51-49.",
+    "Nuggets at Warriors (10:30 PM ET): Golden State is missing Draymond Green, Jimmy Butler III, Moses Moody, and De'Anthony Melton (Denver missing DeMar DeRozan); Polymarket Warriors ML at 37.0c (+170) is just +0.2% net EV.",
+    "Heat ML (+203) in main model picks: +1.6% net EV vs 7-book consensus, but ESPN BPI disagrees sharply (73.8% Boston), so kept to the Celtics marquee slot only (0.25u).",
+    "Totals (all 8 games): No NFL or NBA game cleared the +3% EV bar without a conflicting signal (GB-CHI Over had a 31 mph wind-gust conflict)."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
   "marquee": [
     {
-      "id": "marquee-2026-12-24-1",
-      "sport": "NFL",
+      "id": "marquee-2026-12-25-1",
+      "sport": "NBA",
       "market": "Moneyline",
-      "matchup": "Houston Texans at Philadelphia Eagles (TNF)",
-      "when": "8:15 PM ET",
-      "network": "Prime Video",
-      "selection": "Eagles ML",
+      "matchup": "San Antonio Spurs at New York Knicks",
+      "when": "12:00 PM ET",
+      "network": "ABC/ESPN",
+      "selection": "Knicks ML",
       "line": "ML",
       "book": "Polymarket",
-      "odds": 300,
+      "odds": 186,
+      "units": 0.5,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 4,
+      "estEv": 0.042,
+      "reasoning": "Already a Top Pick above (0.5u). Noon Christmas tip at MSG with De'Aaron Fox and Keldon Johnson out for San Antonio; Polymarket US 35.0c (+186, $329.6k liq) beats the 36.8% 7-book fair price (+4.2% net EV) and 39.8% ESPN BPI.",
+      "teams": [
+        {
+          "name": "San Antonio Spurs",
+          "initials": "SAS",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "sa"
+          }
+        },
+        {
+          "name": "New York Knicks",
+          "initials": "NYK",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "ny"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-25-1"
+    },
+    {
+      "id": "marquee-2026-12-25-2",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Green Bay Packers at Chicago Bears",
+      "when": "1:00 PM ET",
+      "network": "Netflix",
+      "selection": "Packers ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 163,
+      "units": 0.5,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 3,
+      "estEv": 0.034,
+      "reasoning": "Already a Top Pick above (0.5u). NFC North rivalry at windy Soldier Field (30F, 31 mph gusts) with 92% of ML money and 17 Circa Survivor entries on Chicago; Polymarket US 38.0c (+163, $1.69M liq) delivers +3.4% net EV vs 8-book fair (39.7%).",
+      "teams": [
+        {
+          "name": "Green Bay Packers",
+          "initials": "GB",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "gb"
+          }
+        },
+        {
+          "name": "Chicago Bears",
+          "initials": "CHI",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "chi"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2026-12-25-2"
+    },
+    {
+      "id": "marquee-2026-12-25-3",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Miami Heat at Boston Celtics",
+      "when": "2:30 PM ET",
+      "network": "ABC/ESPN",
+      "selection": "Heat ML",
+      "line": "ML",
+      "book": "Polymarket",
+      "odds": 203,
       "units": 0.25,
       "watchOnly": false,
       "tier": "bet",
       "confidence": 2,
-      "estEv": 0.014,
-      "reasoning": "Already a Value Play above (0.25u). Christmas Eve TNF in rainy Philadelphia (30 mph gusts, total down from 42.5 to 35.5) with Tanner McKee starting and Saquon Barkley on IR; Houston is 4-8 SU as a favorite and Polymarket's 25c (+300) beats the 25.6% 6-book consensus.",
+      "estEv": 0.016,
+      "reasoning": "Bet against favorite team (Boston Celtics). Edge comes purely from Polymarket US's 33.0c (+203, 33.0% implied, $289.3k liq) price beating every major sportsbook (+180 to +191; 7-book no-vig fair 33.9%, +1.6% net EV) as 85% of ML tickets back Boston. Kept out of main model picks because ESPN BPI strongly favors Boston at 73.8%.",
       "teams": [
         {
-          "name": "Houston Texans",
-          "abbr": "HOU",
-          "initials": "HOU",
+          "name": "Miami Heat",
+          "initials": "MIA",
           "logo": {
             "provider": "espn",
-            "league": "nfl",
-            "id": "hou"
+            "league": "nba",
+            "id": "mia"
           }
         },
         {
-          "name": "Philadelphia Eagles",
-          "abbr": "PHI",
-          "initials": "PHI",
+          "name": "Boston Celtics",
+          "initials": "BOS",
           "logo": {
             "provider": "espn",
-            "league": "nfl",
-            "id": "phi"
+            "league": "nba",
+            "id": "bos"
           }
         }
-      ],
-      "alreadyPickRef": "Value play (Eagles ML, 0.25u)"
+      ]
     },
     {
-      "id": "marquee-2026-12-24-2",
-      "sport": "NCAAF",
+      "id": "marquee-2026-12-25-4",
+      "sport": "NFL",
       "market": "Moneyline",
-      "matchup": "San Diego State Aztecs vs. UNLV Rebels (Hawaii Bowl)",
-      "when": "7:00 PM ET",
-      "network": "ESPN",
-      "selection": "San Diego State ML",
+      "matchup": "Buffalo Bills at Denver Broncos",
+      "when": "4:30 PM ET",
+      "network": "Netflix",
+      "selection": "Broncos ML",
       "line": "ML",
       "book": "Polymarket",
-      "odds": 150,
+      "odds": 163,
       "units": 0.25,
       "watchOnly": false,
       "tier": "bet",
       "confidence": 3,
-      "estEv": 0.035,
-      "reasoning": "Already a Top Pick above (0.25u). Former conference rivals meet in Honolulu (79°F, 21 mph gusts) with UNLV QB Jackson Arnold expected to start; Polymarket US 40c (+150) clears the 41.8% 6-book fair price (+3.5% net EV) in a bowl series that has produced 4 straight close finishes.",
+      "estEv": 0.03,
+      "reasoning": "Already a Top Pick above (0.25u). AFC No. 1 seed showdown in Denver (51F, 5 mph wind) with 90% of ML money on Buffalo; Polymarket US 38.0c (+163, $1.25M liq) beats both 8-book fair (39.5%) and ESPN FPI (40.2%) for +3.0% net EV.",
       "teams": [
         {
-          "name": "San Diego State Aztecs",
-          "abbr": "SDSU",
-          "initials": "SDS",
+          "name": "Buffalo Bills",
+          "initials": "BUF",
           "logo": {
             "provider": "espn",
-            "league": "ncaa",
-            "id": "21"
+            "league": "nfl",
+            "id": "buf"
           }
         },
         {
-          "name": "UNLV Rebels",
-          "abbr": "UNLV",
-          "initials": "UNL",
+          "name": "Denver Broncos",
+          "initials": "DEN",
           "logo": {
             "provider": "espn",
-            "league": "ncaa",
-            "id": "2439"
+            "league": "nfl",
+            "id": "den"
           }
         }
       ],
-      "alreadyPickRef": "Top pick (San Diego State ML, 0.25u)"
+      "alreadyPickRef": "digest-2026-12-25-3"
     },
     {
-      "id": "marquee-2026-12-24-3",
-      "sport": "NCAAF",
-      "market": "Total",
-      "matchup": "Wyoming Cowboys vs. Tulane Green Wave (New Mexico Bowl)",
-      "when": "2:30 PM ET",
-      "network": "ESPN",
-      "selection": "Under 47.5",
-      "line": "47.5",
+      "id": "marquee-2026-12-25-5",
+      "sport": "NFL",
+      "market": "Spread",
+      "matchup": "Los Angeles Rams at Seattle Seahawks",
+      "when": "8:15 PM ET",
+      "network": "Fox",
+      "selection": "Seahawks -3.5",
+      "line": "-3.5",
       "book": "Polymarket",
-      "odds": -122,
+      "odds": -100,
       "units": 0.1,
       "watchOnly": false,
       "tier": "fun",
       "confidence": 2,
-      "estEv": -0.001,
-      "reasoning": "EV about -0.1% (fun bet, 0.1u). Polymarket US lacks the 46.5 total our model likes (blend 45.1), so Under 47.5 at 55.0c (-122, $81.5k liq) is the cleanest watch-along play: 30°F kickoff in Albuquerque with 12 mph gusts, Wyoming missing 16 players (32% of its rushing yards), and Tulane down 4-game starting QB Kadin Semonza.",
+      "estEv": -0.004,
+      "reasoning": "EV about -0.4% (fun bet, 0.1u). NFC West primetime finale at Lumen Field (45F, 20% precip, 10 mph gusts) with Davante Adams and Puka Nacua on IR for LA and Zach Charbonnet out for Seattle. Polymarket US asks 50.0c (-100, $465.7k liq) vs 50.3% 6-book fair, aligning with VSiN's Steve Makinen rating Seattle -4.7 (63.6% win).",
       "teams": [
         {
-          "name": "Wyoming Cowboys",
-          "abbr": "WYO",
-          "initials": "WYO",
+          "name": "Los Angeles Rams",
+          "initials": "LAR",
           "logo": {
             "provider": "espn",
-            "league": "ncaa",
-            "id": "2751"
+            "league": "nfl",
+            "id": "lar"
           }
         },
         {
-          "name": "Tulane Green Wave",
-          "abbr": "TULN",
-          "initials": "TUL",
+          "name": "Seattle Seahawks",
+          "initials": "SEA",
           "logo": {
             "provider": "espn",
-            "league": "ncaa",
-            "id": "2655"
+            "league": "nfl",
+            "id": "sea"
           }
         }
       ]
@@ -186,19 +286,19 @@
   ],
   "marqueeRecord": {
     "yesterday": {
-      "w": 3,
+      "w": 0,
       "l": 1,
       "p": 0,
-      "units": 0.216,
-      "usd": 2.16
+      "units": -0.1,
+      "usd": -1.0
     },
     "season": {
       "w": 21,
-      "l": 37,
+      "l": 38,
       "p": 0,
-      "units": -2.379,
-      "usd": -23.79,
-      "hitRate": 0.3621
+      "units": -2.479,
+      "usd": -24.79,
+      "hitRate": 0.3559
     }
   }
 }
