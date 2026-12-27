@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-27",
+  "fetchedAt": 1798376700000,
+  "stakeUnits": 1.5,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-27-1",
+      "tier": "top",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Oklahoma City Thunder at Houston Rockets",
+      "when": "3:30 PM ET",
+      "selection": "Thunder ML",
+      "book": "Fanatics",
+      "odds": 850,
+      "units": 0.25,
+      "confidence": 3,
+      "estEv": 0.12,
+      "reasoning": "Biggest price gap on the board. Fanatics and ESPN BET post Thunder ML +850 (10.5% implied) while DraftKings (+670), Caesars (+675), BetRivers (+700) and FanDuel (+730) sit much shorter; the 6-book no-vig median fair win probability is 11.8%, so +850 is about +12.0% EV. Oklahoma City is without Shai Gilgeous-Alexander (ankle), Hartenstein, Caruso and Jaylin Williams, and the spread has moved from Houston -7.5 at the open to -16.5, so this is a pure price-shopping longshot, not a claim that OKC is undervalued by the market. Sized at 0.25u because moneylines are our weakest bet type (15-33, -2.21u)."
+    },
+    {
+      "id": "digest-2026-12-27-2",
+      "tier": "top",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Washington Wizards at Cleveland Cavaliers",
+      "when": "6:00 PM ET",
+      "selection": "Wizards ML",
+      "book": "Fanatics",
+      "odds": 450,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.077,
+      "reasoning": "Same book disagreement as the Thunder price: Fanatics and ESPN BET hang Wizards ML +450 (18.2% implied), while BetRivers (+375), FanDuel (+385), DraftKings (+389) and Caesars (+390) are 60+ cents shorter. Against the 19.6% 6-book no-vig median, +450 is about +7.7% EV. Anthony Davis and Kyshawn George are questionable after sitting Saturday's win over Portland, and the spread is 11.5 at every major book, so the edge is the moneyline price only. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-27-3",
+      "tier": "top",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Arizona Cardinals at New Orleans Saints",
+      "when": "1:00 PM ET",
+      "selection": "Cardinals ML",
+      "book": "FanDuel",
+      "odds": 285,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.029,
+      "reasoning": "FanDuel's Cardinals ML +285 (26.0% implied) beats DraftKings +268, BetMGM/BetRivers +260, Caesars +245 and Fanatics/ESPN BET +225. The 7-book no-vig median fair probability is 26.7%, so +285 is about +2.9% EV. Both teams are 4-10 and starting backups (Spencer Rattler for New Orleans with Tyler Shough out; Carson Beck in his second start for Arizona), indoors in the Superdome. Dave Tuley's VSiN take is Cardinals +6.5, which agrees on Arizona keeping it close. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-27-4",
+      "tier": "value",
+      "sport": "NFL",
+      "market": "Total",
+      "matchup": "Arizona Cardinals at New Orleans Saints",
+      "when": "1:00 PM ET",
+      "selection": "Over 44.5",
+      "book": "DraftKings",
+      "odds": -108,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.052,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 44.5, model 49.5, blend 46.0; fair 54.6%, EV +5.2%. Every book posts 44.5 (best price DK -108). Same game as the Cardinals ML value play, so the two are correlated."
+    },
+    {
+      "id": "digest-2026-12-27-5",
+      "tier": "value",
+      "sport": "NFL",
+      "market": "Total",
+      "matchup": "Carolina Panthers at Pittsburgh Steelers",
+      "when": "1:00 PM ET",
+      "selection": "Over 43",
+      "book": "Caesars",
+      "odds": -107,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.035,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 42.5, model 47.0, blend 44.1; fair 53.5%, EV +3.5%. Over 43 is off the 42.5 consensus but confirmed at BetMGM (Over 43 -108). Pittsburgh starts Will Howard at QB; Makinen's VSiN best bet is the Under 42.5, so this disagrees with VSiN."
+    },
+    {
+      "id": "digest-2026-12-27-6",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Ottawa Senators at New York Islanders",
+      "when": "7:00 PM ET",
+      "selection": "Under 6",
+      "book": "BetMGM",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.064,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 5.5, model 5.7, blend 5.8; fair 56.4%, EV +6.4%. Under 6 is off the 5.5 consensus but confirmed at Caesars (Under 6 -120). Confirm the 6 is still posted at BetMGM before betting."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "units": 1.2069999999999999,
+      "usd": 12.07
+    },
+    "season": {
+      "w": 93,
+      "l": 110,
+      "p": 0,
+      "units": 1.6180000000000034,
+      "usd": 16.18,
+      "hitRate": 0.4581
+    }
+  },
+  "passed": [
+    "McDaniel at George Mason (NCAAB exhibition, 4:00 PM ET): Polymarket-only Virginia school; Polymarket market too thin to price (bid 11c / ask 85c). Skipped.",
+    "Dallas Stars ML at Montreal (7:00 PM ET): BetMGM -102 is only about +0.5% EV and is not one of the user's books; best at FanDuel/Caesars is -108/-115. Skipped.",
+    "Buccaneers -3.5 at Falcons: ESPN BET/Fanatics +107 vs -102 to -106 elsewhere, about -0.1% EV. Skipped.",
+    "No +EV sides found in the other NFL, NBA, NHL games at best prices (all between about -1% and -5% vs no-vig consensus).",
+    "Premier League 3-way markets (Chelsea-Coventry, Forest-Man United, Arsenal-Palace): no outcome is +EV at best price.",
+    "Women's college basketball: LSU vs Alcorn State and Ole Miss vs Mississippi Valley State (SECN+) are not ranked-vs-ranked national TV games; excluded. No Notre Dame games today.",
+    "No college football games today; college basketball is exhibitions only."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-27-1",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "San Francisco 49ers at Kansas City Chiefs",
+      "when": "4:25 PM ET",
+      "network": "CBS",
+      "selection": "49ers ML",
+      "line": "ML",
+      "book": "DraftKings",
+      "odds": -152,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.026,
+      "reasoning": "EV about -2.6% (fun bet, 0.1u). Least-bad price in the marquee game: 49ers ML -152 at DraftKings vs 58.8% 7-book no-vig fair. The 49ers (13-1) have covered seven straight, but VSiN's Matt Youmans and Steve Makinen both back Chiefs +3, and VSiN notes Brock Purdy is expected to be without Mike Evans and Deebo Samuel (ESPN lists Samuel out). Circa had 89% of money on the Chiefs; DraftKings had 89% on the 49ers.",
+      "teams": [
+        {
+          "name": "San Francisco 49ers",
+          "initials": "SF",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "sf"
+          }
+        },
+        {
+          "name": "Kansas City Chiefs",
+          "initials": "KC",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "kc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-27-2",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Jacksonville Jaguars at Dallas Cowboys",
+      "when": "8:20 PM ET",
+      "network": "NBC",
+      "selection": "Jaguars ML",
+      "line": "ML",
+      "book": "DraftKings",
+      "odds": -180,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.024,
+      "reasoning": "EV about -2.4% (fun bet, 0.1u). Sunday Night Football, indoors at AT&T Stadium. Jaguars ML -180 at DraftKings vs 62.7% no-vig fair is the least-bad option. VSiN's Zach Cohen lays the points with Jacksonville (-3.5) with Trevor Lawrence expected back, noting Dallas is last in EPA per play allowed.",
+      "teams": [
+        {
+          "name": "Jacksonville Jaguars",
+          "initials": "JAX",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "jax"
+          }
+        },
+        {
+          "name": "Dallas Cowboys",
+          "initials": "DAL",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "dal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-27-3",
+      "sport": "SOCCER",
+      "market": "Moneyline",
+      "matchup": "Arsenal at Crystal Palace",
+      "when": "2:00 PM ET",
+      "network": "NBC",
+      "selection": "Draw",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": 400,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.026,
+      "reasoning": "EV about -2.6% (fun bet, 0.1u). Top Premier League game on NBC. Draw at FanDuel +400 (BetRivers also +400) vs 19.5% 3-way no-vig fair is the least-bad of the three outcomes; Arsenal -250 is about -4.0% and Palace +700 about -4.5%.",
+      "teams": [
+        {
+          "name": "Arsenal",
+          "initials": "ARS",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "359"
+          }
+        },
+        {
+          "name": "Crystal Palace",
+          "initials": "CRY",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "384"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-27-4",
+      "sport": "NHL",
+      "market": "Spread",
+      "matchup": "Boston Bruins at New Jersey Devils",
+      "when": "7:00 PM ET",
+      "network": "ESPN+ / NESN / MSGSN",
+      "selection": "Devils -1.5",
+      "line": "-1.5",
+      "book": "DraftKings",
+      "odds": 124,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.019,
+      "reasoning": "EV about -1.9% (fun bet, 0.1u). Favorite-team game. Bet AGAINST a favorite team: Devils -1.5 at DraftKings +124 vs 43.8% no-vig fair. The edge is price only, and it is still negative. Boston's Jeremy Swayman (illness) won't travel, and defensemen Borgen, Hampus Lindholm and Zadorov are on IR. Backing Boston instead: Bruins ML +175 at BetRivers is about -2.3%.",
+      "teams": [
+        {
+          "name": "Boston Bruins",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "bos"
+          }
+        },
+        {
+          "name": "New Jersey Devils",
+          "initials": "NJ",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "nj"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-27-5",
+      "sport": "NBA",
+      "market": "Total",
+      "matchup": "Memphis Grizzlies at Los Angeles Lakers",
+      "when": "9:00 PM ET",
+      "network": "NBA TV",
+      "selection": "Under 220.5",
+      "line": "220.5",
+      "book": "FanDuel",
+      "odds": -105,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.024,
+      "reasoning": "EV about -2.4% (fun bet, 0.1u). National NBA TV game. Under 220.5 at FanDuel -105 vs 50.0% no-vig fair at that number is the least-bad option; most books are at 221.5.",
+      "teams": [
+        {
+          "name": "Memphis Grizzlies",
+          "initials": "MEM",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "mem"
+          }
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "initials": "LAL",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "lal"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "units": 0.057,
+      "usd": 0.57
+    },
+    "season": {
+      "w": 23,
+      "l": 42,
+      "p": 0,
+      "units": -2.572,
+      "usd": -25.72,
+      "hitRate": 0.3538
+    }
+  }
+}
