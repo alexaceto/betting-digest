@@ -1,419 +1,429 @@
 {
-  "date": "2026-12-28",
-  "fetchedAt": 1798463400000,
-  "stakeUnits": 2.25,
+  "date": "2026-12-29",
+  "fetchedAt": 1798549200000,
+  "stakeUnits": 3.0,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-28-1",
+      "id": "digest-2026-12-29-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Cornell Big Red at Washington Huskies",
+      "matchup": "Virginia Cavaliers at Clemson Tigers",
+      "when": "12:00 PM ET",
+      "selection": "Clemson Tigers ML (Polymarket only)",
+      "book": "Polymarket",
+      "odds": 525,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.082,
+      "reasoning": "Polymarket only (Virginia school game). Clemson to win is offered at 16c ask (+525, 16% implied), with about 1,428 shares at that price and a 15c bid; the 8-book no-vig median fair probability is 18.0%, giving about +8.2% EV after the taker fee. No. 7 Virginia (12-1) is the clear favorite over Clemson (7-7), but Clemson's sportsbook moneyline shortened from +510 at the open to mostly +420 to +480, while Polymarket still offers the longer price; this is a price play and remains 0.25u after Monday's underdog losses."
+    },
+    {
+      "id": "digest-2026-12-29-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "San Diego State Aztecs at UCLA Bruins",
       "when": "10:00 PM ET",
-      "selection": "Cornell Big Red ML",
+      "selection": "San Diego State Aztecs ML",
       "book": "BetRivers",
-      "odds": 975,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.199,
-      "reasoning": "Biggest price gap on the board. BetRivers posts Cornell ML +975 (9.3% implied) while DraftKings (+830), BetMGM (+775), FanDuel (+760) and Caesars/ESPN BET/Fanatics (+700) are far shorter; the 7-book no-vig median fair win probability is 11.2%, so +975 is about +19.9% EV. This is a price-shopping longshot, not a claim that Cornell is undervalued: VSiN's Adam Burke actually likes Washington -14.5, citing Cornell's poor schedule and turnover issues. Moneylines are our weakest bet type (16-35, -0.59u), so 0.25u."
-    },
-    {
-      "id": "digest-2026-12-28-2",
-      "tier": "top",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Campbell Fighting Camels at Mississippi State Bulldogs",
-      "when": "7:30 PM ET",
-      "selection": "Campbell Fighting Camels ML",
-      "book": "DraftKings",
-      "odds": 1400,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.091,
-      "reasoning": "DraftKings hangs Campbell ML +1400 (6.7% implied) while FanDuel is +1280, Caesars +1250 and BetMGM/BetRivers/ESPN BET/Fanatics +1150 to +1200. Against the 7.3% 7-book no-vig median, +1400 is about +9.1% EV. The spread is 18.5 at every book, so the edge is purely the moneyline price on a longshot. 0.25u given the weak season moneyline record (16-35)."
-    },
-    {
-      "id": "digest-2026-12-28-3",
-      "tier": "top",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Washington State Cougars at LSU Tigers",
-      "when": "8:00 PM ET",
-      "selection": "Washington State Cougars ML",
-      "book": "DraftKings",
-      "odds": 1740,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.044,
-      "reasoning": "DraftKings posts Washington State ML +1740 (5.4% implied); FanDuel and BetRivers are +1600, Caesars +1550 and BetMGM +1450. The 5-book no-vig median fair probability is 5.7%, making +1740 about +4.4% EV. No. 4 LSU is 12-0 and a 20.5-point favorite, so this is a small-stake price play on the outright upset only. 0.25u."
-    },
-    {
-      "id": "digest-2026-12-28-4",
-      "tier": "top",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "West Florida Argonauts at Tarleton State Texans",
-      "when": "8:00 PM ET",
-      "selection": "West Florida Argonauts ML",
-      "book": "Fanatics",
-      "odds": 270,
+      "odds": 400,
       "units": 0.25,
       "confidence": 2,
       "estEv": 0.041,
-      "reasoning": "Fanatics and ESPN BET post West Florida ML +270 (27.0% implied), while FanDuel, BetMGM, BetRivers and Caesars are all +240. Against the 28.1% 6-book no-vig median, +270 is about +4.1% EV. Tarleton is -7.5 on the spread, and the moneyline has shortened from +330 at the open, so the edge is the outlier price at Fanatics. 0.25u."
+      "reasoning": "BetRivers and Bally Bet post San Diego State ML +400 (20.0% implied), compared with bet365 +365, DraftKings +361 and FanDuel +350; the 8-book no-vig median is 20.8%, so +400 is about +4.1% EV. San Diego State (10-2) has won its last four games, including a neutral-site win over BYU, but No. 10 UCLA (12-1) is still a 9.5-point favorite. SDSU has 26% of spread tickets and 61% of spread money on Action Network; VSiN's Adam Burke instead plays the Under 148.5. This remains an upset bet, so 0.25u."
     },
     {
-      "id": "digest-2026-12-28-5",
-      "tier": "value",
-      "sport": "NBA",
-      "market": "Moneyline",
-      "matchup": "Cleveland Cavaliers at Boston Celtics",
-      "when": "8:00 PM ET",
-      "selection": "Cavaliers ML",
-      "book": "Fanatics",
-      "odds": 350,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.028,
-      "reasoning": "BET AGAINST A FAVORITE TEAM (Boston Celtics). Fanatics and ESPN BET post Cavaliers ML +350 (22.2% implied) vs DraftKings +319, BetRivers/Caesars +320 and FanDuel +310; the 6-book no-vig median fair is 22.9%, so +350 is about +2.8% EV. The edge comes entirely from that outlier moneyline price, not from a view that Cleveland is undervalued: Boston (23-8) is -10.5 and has a clean injury report, while Cleveland is without Jaylon Tyson and Nae'Qwan Tomlin. 0.25u."
-    },
-    {
-      "id": "digest-2026-12-28-6",
-      "tier": "value",
-      "sport": "NFL",
-      "market": "Moneyline",
-      "matchup": "New York Giants at Detroit Lions",
-      "when": "8:15 PM ET",
-      "selection": "Giants ML",
-      "book": "FanDuel",
-      "odds": 270,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.021,
-      "reasoning": "Monday Night Football. FanDuel has Giants ML +270 (27.0% implied), with DraftKings +265 and BetRivers +260 close behind and BetMGM +250; the 7-book no-vig median fair is 27.6%, so +270 is about +2.1% EV. Detroit is missing Penei Sewell (IR) and Giovanni Manu, and Amon-Ra St. Brown is questionable (broken rib); VSiN's Steve Makinen, Zach Cohen (+6) and Dave Tuley (+6) all side with the Giants against the spread, and the line moved from Detroit -4.5 at the open to -6.5. 0.25u."
-    },
-    {
-      "id": "digest-2026-12-28-7",
-      "tier": "value",
+      "id": "digest-2026-12-29-3",
+      "tier": "top",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Charleston Southern Buccaneers at Old Dominion Monarchs",
-      "when": "5:00 PM ET",
-      "selection": "Charleston Southern Buccaneers ML (Polymarket only)",
-      "book": "Polymarket",
-      "odds": 669,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.01,
-      "reasoning": "Polymarket only (Old Dominion is a Virginia school). Charleston Southern to win is offered at 13c ask (+669, 13% implied; bid 11c, about $24.7k liquidity, 710 shares at the ask). The 7-book no-vig median fair probability is 13.7%, so after Polymarket's sports taker fee (0.05 x (1 - price) of stake, about 4.4% here) EV is about +1.0%. Sportsbook reference only: ESPN BET/Fanatics +650, DK +610. Thin edge; 0.25u."
-    },
-    {
-      "id": "digest-2026-12-28-8",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Total",
-      "matchup": "Charleston Southern Buccaneers at Old Dominion Monarchs",
-      "when": "5:00 PM ET",
-      "selection": "Under 144.5 (Polymarket only)",
-      "book": "Polymarket",
-      "odds": -100,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.041,
-      "reasoning": "Promoted totals pick from run_totals.py, Polymarket only (Old Dominion is a Virginia school). Market 144.5, model 139.8, blend 143.1; model fair 53.3%. Polymarket Under 144.5 ask is 50c (-100, 50% implied), but only 20 shares sit at 50c (then 51c), so use a limit order; liquidity about $10.6k. Net EV about +4.1% after the taker fee (+2.0% if filled at 51c). Sportsbook reference only: DK Under 144.5 -107. 88% of spread tickets are on the Over."
-    },
-    {
-      "id": "digest-2026-12-28-9",
-      "tier": "value",
-      "sport": "NHL",
-      "market": "Total",
-      "matchup": "Tampa Bay Lightning at Carolina Hurricanes",
-      "when": "7:00 PM ET",
-      "selection": "Over 5.5",
-      "book": "ESPN BET",
-      "odds": -139,
+      "matchup": "Yale Bulldogs at San Francisco Dons",
+      "when": "10:00 PM ET",
+      "selection": "Yale Bulldogs ML",
+      "book": "BetRivers",
+      "odds": 230,
       "units": 0.25,
       "confidence": 2,
       "estEv": 0.038,
-      "reasoning": "Promoted totals pick from run_totals.py. Market 6.5, model 6.0, blend 6.3; model fair 60.4% at 5.5, EV +3.8% at -139. The script listed BetRivers -139, but BetRivers now posts 6.5; Over 5.5 -139 is still posted at ESPN BET and Fanatics, so the off-consensus number is confirmed at two books. Confirm the 5.5 is still posted before betting. 77% of tickets and 72% of money are on the Over 6.5."
+      "reasoning": "BetRivers and Bally Bet have Yale ML +230 (30.3% implied); Fanatics is +210, Caesars and bet365 +205, and BetMGM +200. Against the 31.5% 8-book no-vig median, +230 is about +3.8% EV. Yale (8-6) won its last game, 100-50 on Dec 19, while San Francisco (9-6) lost its last two, to George Washington in overtime and 77-48 at home to Tulsa. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-4",
+      "tier": "value",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "East Carolina Pirates at South Carolina Gamecocks",
+      "when": "2:00 PM ET",
+      "selection": "East Carolina Pirates ML",
+      "book": "BetMGM",
+      "odds": 475,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.022,
+      "reasoning": "Birmingham Bowl. BetMGM posts East Carolina ML +475 (17.4% implied), ahead of FanDuel and bet365 +450 and several books at +400; the 8-book no-vig median is 17.8%, about +2.2% EV. South Carolina lost its final three regular-season games, but the market has still moved from South Carolina -12.5 at the open to -14, and VSiN's Steve Makinen backs South Carolina, so this edge is only the BetMGM price. ESPN weather: 51°F, gusts 15 mph, no precipitation forecast; 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-5",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Maine Black Bears at Brown Bears",
+      "when": "6:00 PM ET",
+      "selection": "Maine Black Bears +9.5",
+      "book": "FanDuel",
+      "odds": -102,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.009,
+      "reasoning": "FanDuel has Maine +9.5 at -102 (50.5% implied), better than Caesars and bet365 -110, BetMGM -115 and DraftKings -119. The 7-book no-vig median at +9.5 is 51.0%, about +0.9% EV. The spread opened at Maine +10.5 and moved toward Maine (5-10), and both teams last played at least a week ago; thin edge, 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-6",
+      "tier": "value",
+      "sport": "SOCCER",
+      "market": "Spread",
+      "matchup": "Manchester City at Everton",
+      "when": "3:15 PM ET",
+      "selection": "Manchester City -1.5",
+      "book": "FanDuel",
+      "odds": 164,
+      "units": 0.25,
+      "confidence": 1,
+      "estEv": 0.008,
+      "reasoning": "FanDuel posts Manchester City -1.5 at +164, while BetRivers and Bally Bet are +143; the 3-book no-vig median is 38.2%, about +0.8% EV. Manchester City won 2-1 at Newcastle on Dec 26, and Everton lost 2-0 at home to Sunderland the same day. Very thin edge with only three books quoting this handicap, so 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-7",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Houston Christian Huskies at Oklahoma State Cowboys",
+      "when": "2:00 PM ET",
+      "selection": "Over 156.5",
+      "book": "Bally Bet",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.088,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 157.5, model 164.4, blend 159.5; fair probability 57.0%, EV +8.8% at Bally Bet -110. Half a point below the 157.5 consensus; confirmed at BetRivers (Over 156.5, -112). Confirm the line is still posted. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-8",
+      "tier": "value",
+      "sport": "NCAAF",
+      "market": "Total",
+      "matchup": "Oklahoma State Cowboys at Clemson Tigers",
+      "when": "5:30 PM ET",
+      "selection": "Over 49.5",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.083,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 49.5, model 57.7, blend 52.1; fair probability 56.8%, EV +8.3% at Caesars -110. On the 49.5 consensus. Orlando forecast: 59°F, gusts 17 mph, no precipitation. Confirm the line is still posted. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-9",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Yale Bulldogs at San Francisco Dons",
+      "when": "10:00 PM ET",
+      "selection": "Under 134.5",
+      "book": "FanDuel",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.074,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 134.5, model 126.4, blend 131.8; fair probability 56.2%, EV +7.4% at FanDuel -110. On the 134.5 consensus. Confirm the line is still posted. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-10",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "LSU New Orleans Privateers at Kansas Jayhawks",
+      "when": "8:00 PM ET",
+      "selection": "Over 157.5",
+      "book": "Bally Bet",
+      "odds": -109,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.064,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 157.5, model 165.3, blend 159.8; fair probability 55.5%, EV +6.4% at Bally Bet -109. On the 157.5 consensus. Confirm the line is still posted. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-11",
+      "tier": "value",
+      "sport": "NHL",
+      "market": "Total",
+      "matchup": "Columbus Blue Jackets at Montreal Canadiens",
+      "when": "7:00 PM ET",
+      "selection": "Under 6",
+      "book": "BetMGM",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.051,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 5.5, model 6, blend 5.9; fair probability 55.6%, EV +5.1% at BetMGM -110. Off the 5.5 consensus but confirmed at Caesars (Under 6, -122). Confirm the line is still posted. 0.25u."
+    },
+    {
+      "id": "digest-2026-12-29-12",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Texas Rio Grande Valley Vaqueros at Arkansas Razorbacks",
+      "when": "8:00 PM ET",
+      "selection": "Under 144.5",
+      "book": "Bally Bet",
+      "odds": -108,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.05,
+      "reasoning": "Promoted totals pick from run_totals.py. Market 144.5, model 138.4, blend 142.6; fair probability 54.5%, EV +5.0% at Bally Bet -108. On the 144.5 consensus. Confirm the line is still posted. 0.25u."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 3,
-      "l": 3,
+      "w": 1,
+      "l": 8,
       "p": 0,
-      "units": 1.8330000000000002,
-      "usd": 18.33
+      "units": -1.82,
+      "usd": -18.2
     },
     "season": {
-      "w": 96,
-      "l": 113,
+      "w": 97,
+      "l": 121,
       "p": 0,
-      "units": 3.451000000000003,
-      "usd": 34.51,
-      "hitRate": 0.4593
+      "units": 1.6310000000000031,
+      "usd": 16.31,
+      "hitRate": 0.445
     }
   },
   "passed": [
-    "Timberwolves-Nuggets Under 232.5 (DraftKings -114, model EV +5.1%): off the 230.5 consensus and only DraftKings posts 232.5, so it fails the second-book confirmation rule for promoted totals.",
-    "Warriors ML +325 (Fanatics/ESPN BET) at Phoenix: about +0.3% EV vs 23.9% fair; Golden State is without Stephen Curry, Moses Moody and De'Anthony Melton, with Draymond Green and Al Horford resting. Too thin.",
-    "Gardner-Webb ML +3500 (FanDuel) at Kentucky and UL Monroe ML +3500 (FanDuel) at Oklahoma: about +3.9% EV on paper, but only two or three books post a moneyline and fair is about 2.9%. Passed on lottery-ticket prices with thin markets.",
-    "Stetson ML +760 (FanDuel) at Central Arkansas: about +0.2% EV. Passed.",
-    "Lynchburg at Longwood and Notre Dame (MD) at James Madison: Virginia schools, Polymarket-only; no usable market or no value.",
-    "Army vs Virginia Tech sides and spreads on Polymarket: all between about -3% and -4% EV after fees; the Under 43.5 (about -0.1%) is the marquee fun bet.",
-    "No +EV sides found in the other NBA, NHL and bowl markets at best prices (mostly -1% to -5% vs no-vig consensus).",
-    "Women's college basketball: No. 7 Notre Dame women at Pittsburgh (7:00 PM ET, ACCNX) has no sportsbook line, and Polymarket prices Notre Dame at 97c ask vs ESPN BPI 95.8%, negative EV, so the game is left out. Duke women vs Syracuse (ACC Network) is not ranked-vs-ranked. No other women's games qualify.",
-    "No top-league soccer today."
+    "Extreme college basketball underdog moneylines longer than +600, such as Pennsylvania ML +2800 at Michigan State: all seven model moneylines lost Monday, and proportional de-vigging can overstate longshot edges.",
+    "South Carolina State at South Carolina: BetMGM's moneyline prices appear to be on the wrong sides (South Carolina +2800 vs -10000 or shorter elsewhere), so the apparent edge was ignored.",
+    "Sacramento Kings ML: shortened from FanDuel +300 to +290 during the morning pull and is now about -0.1% EV. Sacramento is 4-26.",
+    "Totals skipped for lack of second-book confirmation: Iona-Merrimack Under 128 (Caesars only), Nashville-Tampa Bay Under 6.5 (DraftKings only), Philadelphia-Seattle Over 6 (BetMGM only). Pacific-Utah State Under 153.5 was eligible but over the 1.5u cap.",
+    "Radford at Maryland and Norfolk State at Tennessee: Polymarket only; no comparable market had positive EV after fees.",
+    "Bradley ML +200 (BetRivers, +0.8% EV) and several +EV NHL puck lines under +2% EV: passed to keep the card smaller.",
+    "Player props: the available prop list did not provide enough two-sided multi-book prices to verify an edge. No parlay published because no actual parlay price was verified.",
+    "Women's college basketball: No. 8 Iowa at No. 19 Illinois (NBCSN) and No. 16 Washington at No. 25 Nebraska (B1G+) are ranked matchups but not on the listed national TV networks. None of the favorite teams plays today.",
+    "Miami Heat at Dallas Mavericks (NBC): best price Dallas ML +102 at FanDuel, about -2.6% EV; not included in the five marquee games."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
   "marquee": [
     {
-      "id": "marquee-2026-12-28-1",
-      "sport": "NFL",
-      "market": "Moneyline",
-      "matchup": "New York Giants at Detroit Lions",
-      "when": "8:15 PM ET",
-      "network": "ESPN/ABC",
-      "selection": "Giants ML",
-      "line": "ML",
+      "id": "marquee-2026-12-29-1",
+      "sport": "NCAAF",
+      "market": "Spread",
+      "matchup": "Houston Cougars at Oregon Ducks (Alamo Bowl)",
+      "when": "9:00 PM ET",
+      "network": "ESPN",
+      "selection": "Houston Cougars +3.5",
+      "line": "+3.5",
       "book": "FanDuel",
-      "odds": 270,
-      "units": 0.25,
+      "odds": -100,
+      "units": 0.1,
       "watchOnly": false,
-      "tier": "bet",
+      "tier": "fun",
       "confidence": 2,
-      "estEv": 0.021,
-      "reasoning": "Also a value play today. Monday Night Football at Ford Field (indoors). Giants ML +270 at FanDuel vs 27.6% 7-book no-vig fair, about +2.1% EV. Detroit is without Penei Sewell (IR) and Giovanni Manu, Amon-Ra St. Brown is questionable (broken rib); Giants are without CBs Deonte Banks and Paulson Adebo, G Jon Runyan and WR Darnell Mooney. VSiN's Makinen, Cohen and Tuley all back the Giants +5.5/+6.",
+      "estEv": -0.015,
+      "reasoning": "No. 18 Houston vs No. 17 Oregon indoors at the Alamodome. Houston +3.5 is -100 at FanDuel (49.2% fair across 4 books, -1.5% EV); Oregon opened -4.5, Circa splits in VSiN show Houston with 17% of spread bets and 46% of the money, and Covers picks Houston +3.5, while VSiN's Makinen and CBS SportsLine favor Oregon.",
       "teams": [
         {
-          "name": "New York Giants",
-          "initials": "NYG",
+          "name": "Houston Cougars",
+          "initials": "HOU",
           "logo": {
             "provider": "espn",
-            "league": "nfl",
-            "id": "nyg"
+            "league": "ncaa",
+            "id": "248"
           }
         },
         {
-          "name": "Detroit Lions",
-          "initials": "DET",
+          "name": "Oregon Ducks",
+          "initials": "ORE",
           "logo": {
             "provider": "espn",
-            "league": "nfl",
-            "id": "det"
+            "league": "ncaa",
+            "id": "2483"
           }
         }
-      ],
-      "alreadyPickRef": "digest-2026-12-28-6"
+      ]
     },
     {
-      "id": "marquee-2026-12-28-2",
-      "sport": "NBA",
+      "id": "marquee-2026-12-29-2",
+      "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Cleveland Cavaliers at Boston Celtics",
-      "when": "8:00 PM ET",
-      "network": "NBC",
-      "selection": "Cavaliers ML",
+      "matchup": "San Diego State Aztecs at UCLA Bruins",
+      "when": "10:00 PM ET",
+      "network": "FS1",
+      "selection": "San Diego State Aztecs ML",
       "line": "ML",
-      "book": "Fanatics",
-      "odds": 350,
+      "book": "BetRivers",
+      "odds": 400,
       "units": 0.25,
       "watchOnly": false,
       "tier": "bet",
       "confidence": 2,
-      "estEv": 0.028,
-      "reasoning": "Also a value play today. Favorite-team game (Boston Celtics). BET AGAINST A FAVORITE TEAM: Cavaliers ML +350 at Fanatics (also ESPN BET) vs 22.9% no-vig fair, about +2.8% EV; the edge is the outlier moneyline price. Backing Boston instead: Celtics ML -390 at FanDuel is about -3.1% EV. Boston's injury report is clean; Cleveland is without Jaylon Tyson and Nae'Qwan Tomlin.",
+      "estEv": 0.041,
+      "reasoning": "Also a top pick today. San Diego State (10-2) visits No. 10 UCLA (12-1); SDSU ML +400 at BetRivers or Bally Bet vs 20.8% 8-book no-vig fair is about +4.1% EV. SDSU has 61% of the spread money on 26% of tickets; VSiN's Adam Burke plays Under 148.5 instead.",
       "teams": [
         {
-          "name": "Cleveland Cavaliers",
-          "initials": "CLE",
+          "name": "San Diego State Aztecs",
+          "initials": "SDSU",
           "logo": {
             "provider": "espn",
-            "league": "nba",
-            "id": "cle"
+            "league": "ncaa",
+            "id": "21"
           }
         },
         {
-          "name": "Boston Celtics",
-          "initials": "BOS",
+          "name": "UCLA Bruins",
+          "initials": "UCLA",
           "logo": {
             "provider": "espn",
-            "league": "nba",
-            "id": "bos"
+            "league": "ncaa",
+            "id": "26"
           }
         }
       ],
-      "alreadyPickRef": "digest-2026-12-28-5"
+      "alreadyPickRef": "digest-2026-12-29-2"
     },
     {
-      "id": "marquee-2026-12-28-3",
+      "id": "marquee-2026-12-29-3",
       "sport": "NCAAF",
       "market": "Total",
-      "matchup": "Army Black Knights vs. Virginia Tech Hokies (Military Bowl)",
-      "when": "2:00 PM ET",
+      "matchup": "Oklahoma State Cowboys at Clemson Tigers (Pop-Tarts Bowl)",
+      "when": "5:30 PM ET",
       "network": "ESPN",
-      "selection": "Under 43.5 (Polymarket only)",
-      "line": "43.5",
-      "book": "Polymarket",
-      "odds": 108,
-      "units": 0.1,
+      "selection": "Over 49.5",
+      "line": "49.5",
+      "book": "Caesars",
+      "odds": -110,
+      "units": 0.25,
       "watchOnly": false,
-      "tier": "fun",
+      "tier": "bet",
       "confidence": 2,
-      "estEv": -0.001,
-      "reasoning": "Polymarket only (Virginia Tech is a Virginia school). Least-bad option: Under 43.5 at 48c ask (+108, 48% implied) vs 49.2% no-vig fair at 43.5, about -0.1% EV after the taker fee (fun bet, 0.1u). ESPN forecasts rain, 46F, gusts to 30 mph and 68% precipitation in Annapolis, which leans under. The line flipped from Virginia Tech -2.5 at the open to Army -3.5; VSiN's Zach Cohen calls Army ML his favorite play of bowl season. Army ML 63c is about -3.1% EV after fees.",
+      "estEv": 0.083,
+      "reasoning": "Also a promoted totals pick today. The totals model projects Over 49.5 at 56.8% (model 57.7, market 49.5), about +8.3% EV at Caesars -110, whereas the sportsbook-only no-vig consensus makes this price slightly negative. Oklahoma State is without QB Drew Mestemaker per VSiN, and the line flipped from Oklahoma State -1.5 at the open to Clemson -3; confirm the 49.5 total is still posted.",
       "teams": [
         {
-          "name": "Army Black Knights",
-          "initials": "ARMY",
+          "name": "Oklahoma State Cowboys",
+          "initials": "OKST",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "349"
+            "id": "197"
           }
         },
         {
-          "name": "Virginia Tech Hokies",
-          "initials": "VT",
+          "name": "Clemson Tigers",
+          "initials": "CLEM",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "259"
+            "id": "228"
           }
         }
-      ]
+      ],
+      "alreadyPickRef": "digest-2026-12-29-8"
     },
     {
-      "id": "marquee-2026-12-28-4",
-      "sport": "NCAAF",
-      "market": "Moneyline",
-      "matchup": "Duke Blue Devils vs. Arizona Wildcats (Holiday Bowl)",
-      "when": "5:00 PM ET",
-      "network": "CW",
-      "selection": "Duke ML",
-      "line": "ML",
-      "book": "FanDuel",
-      "odds": 300,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.014,
-      "reasoning": "EV about -1.4% (fun bet, 0.1u). Least-bad price: Duke ML +300 at FanDuel (also BetMGM) vs 24.7% no-vig fair. Arizona moved from -6.5 at the open to -10/-10.5, with 91% of spread money on the Wildcats. VSiN's Zach Cohen backs Arizona -5.5. Weather in San Diego: partly sunny, 73F. Duke RB Nate Sheppard plans to play despite transfer-portal interest.",
-      "teams": [
-        {
-          "name": "Duke Blue Devils",
-          "initials": "DUKE",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "150"
-          }
-        },
-        {
-          "name": "Arizona Wildcats",
-          "initials": "ARIZ",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "12"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-28-5",
+      "id": "marquee-2026-12-29-4",
       "sport": "NBA",
-      "market": "Moneyline",
-      "matchup": "Minnesota Timberwolves at Denver Nuggets",
+      "market": "Spread",
+      "matchup": "Houston Rockets at Los Angeles Lakers",
       "when": "10:30 PM ET",
-      "network": "NBC",
-      "selection": "Timberwolves ML",
-      "line": "ML",
-      "book": "DraftKings",
-      "odds": 184,
+      "network": "NBC/Spectrum Sports Net/Spectrum Sports Net +",
+      "selection": "Los Angeles Lakers +2.5",
+      "line": "+2.5",
+      "book": "bet365",
+      "odds": -102,
       "units": 0.1,
       "watchOnly": false,
       "tier": "fun",
       "confidence": 2,
-      "estEv": -0.009,
-      "reasoning": "EV about -0.9% (fun bet, 0.1u). NBC late national game. Timberwolves ML +184 at DraftKings vs 34.9% no-vig fair is the least-bad option. Denver is without Rui Hachimura (illness), Spencer Jones, Trevon Brazile and DeMar DeRozan (personal); Minnesota is without Donte DiVincenzo, Bones Hyland, Terrence Shannon Jr. and Jaylen Clark, with Jonathan Kuminga day-to-day. 70% of spread tickets are on Denver -5.5.",
+      "estEv": -0.027,
+      "reasoning": "Houston (22-9) visits the Lakers (24-8) on NBC. Lakers +2.5 at bet365 -102 is 49.1% fair across 4 books (-2.7% EV); Luka Doncic is day-to-day (quadriceps), and the Lakers played last night, beating Memphis 110-98.",
       "teams": [
         {
-          "name": "Minnesota Timberwolves",
-          "initials": "MIN",
+          "name": "Houston Rockets",
+          "initials": "HOU",
           "logo": {
             "provider": "espn",
             "league": "nba",
-            "id": "min"
+            "id": "hou"
           }
         },
         {
-          "name": "Denver Nuggets",
-          "initials": "DEN",
+          "name": "Los Angeles Lakers",
+          "initials": "LAL",
           "logo": {
             "provider": "espn",
             "league": "nba",
-            "id": "den"
+            "id": "lal"
           }
         }
       ]
     },
     {
-      "id": "marquee-2026-12-28-6",
-      "sport": "NCAAB",
+      "id": "marquee-2026-12-29-5",
+      "sport": "SOCCER",
       "market": "Spread",
-      "matchup": "St. Thomas (FL) Bobcats at Florida Atlantic Owls",
-      "when": "1:00 PM ET",
-      "network": "ESPN+",
-      "selection": "No bet: no line posted",
-      "odds": null,
-      "units": 0.0,
-      "watchOnly": true,
-      "tier": "watch",
-      "confidence": 1,
-      "estEv": null,
-      "reasoning": "Favorite-team game (FAU men's basketball, 7-6). Watch only, no bet worth making: no sportsbook line is posted (Action Network and ESPN show no odds) for this game against a lower-division opponent, and the Polymarket market is one-sided (FAU about 98.8c, St. Thomas ask 2.3c). ESPN BPI gives FAU 99.8%.",
+      "matchup": "Manchester City at Everton",
+      "when": "3:15 PM ET",
+      "network": "USA Net/Universo",
+      "selection": "Manchester City -1.5",
+      "line": "-1.5",
+      "book": "FanDuel",
+      "odds": 164,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.008,
+      "reasoning": "Also a small value play today. Manchester City has won its last three matches and Everton has lost two straight, 2-1 at Nottingham Forest and 2-0 at home to Sunderland. FanDuel's Manchester City -1.5 at +164 compares with +143 at BetRivers and Bally Bet; 38.2% fair across 3 books is only about +0.8% EV.",
       "teams": [
         {
-          "name": "St. Thomas (FL) Bobcats",
-          "initials": "STU",
+          "name": "Manchester City",
+          "initials": "MNC",
           "logo": {
             "provider": "espn",
-            "league": "ncaa",
-            "id": "606"
+            "league": "soccer",
+            "id": "382"
           }
         },
         {
-          "name": "Florida Atlantic Owls",
-          "initials": "FAU",
+          "name": "Everton",
+          "initials": "EVE",
           "logo": {
             "provider": "espn",
-            "league": "ncaa",
-            "id": "2226"
+            "league": "soccer",
+            "id": "368"
           }
         }
-      ]
+      ],
+      "alreadyPickRef": "digest-2026-12-29-6"
     }
   ],
   "marqueeRecord": {
     "yesterday": {
-      "w": 3,
-      "l": 2,
+      "w": 1,
+      "l": 4,
       "p": 0,
-      "units": 0.351,
-      "usd": 3.51
+      "units": -0.516,
+      "usd": -5.16
     },
     "season": {
-      "w": 26,
-      "l": 44,
+      "w": 27,
+      "l": 48,
       "p": 0,
-      "units": -2.221,
-      "usd": -22.21,
-      "hitRate": 0.3714
+      "units": -2.737,
+      "usd": -27.37,
+      "hitRate": 0.36
     }
   }
 }
