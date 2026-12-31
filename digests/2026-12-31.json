@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-31",
+  "fetchedAt": 1798721760000,
+  "stakeUnits": 1.35,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2026-12-31-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Northern Arizona Lumberjacks at Weber State Wildcats",
+      "when": "4:00 PM ET",
+      "selection": "Weber State Wildcats ML",
+      "book": "BetRivers",
+      "odds": 163,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.023,
+      "reasoning": "BetRivers has Weber State ML +163 (38.0% implied), well above FanDuel +142, Caesars +152 and bet365 +147; the 6-book no-vig median is 38.9%, about +2.3% EV. Weber State (4-9 per ESPN) hosts Northern Arizona (6-8), so this is a home-underdog price play rather than a form call. BetRivers is the only book this high, so take it only at +160 or better."
+    },
+    {
+      "id": "digest-2026-12-31-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Northeastern Huskies at Charleston Cougars",
+      "when": "4:00 PM ET",
+      "selection": "Northeastern Huskies ML",
+      "book": "BetRivers",
+      "odds": 290,
+      "units": 0.25,
+      "confidence": 1,
+      "estEv": 0.026,
+      "reasoning": "BetRivers has Northeastern +290 (25.6% implied) against FanDuel +265, DraftKings +263 and BetMGM +260; the 5-book no-vig median is 26.3%, about +2.6% EV. Northeastern is 5-9 and Charleston 8-6 per ESPN, on CBS Sports Network. The totals model also leans Over 162.5 in this game (tracking only), which fits a higher-variance game where the underdog has more paths to win."
+    },
+    {
+      "id": "digest-2026-12-31-3",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Monmouth Hawks at Stony Brook Seawolves",
+      "when": "1:00 PM ET",
+      "selection": "Monmouth Hawks ML",
+      "book": "BetRivers",
+      "odds": 300,
+      "units": 0.25,
+      "confidence": 1,
+      "estEv": 0.039,
+      "reasoning": "BetRivers has Monmouth +300 (25.0% implied) versus DraftKings +272, FanDuel +270 and Caesars/BetMGM +260; the 5-book no-vig median is 26.0%, about +3.9% EV. Monmouth is just 2-12 and Stony Brook 10-4 per ESPN, so the edge is purely the BetRivers price; small stake."
+    },
+    {
+      "id": "digest-2026-12-31-4",
+      "tier": "value",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Baltimore Ravens at Cincinnati Bengals",
+      "when": "8:15 PM ET",
+      "selection": "Baltimore Ravens ML",
+      "book": "FanDuel",
+      "odds": 530,
+      "units": 0.25,
+      "confidence": 1,
+      "estEv": 0.109,
+      "reasoning": "FanDuel has the Ravens +530 (15.9% implied), well above BetMGM +475, bet365 +450 and DraftKings +443; the 6-book no-vig median is 17.6%, about +10.9% EV at FanDuel (about +1% at BetMGM +475). VSiN Daily reports Circa moved Cincinnati from -6.5 to -11 with Baltimore missing Kyle Hamilton, Marlon Humphrey, Chidobe Awuzie and Ronnie Stanley, and 58% of Circa spread money on the Bengals, so the market has priced the injuries in; this is a pure price outlier at one book. Confirm +500 or better is still posted before betting."
+    },
+    {
+      "id": "digest-2026-12-31-5",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Drexel Dragons at William & Mary Tribe",
+      "when": "2:00 PM ET",
+      "selection": "Drexel Dragons ML (Polymarket only)",
+      "book": "Polymarket",
+      "odds": 426,
+      "units": 0.25,
+      "confidence": 1,
+      "estEv": 0.048,
+      "reasoning": "Polymarket only (William & Mary is a Virginia school). Drexel's best ask is 19c (+426, 19% implied) with about 2,800 shares at that price; the 6-book sportsbook no-vig median is 20.7% (BetRivers +400, DraftKings +374), so after Polymarket's taker fee EV is about +4.8%. Drexel is 8-6 and William & Mary 9-5 per ESPN; game is on CBS Sports Network."
+    },
+    {
+      "id": "digest-2026-12-31-6",
+      "tier": "value",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Louisiana-Monroe Warhawks at Old Dominion Monarchs",
+      "when": "2:00 PM ET",
+      "selection": "Louisiana-Monroe Warhawks ML (Polymarket only)",
+      "book": "Polymarket",
+      "odds": 900,
+      "units": 0.1,
+      "confidence": 1,
+      "estEv": 0.076,
+      "reasoning": "Polymarket only (Old Dominion is a Virginia school). UL Monroe's ask is 10c (+900) with about 4,400 shares; the 6-book no-vig median is 11.2%, so EV is about +7.6% after the fee. ULM is 3-12 against 11-4 Old Dominion per ESPN, and de-vigging can overstate longshots, so this is a tiny 0.1u flyer."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "units": -0.178,
+      "usd": -1.78
+    },
+    "season": {
+      "w": 100,
+      "l": 135,
+      "p": 0,
+      "units": -1.0699999999999967,
+      "usd": -10.7,
+      "hitRate": 0.4255
+    }
+  },
+  "passed": [
+    "Data-error edges ignored: BetMGM Ottawa ML +170 (other books -200 to -215), bet365 UT Arlington ML +140 (others -162 to -182) and BetRivers California Baptist ML +380 (others +290 to +319) look like swapped or stale lines.",
+    "Other thin BetRivers underdog edges (Long Beach State +410, Southern Indiana +330, Drexel +400 at books not available to Virginia bettors) passed or covered via Polymarket.",
+    "Notre Dame women vs. California (5 PM, ACCNX): no sportsbook or Polymarket price was available in today's data to show a bet with EV of 0 or better, so it is left out under the Notre Dame women's rule.",
+    "No Celtics, Bruins, Red Sox, Aston Villa or Notre Dame men's/football games today; FAU is in Marquee games. No MLB, top-league soccer or Champions League today.",
+    "Player props and parlays: no two-sided multi-book player prop prices were in today's data, and no parlay price was verified, so none are published."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2026-12-31-1",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Charlotte 49ers at Florida Atlantic Owls",
+      "when": "6:00 PM ET",
+      "network": "ESPNU",
+      "selection": "Florida Atlantic Owls ML",
+      "line": "ML",
+      "book": "BetRivers",
+      "odds": 123,
+      "units": 0.25,
+      "watchOnly": false,
+      "tier": "bet",
+      "confidence": 2,
+      "estEv": 0.002,
+      "reasoning": "Favorite team (FAU). EV about +0.2%: BetRivers +123 is the best of six books (others +110 to +115), 44.9% fair. FAU (8-6) hosts Charlotte (12-2) on ESPNU; the market makes Charlotte a small road favorite, so this is a near-coin-flip price play at 0.25u.",
+      "teams": [
+        {
+          "name": "Charlotte 49ers",
+          "initials": "CLT",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2429"
+          }
+        },
+        {
+          "name": "Florida Atlantic Owls",
+          "initials": "FAU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2226"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-31-2",
+      "sport": "NHL",
+      "market": "Spread",
+      "matchup": "Colorado Avalanche at Utah Mammoth (NHL Winter Classic)",
+      "when": "6:00 PM ET",
+      "network": "TNT/truTV",
+      "selection": "Utah Mammoth +1.5",
+      "line": "+1.5",
+      "book": "Caesars",
+      "odds": -210,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.01,
+      "reasoning": "EV about -1.0%, fun bet: Utah +1.5 at Caesars -210 is the cheapest puck line of six books (others -230 to -240), 67.0% fair. Outdoor game at Rice-Eccles Stadium; VSiN's Jonathan Davis flags a 60% chance of rain and prefers to bet it live, which supports a lower-variance side.",
+      "teams": [
+        {
+          "name": "Colorado Avalanche",
+          "initials": "COL",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "col"
+          }
+        },
+        {
+          "name": "Utah Mammoth",
+          "initials": "UTA",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "uta"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-31-3",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Connecticut Huskies at Butler Bulldogs",
+      "when": "7:00 PM ET",
+      "network": "FS1",
+      "selection": "Butler Bulldogs ML",
+      "line": "ML",
+      "book": "DraftKings",
+      "odds": 315,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.002,
+      "reasoning": "EV about -0.2%, fun bet: Butler ML at DraftKings +315 is well above FanDuel +270, 24.0% fair across 5 books. No. 21 UConn (9-4) visits Butler (8-6) on FS1; the home underdog at the best price is the least-bad bet.",
+      "teams": [
+        {
+          "name": "UConn Huskies",
+          "initials": "CONN",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "41"
+          }
+        },
+        {
+          "name": "Butler Bulldogs",
+          "initials": "BTLR",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "2086"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-31-4",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "USC Trojans at Ole Miss Rebels (Las Vegas Bowl)",
+      "when": "3:45 PM ET",
+      "network": "ESPN",
+      "selection": "Ole Miss Rebels ML",
+      "line": "ML",
+      "book": "Caesars",
+      "odds": -173,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 2,
+      "estEv": -0.029,
+      "reasoning": "EV about -2.9%, fun bet: Ole Miss ML at Caesars -173 is 61.5% fair across 6 books. VSiN Daily says Circa moved from USC -1 to Ole Miss -3.5 and the total from 58 to 69; both starting QBs are expected to play, and USC must replace CB Jontez Williams and DT Jide Abasiri. This sides with the market move.",
+      "teams": [
+        {
+          "name": "USC Trojans",
+          "initials": "USC",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "30"
+          }
+        },
+        {
+          "name": "Ole Miss Rebels",
+          "initials": "MISS",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "145"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2026-12-31-5",
+      "sport": "NFL",
+      "market": "Moneyline",
+      "matchup": "Baltimore Ravens at Cincinnati Bengals",
+      "when": "8:15 PM ET",
+      "network": "Prime Video",
+      "selection": "Baltimore Ravens ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": 530,
+      "units": 0.0,
+      "watchOnly": true,
+      "tier": "watch",
+      "confidence": 2,
+      "estEv": 0.109,
+      "reasoning": "Already a value play (Ravens ML at FanDuel +530); see Value plays. Bengals can clinch the AFC North; VSiN: 34°F, 2 mph wind, no precipitation.",
+      "teams": [
+        {
+          "name": "Baltimore Ravens",
+          "initials": "BAL",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "bal"
+          }
+        },
+        {
+          "name": "Cincinnati Bengals",
+          "initials": "CIN",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "cin"
+          }
+        }
+      ],
+      "alreadyPickRef": "value_plays: Baltimore Ravens ML"
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "units": 0.099,
+      "usd": 0.99
+    },
+    "season": {
+      "w": 32,
+      "l": 53,
+      "p": 0,
+      "units": -2.913,
+      "usd": -29.13,
+      "hitRate": 0.3765
+    }
+  }
+}
