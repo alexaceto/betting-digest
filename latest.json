@@ -1,333 +1,338 @@
 {
-  "date": "2026-12-31",
-  "fetchedAt": 1798721760000,
-  "stakeUnits": 1.35,
+  "date": "2027-01-01",
+  "fetchedAt": 1798808520000,
+  "stakeUnits": 0.75,
   "unitUsd": 10.0,
   "picks": [
     {
-      "id": "digest-2026-12-31-1",
+      "id": "digest-2027-01-01-1",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Northern Arizona Lumberjacks at Weber State Wildcats",
-      "when": "4:00 PM ET",
-      "selection": "Weber State Wildcats ML",
+      "matchup": "Niagara Purple Eagles at Sacred Heart Pioneers",
+      "when": "2:00 PM ET",
+      "selection": "Niagara Purple Eagles ML",
       "book": "BetRivers",
-      "odds": 163,
-      "units": 0.25,
-      "confidence": 2,
-      "estEv": 0.023,
-      "reasoning": "BetRivers has Weber State ML +163 (38.0% implied), well above FanDuel +142, Caesars +152 and bet365 +147; the 6-book no-vig median is 38.9%, about +2.3% EV. Weber State (4-9 per ESPN) hosts Northern Arizona (6-8), so this is a home-underdog price play rather than a form call. BetRivers is the only book this high, so take it only at +160 or better."
+      "odds": 205,
+      "units": 0.1,
+      "confidence": 1,
+      "estEv": 0.043,
+      "reasoning": "BetRivers has Niagara Purple Eagles ML at +205 (32.8% implied), versus Caesars +185, FanDuel +184, BetMGM +180. The 7-book no-vig median is 34.2%, about +4.3% EV. Niagara is 6-7 and 2-0 in the MAAC, while Sacred Heart is on a six-game skid (ESPN). The line has moved against Niagara, from +150 and +3.5 at open to +5.5 now, so this is price-only; take it only near +205."
     },
     {
-      "id": "digest-2026-12-31-2",
+      "id": "digest-2027-01-01-2",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Northeastern Huskies at Charleston Cougars",
-      "when": "4:00 PM ET",
-      "selection": "Northeastern Huskies ML",
+      "matchup": "Gardner-Webb Runnin' Bulldogs at Winthrop Eagles",
+      "when": "2:00 PM ET",
+      "selection": "Gardner-Webb Runnin' Bulldogs ML",
       "book": "BetRivers",
-      "odds": 290,
+      "odds": 205,
       "units": 0.25,
       "confidence": 1,
       "estEv": 0.026,
-      "reasoning": "BetRivers has Northeastern +290 (25.6% implied) against FanDuel +265, DraftKings +263 and BetMGM +260; the 5-book no-vig median is 26.3%, about +2.6% EV. Northeastern is 5-9 and Charleston 8-6 per ESPN, on CBS Sports Network. The totals model also leans Over 162.5 in this game (tracking only), which fits a higher-variance game where the underdog has more paths to win."
+      "reasoning": "BetRivers has Gardner-Webb Runnin' Bulldogs ML at +205 (32.8% implied), versus FanDuel +188, Caesars +185, BetMGM +185. Same price at Bally Bet. The 7-book no-vig median is 33.6%, about +2.6% EV. Both teams are struggling: Gardner-Webb is 4-11 and Winthrop 5-11 (ESPN), and both last played at least three days ago. The edge comes only from these two matching prices; take +205 or better."
     },
     {
-      "id": "digest-2026-12-31-3",
+      "id": "digest-2027-01-01-3",
       "tier": "top",
       "sport": "NCAAB",
       "market": "Moneyline",
-      "matchup": "Monmouth Hawks at Stony Brook Seawolves",
-      "when": "1:00 PM ET",
-      "selection": "Monmouth Hawks ML",
+      "matchup": "Fairfield Stags at Rider Broncs",
+      "when": "7:00 PM ET",
+      "selection": "Rider Broncs ML",
       "book": "BetRivers",
-      "odds": 300,
-      "units": 0.25,
-      "confidence": 1,
-      "estEv": 0.039,
-      "reasoning": "BetRivers has Monmouth +300 (25.0% implied) versus DraftKings +272, FanDuel +270 and Caesars/BetMGM +260; the 5-book no-vig median is 26.0%, about +3.9% EV. Monmouth is just 2-12 and Stony Brook 10-4 per ESPN, so the edge is purely the BetRivers price; small stake."
-    },
-    {
-      "id": "digest-2026-12-31-4",
-      "tier": "value",
-      "sport": "NFL",
-      "market": "Moneyline",
-      "matchup": "Baltimore Ravens at Cincinnati Bengals",
-      "when": "8:15 PM ET",
-      "selection": "Baltimore Ravens ML",
-      "book": "FanDuel",
-      "odds": 530,
-      "units": 0.25,
-      "confidence": 1,
-      "estEv": 0.109,
-      "reasoning": "FanDuel has the Ravens +530 (15.9% implied), well above BetMGM +475, bet365 +450 and DraftKings +443; the 6-book no-vig median is 17.6%, about +10.9% EV at FanDuel (about +1% at BetMGM +475). VSiN Daily reports Circa moved Cincinnati from -6.5 to -11 with Baltimore missing Kyle Hamilton, Marlon Humphrey, Chidobe Awuzie and Ronnie Stanley, and 58% of Circa spread money on the Bengals, so the market has priced the injuries in; this is a pure price outlier at one book. Confirm +500 or better is still posted before betting."
-    },
-    {
-      "id": "digest-2026-12-31-5",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Drexel Dragons at William & Mary Tribe",
-      "when": "2:00 PM ET",
-      "selection": "Drexel Dragons ML (Polymarket only)",
-      "book": "Polymarket",
-      "odds": 426,
-      "units": 0.25,
-      "confidence": 1,
-      "estEv": 0.048,
-      "reasoning": "Polymarket only (William & Mary is a Virginia school). Drexel's best ask is 19c (+426, 19% implied) with about 2,800 shares at that price; the 6-book sportsbook no-vig median is 20.7% (BetRivers +400, DraftKings +374), so after Polymarket's taker fee EV is about +4.8%. Drexel is 8-6 and William & Mary 9-5 per ESPN; game is on CBS Sports Network."
-    },
-    {
-      "id": "digest-2026-12-31-6",
-      "tier": "value",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Louisiana-Monroe Warhawks at Old Dominion Monarchs",
-      "when": "2:00 PM ET",
-      "selection": "Louisiana-Monroe Warhawks ML (Polymarket only)",
-      "book": "Polymarket",
-      "odds": 900,
+      "odds": 390,
       "units": 0.1,
       "confidence": 1,
-      "estEv": 0.076,
-      "reasoning": "Polymarket only (Old Dominion is a Virginia school). UL Monroe's ask is 10c (+900) with about 4,400 shares; the 6-book no-vig median is 11.2%, so EV is about +7.6% after the fee. ULM is 3-12 against 11-4 Old Dominion per ESPN, and de-vigging can overstate longshots, so this is a tiny 0.1u flyer."
+      "estEv": 0.025,
+      "reasoning": "BetRivers has Rider Broncs ML at +390 (20.4% implied), versus DraftKings +366, BetMGM +350, Caesars +345. Same price at Bally Bet. The 6-book no-vig median is 20.9%, about +2.5% EV. Rider (3-11) is a clear underdog to Fairfield (9-5), and both lost on Dec 30, so this is a long-shot price play rather than a form call (ESPN). Limited to 0.1u; take +390 or better."
+    },
+    {
+      "id": "digest-2027-01-01-4",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Moneyline",
+      "matchup": "Saint Peter's Peacocks at Quinnipiac Bobcats",
+      "when": "2:00 PM ET",
+      "selection": "Saint Peter's Peacocks ML",
+      "book": "Fanatics",
+      "odds": 155,
+      "units": 0.1,
+      "confidence": 1,
+      "estEv": 0.022,
+      "reasoning": "Fanatics has Saint Peter's Peacocks ML at +155 (39.2% implied), versus BetRivers +148, Bally Bet +148, Caesars +140. The 7-book no-vig median is 40.1%, about +2.2% EV. Saint Peter's is 3-9 but 2-0 in the MAAC; Quinnipiac (5-9) beat Rider on Dec 30 (ESPN). The underdog has gotten cheaper since opening +142. Fanatics is the only book this high, so don't chase a lower price."
+    },
+    {
+      "id": "digest-2027-01-01-5",
+      "tier": "value",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "BYU Cougars at Georgia Bulldogs",
+      "when": "4:00 PM ET",
+      "selection": "BYU Cougars ML",
+      "book": "FanDuel",
+      "odds": 680,
+      "units": 0.1,
+      "confidence": 1,
+      "estEv": 0.019,
+      "reasoning": "FanDuel has BYU Cougars ML at +680 (12.8% implied), versus BetMGM +650, BetRivers +650, Bally Bet +650. The 8-book no-vig median is 13.1%, about +1.9% EV. BYU (11-2) beat Indiana 31-21 in the first round and meets top-seeded Georgia (12-1) in the Peach Bowl. BYU moneyline has 20% of DraftKings money on 4% of tickets; the edge itself is FanDuel's higher price. Limited to 0.1u because BYU is still a long shot."
+    },
+    {
+      "id": "digest-2027-01-01-6",
+      "tier": "value",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Boston Celtics at Utah Jazz",
+      "when": "9:30 PM ET",
+      "selection": "Utah Jazz ML",
+      "book": "FanDuel",
+      "odds": 300,
+      "units": 0.1,
+      "confidence": 1,
+      "estEv": 0.021,
+      "reasoning": "FanDuel has Utah Jazz ML at +300 (25.0% implied), versus bet365 +280, Fanatics +275, Bally Bet +275. The 7-book no-vig median is 25.5%, about +2.1% EV. Bet against a favorite team (Celtics): the edge is FanDuel's better price, plus a risk to Boston's lineup, since Jayson Tatum and Mitchell Robinson are questionable (both resting) per ESPN. Both teams played yesterday; Utah is also without Ace Bailey and Jusuf Nurkic, and Celtics won 115-100 at Chicago, so keep this to 0.1u and check Tatum's status before betting."
     }
   ],
   "record": {
     "yesterday": {
-      "w": 2,
-      "l": 3,
+      "w": 0,
+      "l": 6,
       "p": 0,
-      "units": -0.178,
-      "usd": -1.78
+      "units": -1.35,
+      "usd": -13.5
     },
     "season": {
       "w": 100,
-      "l": 135,
+      "l": 141,
       "p": 0,
-      "units": -1.0699999999999967,
-      "usd": -10.7,
-      "hitRate": 0.4255
+      "units": -2.419999999999997,
+      "usd": -24.2,
+      "hitRate": 0.4149
     }
   },
   "passed": [
-    "Data-error edges ignored: BetMGM Ottawa ML +170 (other books -200 to -215), bet365 UT Arlington ML +140 (others -162 to -182) and BetRivers California Baptist ML +380 (others +290 to +319) look like swapped or stale lines.",
-    "Other thin BetRivers underdog edges (Long Beach State +410, Southern Indiana +330, Drexel +400 at books not available to Virginia bettors) passed or covered via Polymarket.",
-    "Notre Dame women vs. California (5 PM, ACCNX): no sportsbook or Polymarket price was available in today's data to show a bet with EV of 0 or better, so it is left out under the Notre Dame women's rule.",
-    "No Celtics, Bruins, Red Sox, Aston Villa or Notre Dame men's/football games today; FAU is in Marquee games. No MLB, top-league soccer or Champions League today.",
-    "Player props and parlays: no two-sided multi-book player prop prices were in today's data, and no parlay price was verified, so none are published."
+    "Data error ignored: BetMGM lists New Jersey ML +120 and Anaheim -145, reversing the other books (New Jersey -140 to -148 elsewhere).",
+    "Long shots passed: Drake ML at DraftKings +1120 (+5.4% EV; Action Network likes Murray State -16.5, and Murray State is 14-1), Canisius ML at BetRivers +650 (+2.7%; Canisius lost its last five), and Washington Wizards ML at FanDuel +570 (+2.2%).",
+    "Smaller NBA edges passed: Orlando ML at FanDuel +240 (+1.9%; both teams played yesterday, and Orlando is without Paolo Banchero and Franz Wagner while Detroit is without Cade Cunningham) and LA Clippers ML at FanDuel +295 (+0.7%).",
+    "No women's college basketball game qualifies: Notre Dame women don't play today, and no remaining women's game is ranked-vs-ranked on national TV.",
+    "Favorite teams: Notre Dame football, Bruins and Celtics are in Marquee games. No Aston Villa, Red Sox or FAU men's basketball game today. No MLB or NFL games today.",
+    "Player props and parlays: no two-sided multi-book player prop prices were verified, and no parlay price was verified, so none are published."
   ],
   "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
   "marquee": [
     {
-      "id": "marquee-2026-12-31-1",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Charlotte 49ers at Florida Atlantic Owls",
-      "when": "6:00 PM ET",
-      "network": "ESPNU",
-      "selection": "Florida Atlantic Owls ML",
-      "line": "ML",
-      "book": "BetRivers",
-      "odds": 123,
-      "units": 0.25,
-      "watchOnly": false,
-      "tier": "bet",
-      "confidence": 2,
-      "estEv": 0.002,
-      "reasoning": "Favorite team (FAU). EV about +0.2%: BetRivers +123 is the best of six books (others +110 to +115), 44.9% fair. FAU (8-6) hosts Charlotte (12-2) on ESPNU; the market makes Charlotte a small road favorite, so this is a near-coin-flip price play at 0.25u.",
-      "teams": [
-        {
-          "name": "Charlotte 49ers",
-          "initials": "CLT",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "2429"
-          }
-        },
-        {
-          "name": "Florida Atlantic Owls",
-          "initials": "FAU",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "2226"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-31-2",
-      "sport": "NHL",
-      "market": "Spread",
-      "matchup": "Colorado Avalanche at Utah Mammoth (NHL Winter Classic)",
-      "when": "6:00 PM ET",
-      "network": "TNT/truTV",
-      "selection": "Utah Mammoth +1.5",
-      "line": "+1.5",
-      "book": "Caesars",
-      "odds": -210,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.01,
-      "reasoning": "EV about -1.0%, fun bet: Utah +1.5 at Caesars -210 is the cheapest puck line of six books (others -230 to -240), 67.0% fair. Outdoor game at Rice-Eccles Stadium; VSiN's Jonathan Davis flags a 60% chance of rain and prefers to bet it live, which supports a lower-variance side.",
-      "teams": [
-        {
-          "name": "Colorado Avalanche",
-          "initials": "COL",
-          "logo": {
-            "provider": "espn",
-            "league": "nhl",
-            "id": "col"
-          }
-        },
-        {
-          "name": "Utah Mammoth",
-          "initials": "UTA",
-          "logo": {
-            "provider": "espn",
-            "league": "nhl",
-            "id": "uta"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-31-3",
-      "sport": "NCAAB",
-      "market": "Moneyline",
-      "matchup": "Connecticut Huskies at Butler Bulldogs",
-      "when": "7:00 PM ET",
-      "network": "FS1",
-      "selection": "Butler Bulldogs ML",
-      "line": "ML",
-      "book": "DraftKings",
-      "odds": 315,
-      "units": 0.1,
-      "watchOnly": false,
-      "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.002,
-      "reasoning": "EV about -0.2%, fun bet: Butler ML at DraftKings +315 is well above FanDuel +270, 24.0% fair across 5 books. No. 21 UConn (9-4) visits Butler (8-6) on FS1; the home underdog at the best price is the least-bad bet.",
-      "teams": [
-        {
-          "name": "UConn Huskies",
-          "initials": "CONN",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "41"
-          }
-        },
-        {
-          "name": "Butler Bulldogs",
-          "initials": "BTLR",
-          "logo": {
-            "provider": "espn",
-            "league": "ncaa",
-            "id": "2086"
-          }
-        }
-      ]
-    },
-    {
-      "id": "marquee-2026-12-31-4",
+      "id": "marquee-2027-01-01-1",
       "sport": "NCAAF",
       "market": "Moneyline",
-      "matchup": "USC Trojans at Ole Miss Rebels (Las Vegas Bowl)",
-      "when": "3:45 PM ET",
-      "network": "ESPN",
-      "selection": "Ole Miss Rebels ML",
+      "matchup": "Iowa Hawkeyes at Notre Dame Fighting Irish (Cotton Bowl)",
+      "when": "12:00 PM ET",
+      "network": "TNT",
+      "selection": "Iowa Hawkeyes ML",
       "line": "ML",
-      "book": "Caesars",
-      "odds": -173,
+      "book": "FanDuel",
+      "odds": 330,
       "units": 0.1,
       "watchOnly": false,
       "tier": "fun",
-      "confidence": 2,
-      "estEv": -0.029,
-      "reasoning": "EV about -2.9%, fun bet: Ole Miss ML at Caesars -173 is 61.5% fair across 6 books. VSiN Daily says Circa moved from USC -1 to Ole Miss -3.5 and the total from 58 to 69; both starting QBs are expected to play, and USC must replace CB Jontez Williams and DT Jide Abasiri. This sides with the market move.",
+      "confidence": 1,
+      "estEv": -0.014,
+      "reasoning": "Least-bad bet (-EV). FanDuel +330; 22.9% fair vs 8-book no-vig consensus, EV -1.4%. Against a favorite team (Notre Dame), only as the least-bad marquee option: the price gap comes from FanDuel paying +330, above every other book. ESPN notes Notre Dame is coming off a 33-day layoff, while Iowa beat Tennessee 25-24; VSiN's Tuley and Makinen also side with Iowa, against Adam Burke's Notre Dame -10.",
+      "caveat": "Indoor at AT&T Stadium (ESPN).",
       "teams": [
         {
-          "name": "USC Trojans",
-          "initials": "USC",
+          "name": "Iowa Hawkeyes",
+          "initials": "IOWA",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "30"
+            "id": "2294"
           }
         },
         {
-          "name": "Ole Miss Rebels",
-          "initials": "MISS",
+          "name": "Notre Dame Fighting Irish",
+          "initials": "ND",
           "logo": {
             "provider": "espn",
             "league": "ncaa",
-            "id": "145"
+            "id": "87"
           }
         }
       ]
     },
     {
-      "id": "marquee-2026-12-31-5",
-      "sport": "NFL",
-      "market": "Moneyline",
-      "matchup": "Baltimore Ravens at Cincinnati Bengals",
-      "when": "8:15 PM ET",
-      "network": "Prime Video",
-      "selection": "Baltimore Ravens ML",
-      "line": "ML",
-      "book": "FanDuel",
-      "odds": 530,
-      "units": 0.0,
-      "watchOnly": true,
-      "tier": "watch",
+      "id": "marquee-2027-01-01-2",
+      "sport": "NHL",
+      "market": "Spread",
+      "matchup": "Boston Bruins at Chicago Blackhawks",
+      "when": "3:00 PM ET",
+      "network": "ESPN+/CHSN/NESN",
+      "selection": "Boston Bruins -1.5",
+      "line": "-1.5",
+      "book": "DraftKings",
+      "odds": 170,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
       "confidence": 2,
-      "estEv": 0.109,
-      "reasoning": "Already a value play (Ravens ML at FanDuel +530); see Value plays. Bengals can clinch the AFC North; VSiN: 34°F, 2 mph wind, no precipitation.",
+      "estEv": -0.012,
+      "reasoning": "Least-bad bet (-EV). DraftKings +170; 36.6% fair vs 7-book no-vig consensus, EV -1.2%. Favorite team (Bruins). Boston (21-18-1) lost 4-1 to Edmonton yesterday, while Chicago (14-22-2) is without Connor Bedard and lists Patrick Kane as day-to-day (ESPN).",
       "teams": [
         {
-          "name": "Baltimore Ravens",
-          "initials": "BAL",
+          "name": "Boston Bruins",
+          "initials": "BOS",
           "logo": {
             "provider": "espn",
-            "league": "nfl",
-            "id": "bal"
+            "league": "nhl",
+            "id": "bos"
           }
         },
         {
-          "name": "Cincinnati Bengals",
-          "initials": "CIN",
+          "name": "Chicago Blackhawks",
+          "initials": "CHI",
           "logo": {
             "provider": "espn",
-            "league": "nfl",
-            "id": "cin"
+            "league": "nhl",
+            "id": "chi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2027-01-01-3",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "BYU Cougars at Georgia Bulldogs (Peach Bowl)",
+      "when": "4:00 PM ET",
+      "network": "ABC/ESPN",
+      "selection": "BYU Cougars ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": 680,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": 0.019,
+      "reasoning": "FanDuel +680; 13.1% fair vs 8-book no-vig consensus, EV +1.9%. Already a value play (BYU Cougars ML at FanDuel +680, 0.1u); don't double the bet. VSiN experts are split: Tuley likes BYU +17.5, Burke takes Over 50, and Makinen's earlier column backed Georgia.",
+      "caveat": "Indoor at Mercedes-Benz Stadium (ESPN).",
+      "teams": [
+        {
+          "name": "BYU Cougars",
+          "initials": "BYU",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "252"
+          }
+        },
+        {
+          "name": "Georgia Bulldogs",
+          "initials": "UGA",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "61"
           }
         }
       ],
-      "alreadyPickRef": "value_plays: Baltimore Ravens ML"
+      "alreadyPickRef": "digest-2027-01-01-5"
+    },
+    {
+      "id": "marquee-2027-01-01-4",
+      "sport": "NCAAF",
+      "market": "Total",
+      "matchup": "Texas Longhorns at Wake Forest Demon Deacons (Rose Bowl)",
+      "when": "8:00 PM ET",
+      "network": "ESPN",
+      "selection": "Over 43.5",
+      "line": "43.5",
+      "book": "Bally Bet",
+      "odds": -108,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.023,
+      "reasoning": "Least-bad bet (-EV). Bally Bet -108; 50.7% fair vs 8-book no-vig consensus, EV -2.3%. Circa's total fell eight points from 51.5 to 43.5 as rain forecasts worsened; VSiN cites a 100% chance of rain and a flood watch in Pasadena. The least-bad price is Over, but that is only a price comparison and the weather is a real risk to an over.",
+      "caveat": "Outdoor at the Rose Bowl: ESPN shows rain, 58°F, 89% precipitation, gusts 10 mph.",
+      "teams": [
+        {
+          "name": "Texas Longhorns",
+          "initials": "TEX",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "251"
+          }
+        },
+        {
+          "name": "Wake Forest Demon Deacons",
+          "initials": "WAKE",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "154"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2027-01-01-5",
+      "sport": "NBA",
+      "market": "Moneyline",
+      "matchup": "Boston Celtics at Utah Jazz",
+      "when": "9:30 PM ET",
+      "network": "NBA League Pass/KJZZ-TV/Jazz+",
+      "selection": "Utah Jazz ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": 300,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": 0.021,
+      "reasoning": "FanDuel +300; 25.5% fair vs 7-book no-vig consensus, EV +2.1%. Already a value play (Utah Jazz ML at FanDuel +300, 0.1u); don't double the bet. Bet against a favorite team (Celtics), based on FanDuel's better price and Tatum's questionable status (ESPN).",
+      "teams": [
+        {
+          "name": "Boston Celtics",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "bos"
+          }
+        },
+        {
+          "name": "Utah Jazz",
+          "initials": "UTAH",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "utah"
+          }
+        }
+      ],
+      "alreadyPickRef": "digest-2027-01-01-6"
     }
   ],
   "marqueeRecord": {
     "yesterday": {
       "w": 3,
-      "l": 2,
+      "l": 1,
       "p": 0,
-      "units": 0.099,
-      "usd": 0.99
+      "units": 0.313,
+      "usd": 3.13
     },
     "season": {
-      "w": 32,
-      "l": 53,
+      "w": 35,
+      "l": 54,
       "p": 0,
-      "units": -2.913,
-      "usd": -29.13,
-      "hitRate": 0.3765
+      "units": -2.6,
+      "usd": -26.0,
+      "hitRate": 0.3933
     }
   }
 }
