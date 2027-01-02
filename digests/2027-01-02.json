@@ -1,0 +1,344 @@
+{
+  "date": "2027-01-02",
+  "fetchedAt": 1798894860000,
+  "stakeUnits": 1.0,
+  "unitUsd": 10.0,
+  "picks": [
+    {
+      "id": "digest-2027-01-02-1",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Arkansas State Red Wolves at Marshall Thundering Herd",
+      "when": "4:00 PM ET",
+      "selection": "Arkansas State Red Wolves +1.5",
+      "book": "BetRivers",
+      "odds": -121,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.073,
+      "reasoning": "BetRivers has Arkansas State Red Wolves +1.5 at -121; Bally Bet confirms that line at -121, while other books are lower, including DraftKings -1.5 (-107), FanDuel -1.5 (-105), BetMGM -1.5 (-102) (Action Network). Fair probability is 58.8% across 8 books, about +7.3% EV. Arkansas State (12-4) is 2-1 in the Sun Belt and beat South Alabama 83-53 on Dec 17, while Marshall (8-7) lost to that same South Alabama team 73-70 on Dec 31 (ESPN); take only +1.5."
+    },
+    {
+      "id": "digest-2027-01-02-2",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Nevada Wolf Pack at Wyoming Cowboys",
+      "when": "8:15 PM ET",
+      "selection": "Nevada Wolf Pack +1.5",
+      "book": "BetMGM",
+      "odds": -120,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.066,
+      "reasoning": "BetMGM has Nevada Wolf Pack +1.5 at -120; Bally Bet confirms that line at -124, while other books are lower, including DraftKings -1.5 (-102), FanDuel -1.5 (-100), bet365 -1.5 (+100) (Action Network). Fair probability is 58.1% across 7 books, about +6.6% EV. BetRivers also has Nevada +1.5, at -125. Nevada has won its last five listed games, most recently 86-64 over South Dakota State; Wyoming's home-court advantage is the main counterpoint, as ESPN notes the Cowboys are seeking a fifth straight home win."
+    },
+    {
+      "id": "digest-2027-01-02-3",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "North Carolina Tar Heels at Boston College Eagles",
+      "when": "4:00 PM ET",
+      "selection": "North Carolina Tar Heels +1.5",
+      "book": "BetMGM",
+      "odds": -120,
+      "units": 0.25,
+      "confidence": 2,
+      "estEv": 0.031,
+      "reasoning": "BetMGM has North Carolina Tar Heels +1.5 at -120; DraftKings confirms that line at -122, while other books are lower, including FanDuel -1.5 (-100), BetRivers -1.5 (+108), bet365 -1.5 (+107) (Action Network). Fair probability is 56.2% across 8 books, about +3.1% EV. North Carolina (10-4) is 2-0 in the ACC after beating California 79-62 on Dec 30; Boston College (11-3) has not played since Dec 23 (ESPN)."
+    },
+    {
+      "id": "digest-2027-01-02-4",
+      "tier": "top",
+      "sport": "NCAAB",
+      "market": "Spread",
+      "matchup": "Maryland Eastern Shore Hawks at Morgan State Bears",
+      "when": "4:00 PM ET",
+      "selection": "Maryland Eastern Shore Hawks +8.5",
+      "book": "Fanatics",
+      "odds": -110,
+      "units": 0.25,
+      "confidence": 1,
+      "estEv": 0.02,
+      "reasoning": "Fanatics has Maryland Eastern Shore Hawks +8.5 at -110; FanDuel confirms that line at -114, while other books are lower, including DraftKings +7.5 (-110), BetRivers +7.5 (-112), BetMGM +7.5 (-105) (Action Network). Fair probability is 53.4% across 8 books, about +2.0% EV. This is purely a line-shopping play: both Maryland Eastern Shore (2-15) and Morgan State (4-11) lost each of their last five listed games, and Maryland Eastern Shore has not played since Dec 22 (ESPN)."
+    }
+  ],
+  "record": {
+    "yesterday": {
+      "w": 0,
+      "l": 6,
+      "p": 0,
+      "units": -0.7499999999999999,
+      "usd": -7.5
+    },
+    "season": {
+      "w": 100,
+      "l": 147,
+      "p": 0,
+      "units": -3.1699999999999973,
+      "usd": -31.7,
+      "hitRate": 0.4049
+    }
+  },
+  "passed": [
+    "Longshot moneylines (+250 or longer) skipped under the new card rules: Louisiana Tech ML at FanDuel +460, Washington (Huskies) ML at FanDuel +720, Chargers ML at FanDuel +340 (no second book within about 1 point), and others. Checked their spreads; none cleared the bar.",
+    "Single-book outliers skipped: New Hampshire +8.5 at Fanatics -105 (other books +4.5 to +5.5), Santa Clara -4.5 at Fanatics -115 (other books -6.5 to -7.5), Utah +12 at Fanatics -105, and Coventry City +1.5 at FanDuel +134.",
+    "Virginia schools: Drexel +1.5 at Hampton and William & Mary -9.5 looked positive at sportsbooks, but neither is positive at the Polymarket price after fees; Loyola Chicago +1.5 at Richmond is about -0.3% on Polymarket.",
+    "Shorter moneylines skipped in favor of stronger spreads: South Alabama +225 (+4.1% EV, confirmed at Bally Bet) and Bucknell +128 (+3.9% EV, confirmed at BetRivers) are mid-major underdog moneylines, the type that went poorly; the card limit and recent moneyline results (now 18-58) argue for leaving them out.",
+    "Smaller spreads skipped: DePaul -1.5 at Bally Bet +102 (+0.6%) and San Francisco -9.5 at Bally Bet +106 (+0.3%). ",
+    "No women's college basketball game qualifies: Notre Dame women play tomorrow, and the ranked-vs-ranked women's games (Maryland-Ohio State, Nebraska-UCLA) are on BTN, so they are not treated as national-TV marquee games.",
+    "Favorite teams: Aston Villa, Bruins and Celtics are in Marquee games. Notre Dame, Red Sox and FAU men's basketball do not play today. No MLB, Bundesliga or Champions League games today."
+  ],
+  "dashboardUrl": "https://cursor.com/canvas/store-ed3151b7-555e-43df-a36f-eccbc7ff339a/a04ceab0-791f-493a-96ec-4bc4bbc59382",
+  "marquee": [
+    {
+      "id": "marquee-2027-01-02-1",
+      "sport": "NCAAF",
+      "market": "Moneyline",
+      "matchup": "Texas Longhorns at Wake Forest Demon Deacons (Rose Bowl)",
+      "when": "4:00 PM ET",
+      "network": "ABC",
+      "selection": "Wake Forest Demon Deacons ML",
+      "line": "ML",
+      "book": "DraftKings",
+      "odds": 154,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.014,
+      "reasoning": "Least-bad bet, fun bet. DraftKings +154; 38.8% fair vs 8-book no-vig consensus, EV about -1.4%. The CFP quarterfinal was postponed from Friday because of weather; ESPN now shows mostly sunny and 59°F, though VSiN reports the field may still be an issue. This leans the same way as Adam Burke's Wake Forest +3 and five of eight remaining Circa Friday Football Invitational contestants, and against Steve Makinen's earlier Texas -3.",
+      "caveat": "Outdoor at the Rose Bowl: ESPN shows mostly sunny, 59°F, 0% precipitation, gusts 14 mph.",
+      "teams": [
+        {
+          "name": "Texas Longhorns",
+          "initials": "TEX",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "251"
+          }
+        },
+        {
+          "name": "Wake Forest Demon Deacons",
+          "initials": "WAKE",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "154"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2027-01-02-2",
+      "sport": "NCAAB",
+      "market": "Total",
+      "matchup": "Florida Gators at Texas Longhorns",
+      "when": "6:00 PM ET",
+      "network": "ESPN2/Disney+",
+      "selection": "Over 152.5",
+      "line": "152.5",
+      "book": "BetMGM",
+      "odds": -105,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.026,
+      "reasoning": "Least-bad bet, fun bet. BetMGM -105; 49.9% fair vs 8-book no-vig consensus, EV about -2.6%. No. 8 Florida (12-2) visits unbeaten No. 2 Texas; both won their last five listed games (ESPN). The market moved toward Florida, from Texas -3.5 at open to -1.5, and Florida +1.5 has 56% of DraftKings' money on 40% of tickets, but the Over is the least expensive price.",
+      "teams": [
+        {
+          "name": "Florida Gators",
+          "initials": "FLA",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "57"
+          }
+        },
+        {
+          "name": "Texas Longhorns",
+          "initials": "TEX",
+          "logo": {
+            "provider": "espn",
+            "league": "ncaa",
+            "id": "251"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2027-01-02-3",
+      "sport": "NFL",
+      "market": "Spread",
+      "matchup": "Kansas City Chiefs at Los Angeles Chargers",
+      "when": "8:00 PM ET",
+      "network": "Peacock",
+      "selection": "Los Angeles Chargers +7",
+      "line": "+7",
+      "book": "BetMGM",
+      "odds": -102,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.018,
+      "reasoning": "Least-bad bet, fun bet. BetMGM -102; 49.6% fair vs 8-book no-vig consensus, EV about -1.8%. The Chargers spread is chosen on market pricing. Kansas City is without Xavier Worthy and Harrison Butker (ESPN), and VSiN's Zach Cohen likes the Chargers getting points; Steve Makinen disagrees and backs Kansas City -7.5.",
+      "caveat": "SoFi Stadium: ESPN shows intermittent clouds, 59°F.",
+      "teams": [
+        {
+          "name": "Kansas City Chiefs",
+          "initials": "KC",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "kc"
+          }
+        },
+        {
+          "name": "Los Angeles Chargers",
+          "initials": "LAC",
+          "logo": {
+            "provider": "espn",
+            "league": "nfl",
+            "id": "lac"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2027-01-02-4",
+      "sport": "SOCCER",
+      "market": "Moneyline",
+      "matchup": "Aston Villa at AFC Bournemouth",
+      "when": "12:30 PM ET",
+      "network": "NBC/Peacock/Universo",
+      "selection": "Aston Villa ML",
+      "line": "ML",
+      "book": "DraftKings",
+      "odds": 230,
+      "units": 0.0,
+      "watchOnly": true,
+      "tier": "watch",
+      "confidence": 1,
+      "estEv": -0.032,
+      "reasoning": "Watch only, no bet worth making. DraftKings +230; 29.3% fair vs 6-book no-vig consensus, EV about -3.2%. Favorite team (Aston Villa), shown for reference only. Villa lost 5-2 to Liverpool on Dec 30 after three straight wins, while Bournemouth beat Crystal Palace 2-0 that day (ESPN); the only apparently positive price, Bournemouth -1.5 at FanDuel +310, is a single-book outlier.",
+      "teams": [
+        {
+          "name": "Aston Villa",
+          "initials": "AVL",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "362"
+          }
+        },
+        {
+          "name": "AFC Bournemouth",
+          "initials": "BOU",
+          "logo": {
+            "provider": "espn",
+            "league": "soccer",
+            "id": "349"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2027-01-02-5",
+      "sport": "NHL",
+      "market": "Moneyline",
+      "matchup": "Boston Bruins at Columbus Blue Jackets",
+      "when": "7:00 PM ET",
+      "network": "ESPN+/CBJNHL/NESN",
+      "selection": "Boston Bruins ML",
+      "line": "ML",
+      "book": "FanDuel",
+      "odds": 125,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.023,
+      "reasoning": "Least-bad bet, fun bet. FanDuel +125; 43.4% fair vs 8-book no-vig consensus, EV about -2.3%. Favorite team (Bruins). Boston (21-19-1) lost 3-2 at Chicago yesterday and lists Will Borgen, Hampus Lindholm and Nikita Zadorov on injured reserve; Columbus lost 8-3 to Washington on Dec 31 after also playing on Dec 30 (ESPN).",
+      "teams": [
+        {
+          "name": "Boston Bruins",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "bos"
+          }
+        },
+        {
+          "name": "Columbus Blue Jackets",
+          "initials": "CBJ",
+          "logo": {
+            "provider": "espn",
+            "league": "nhl",
+            "id": "cbj"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marquee-2027-01-02-6",
+      "sport": "NBA",
+      "market": "Total",
+      "matchup": "Boston Celtics at Portland Trail Blazers",
+      "when": "10:00 PM ET",
+      "network": "NBA TV/KUNP 16/BlazerVision",
+      "selection": "Under 222.5",
+      "line": "222.5",
+      "book": "BetRivers",
+      "odds": -112,
+      "units": 0.1,
+      "watchOnly": false,
+      "tier": "fun",
+      "confidence": 1,
+      "estEv": -0.016,
+      "reasoning": "Least-bad bet, fun bet. BetRivers -112; 52.0% fair vs 8-book no-vig consensus, EV about -1.6%. Boston (26-8) beat Utah 121-107 yesterday, and ESPN lists Jayson Tatum, Paul George and Mitchell Robinson as day-to-day; Portland's Ja Morant is also day-to-day. The DraftKings total has risen from 215.5 at open, with 83% of tickets on the Over.",
+      "teams": [
+        {
+          "name": "Boston Celtics",
+          "initials": "BOS",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "bos"
+          }
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "initials": "POR",
+          "logo": {
+            "provider": "espn",
+            "league": "nba",
+            "id": "por"
+          }
+        }
+      ]
+    }
+  ],
+  "marqueeRecord": {
+    "yesterday": {
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "units": -0.2,
+      "usd": -2.0
+    },
+    "season": {
+      "w": 35,
+      "l": 56,
+      "p": 0,
+      "units": -2.8,
+      "usd": -28.0,
+      "hitRate": 0.3846
+    }
+  }
+}
